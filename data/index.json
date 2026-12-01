@@ -1,5 +1,5 @@
 {
-  "note": "Manifest of every data file the site loads. Add a file here and it appears on the site; no code changes needed. `scope` says whether a module's actions are ticked once per home (building-dependent) or once per household; `sections` lists the exceptions. `plan` lists the Legal, Money and Medical checklists.",
+  "note": "Manifest of every data file the site loads. Add a file here and it appears on the site; no code changes needed. `scope` says whether a module's actions are ticked once per home (building-dependent) or once per household; `sections` lists the exceptions. `plan` lists the Legal, Money and Medical checklists. `path` is the week-by-week order of the same plan (format in path/SCHEMA.md). `consensus` is what official government guides agree on, written by scripts/import-consensus.mjs from consensus/data/ (never edit it by hand); `consensus_map` says which actions and products are which of its items, checked by hand.",
   "modules": [
     {"code": "bg", "name": "Bags", "files": ["actions/bg.json"], "scope": "household"},
     {"code": "u4", "name": "Water", "files": ["actions/u4.json"], "scope": "home"},
@@ -20,5 +20,8 @@
     {"code": "u1", "name": "Preparing to Prepare", "files": ["actions/u1.json"], "scope": "household", "sections": {"Measure what you really use": "home", "Test your home and yourselves": "home"}}
   ],
   "products": ["products/bags-a.json", "products/bags-b.json", "products/bags-c.json", "products/water-a.json", "products/water-b.json", "products/waste-a.json", "products/waste-b.json", "products/power-a.json", "products/power-b.json", "products/home-a.json", "products/home-b.json"],
-  "plan": ["plan/legal.json", "plan/money.json", "plan/medical.json"]
+  "plan": ["plan/legal.json", "plan/money.json", "plan/medical.json"],
+  "path": "path.json",
+  "consensus": "consensus.json",
+  "consensus_map": "consensus-map.json"
 }

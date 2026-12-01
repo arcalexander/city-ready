@@ -1,0 +1,1163 @@
+{
+ "note": "Which site products and actions are which canonical item of the Consensus Kit (data/consensus.json), so each can show how many governments' guides recommend it. Checked by hand on the date below: a helper proposed each match against the item's definition and the guides' wordings, two skeptics tried to refute it (one by the definition, one by what a reader would take the line to mean), and the owner's session read every survivor and dropped six more. A pick has at most one item. Leaving a pick out is fine; a wrong match is not. `why` says why the pick is the item. scripts/check-consensus.mjs checks that every ID exists on both sides.",
+ "checked": "2026-11-29",
+ "products": [
+  {
+   "id": "bag-bugout-pack",
+   "item": "go_bag",
+   "why": "The grab bag backpack is the evacuation bag/backpack itself."
+  },
+  {
+   "id": "water-bottle",
+   "item": "water_containers",
+   "why": "A refillable bottle for carrying water is in the scope, and the taxonomy has the wording refillable drinking bottle."
+  },
+  {
+   "id": "food-ration-bars",
+   "item": "food_ready_to_eat",
+   "why": "Ration bars need no stove, water or fridge, so they are food that needs no cooking."
+  },
+  {
+   "id": "rain-shell",
+   "item": "rain_gear",
+   "why": "Packable waterproof rain protection is the raincoat/poncho of the scope."
+  },
+  {
+   "id": "emergency-bivvy",
+   "item": "emergency_blanket",
+   "why": "A heat-reflecting emergency blanket or bivvy is the space/foil/thermal blanket; guides word it 'two emergency space blankets or one bivy sack'."
+  },
+  {
+   "id": "keychain-light",
+   "item": "flashlight",
+   "why": "A keychain or pocket light is a small torch/flashlight (guides list penlight, small flashlight)."
+  },
+  {
+   "id": "paper-map-compass",
+   "item": "map",
+   "why": "A paper street map (with compass) is the scope 'paper map of the area'."
+  },
+  {
+   "id": "first-aid-kit-bag",
+   "item": "first_aid_kit",
+   "why": "A first-aid kit, which the scope names directly."
+  },
+  {
+   "id": "first-aid-kit-home",
+   "item": "first_aid_kit",
+   "why": "A home first-aid kit, which the scope names directly."
+  },
+  {
+   "id": "respirator-n95",
+   "item": "face_masks",
+   "why": "N95 respirators, which the scope names."
+  },
+  {
+   "id": "multi-tool",
+   "item": "multi_tool",
+   "why": "A home multi-tool with pliers, blade and scissors is exactly the multi-purpose tool/pocket knife the scope defines."
+  },
+  {
+   "id": "multi-tool-bladeless",
+   "item": "multi_tool",
+   "why": "A bladeless pocket tool with pliers, scissors and screwdrivers is still a multi-purpose tool, and the scope covers multi-tools and scissors."
+  },
+  {
+   "id": "whistle",
+   "item": "whistle",
+   "why": "A safety whistle to signal for help is the item exactly."
+  },
+  {
+   "id": "work-gloves",
+   "item": "work_gloves",
+   "why": "Gloves for moving broken glass and debris are the heavy work gloves the scope defines."
+  },
+  {
+   "id": "document-pouch",
+   "item": "fireproof_document_box",
+   "why": "A waterproof document pouch is the container for documents, and the scope says it includes 'strong bags for documents'. The product is the container, not the copies."
+  },
+  {
+   "id": "fire-chest",
+   "item": "fireproof_document_box",
+   "why": "A fire-resistant chest for papers at home is the scope's 'fire- and waterproof box for documents'."
+  },
+  {
+   "id": "pocket-radio",
+   "item": "radio",
+   "why": "A broadcast/NOAA radio for the bag is the battery or crank radio of the scope."
+  },
+  {
+   "id": "eye-protection",
+   "item": "eye_protection",
+   "why": "Sealed eye protection against dust, ash and grit is the goggles/safety glasses item in the scope."
+  },
+  {
+   "id": "car-blanket",
+   "item": "blankets",
+   "why": "A blanket for the car is a blanket, within 'Blankets, sleeping bags, bedding'."
+  },
+  {
+   "id": "child-headlamp",
+   "item": "flashlight",
+   "why": "A child's headlamp is a headlamp, which the flashlight scope names."
+  },
+  {
+   "id": "infant-formula-ready",
+   "item": "baby_supplies",
+   "why": "Infant formula is the first thing the baby-supplies scope lists."
+  },
+  {
+   "id": "diaper-kit",
+   "item": "baby_supplies",
+   "why": "A diaper-changing kit is diapers and wipes, which the scope lists."
+  },
+  {
+   "id": "pet-carrier",
+   "item": "pet_supplies",
+   "why": "A carrier is the first thing the pet-supplies scope lists."
+  },
+  {
+   "id": "pet-harness-leash",
+   "item": "pet_supplies",
+   "why": "A leash and harness, which the scope covers."
+  },
+  {
+   "id": "pet-bowl-food",
+   "item": "pet_supplies",
+   "why": "A travel bowl and food carrier fall under the scope's bowls; the product is a container, not the food."
+  },
+  {
+   "id": "pet-litter-portable",
+   "item": "pet_supplies",
+   "why": "A portable litter tray and litter, which the scope lists."
+  },
+  {
+   "id": "water-container-rigid",
+   "item": "water_containers",
+   "why": "Rigid containers for storing water are what the scope means by containers to store water."
+  },
+  {
+   "id": "water-sealed-bottled",
+   "item": "water",
+   "why": "Factory-sealed bottled water stored for drinking is stored drinking water itself."
+  },
+  {
+   "id": "water-bathtub-bladder",
+   "item": "water_containers",
+   "why": "A sealed bladder is a container for storing water, like the taxonomy's collapsible water tank."
+  },
+  {
+   "id": "water-carry-collapsible",
+   "item": "water_containers",
+   "why": "Collapsible carriers are containers for carrying water; the scope covers carrying, and the taxonomy has collapsible tanks and containers for water points."
+  },
+  {
+   "id": "water-filter-portable",
+   "item": "water_filter",
+   "why": "The scope names portable water filters."
+  },
+  {
+   "id": "water-filter-household",
+   "item": "water_filter",
+   "why": "The scope names gravity water filters."
+  },
+  {
+   "id": "water-treatment-tablets",
+   "item": "water_treatment",
+   "why": "Purification tablets for treating water are named in the scope."
+  },
+  {
+   "id": "water-bleach",
+   "item": "water_treatment",
+   "why": "Plain unscented bleach used to disinfect water is named in the scope."
+  },
+  {
+   "id": "toilet-seat-bucket",
+   "item": "emergency_toilet",
+   "why": "A bucket or folding emergency toilet is the scope's bucket or portable toilet."
+  },
+  {
+   "id": "toilet-bag-kits",
+   "item": "emergency_toilet",
+   "why": "Toilet bags with a gelling agent are named in the scope."
+  },
+  {
+   "id": "toilet-liner-bags",
+   "item": "garbage_bags",
+   "why": "Plain heavy-duty bags for waste fit the scope; the taxonomy has garbage bags for personal sanitation and plastic bags for human waste."
+  },
+  {
+   "id": "toilet-absorbent",
+   "item": "emergency_toilet",
+   "why": "Cover material or absorbent for waste is in the scope, which lists absorbent, kitty litter and sawdust."
+  },
+  {
+   "id": "trash-bags-contractor",
+   "item": "garbage_bags",
+   "why": "Heavy-duty contractor trash bags are the scope's heavy-duty bags for waste; the taxonomy has the wording heavy-duty contractor trash bags."
+  },
+  {
+   "id": "gloves-disposable",
+   "item": "gloves_disposable",
+   "why": "Disposable nitrile gloves, which the scope names."
+  },
+  {
+   "id": "hand-sanitizer",
+   "item": "hand_sanitizer",
+   "why": "It is alcohol hand gel."
+  },
+  {
+   "id": "body-wipes",
+   "item": "wet_wipes",
+   "why": "Rinse-free bathing wipes are wipes for washing, as the scope defines them."
+  },
+  {
+   "id": "disinfectant-surface",
+   "item": "disinfectant",
+   "why": "A surface disinfectant for cleaning is the scope's disinfectant for cleaning."
+  },
+  {
+   "id": "menstrual-backup",
+   "item": "menstrual_products",
+   "why": "Menstrual supplies are the scope's pads, tampons and feminine supplies."
+  },
+  {
+   "id": "power-bank",
+   "item": "power_bank",
+   "why": "A USB power bank for phones is the item's scope verbatim."
+  },
+  {
+   "id": "solar-panel-portable",
+   "item": "solar_charger",
+   "why": "Scope includes 'Solar panel', and guides word it 'portable solar panel' / 'small solar panels for recharging devices'."
+  },
+  {
+   "id": "car-power-inverter",
+   "item": "car_charger",
+   "why": "Its main job is charging phones from the car's 12 V socket, which is the car charger scope."
+  },
+  {
+   "id": "usb-charging-kit",
+   "item": "phone_charger",
+   "why": "Wall charger and cables for phones is the charger/cables part of the scope, matching guide wordings 'phone charger', 'charging cable'."
+  },
+  {
+   "id": "headlamp",
+   "item": "flashlight",
+   "why": "Scope explicitly includes headlamps (Torch, flashlight, headlamp)."
+  },
+  {
+   "id": "flashlight",
+   "item": "flashlight",
+   "why": "Handheld flashlights are exactly the torch/flashlight the scope defines."
+  },
+  {
+   "id": "lantern",
+   "item": "lantern",
+   "why": "Room lanterns are the battery or camping lantern of the scope."
+  },
+  {
+   "id": "batteries-disposable",
+   "item": "batteries",
+   "why": "Spare disposable cells for lights and radios are the extra batteries of the scope."
+  },
+  {
+   "id": "batteries-rechargeable-kit",
+   "item": "batteries",
+   "why": "Rechargeable AA/AAA cells are spare batteries for torches and radios; guides also word it 'rechargeable batteries and spare batteries'."
+  },
+  {
+   "id": "emergency-radio",
+   "item": "radio",
+   "why": "An emergency radio with NOAA weather band is in the scope."
+  },
+  {
+   "id": "night-lights-power-failure",
+   "item": "auto_emergency_light",
+   "why": "Plug-in lights that switch on in a blackout are named in the scope."
+  },
+  {
+   "id": "co-alarm",
+   "item": "co_alarm",
+   "why": "A CO alarm is the CO detector in the scope."
+  },
+  {
+   "id": "smoke-co-combo-alarm",
+   "item": "smoke_alarm",
+   "why": "A combination unit certified to UL 217 is a smoke alarm; it is mapped here and not also to co_alarm, because a pick gets only one item."
+  },
+  {
+   "id": "smoke-alarm",
+   "item": "smoke_alarm",
+   "why": "A UL 217 smoke alarm is the smoke detector/alarm in the scope."
+  },
+  {
+   "id": "fire-extinguisher",
+   "item": "fire_extinguisher",
+   "why": "A home ABC extinguisher is the fire extinguisher the scope names."
+  },
+  {
+   "id": "plastic-sheeting-tape",
+   "item": "plastic_sheeting",
+   "why": "Plastic sheeting and duct tape for sealing a room is the scope verbatim."
+  },
+  {
+   "id": "air-purifier-hepa",
+   "item": "air_purifier",
+   "why": "A portable HEPA air cleaner is named directly in the scope."
+  },
+  {
+   "id": "sleeping-bag",
+   "item": "blankets",
+   "why": "Scope names sleeping bags."
+  },
+  {
+   "id": "battery-fan",
+   "item": "cooling_devices",
+   "why": "A battery fan is a fan, named in the scope."
+  },
+  {
+   "id": "cooler",
+   "item": "cooler",
+   "why": "The item is defined as 'Cooler, cool bag, ice packs, thermometer for fridge'; the product is a cooler. Added by the owner's session after one skeptic objected that the guides' wordings are mostly about ice."
+  },
+  {
+   "id": "manual-can-opener",
+   "item": "can_opener",
+   "why": "It is a non-electric can opener."
+  },
+  {
+   "id": "two-way-radios",
+   "item": "two_way_radio",
+   "why": "Handheld two-way radios are the walkie-talkies of the scope."
+  }
+ ],
+ "actions": [
+  {
+   "id": "BG-04",
+   "item": "go_bag",
+   "why": "Packing the grab bag from the list produces the ready-packed evacuation bag the scope defines."
+  },
+  {
+   "id": "BG-08",
+   "item": "car_kit",
+   "why": "Building the car kit is the scope 'a kit kept in the car (jumper cables, shovel, etc.)'."
+  },
+  {
+   "id": "BG-22",
+   "item": "car_fuel",
+   "why": "Keeping the gas tank at least half full is word for word the scope."
+  },
+  {
+   "id": "BG-10",
+   "item": "baby_supplies",
+   "why": "The infant and toddler add-on is a pack of baby supplies."
+  },
+  {
+   "id": "BG-11",
+   "item": "pet_supplies",
+   "why": "Packing the pet bag means gathering carrier, food, ID and records, which is the pet-supplies item."
+  },
+  {
+   "id": "BG-14",
+   "item": "act_know_kit_location",
+   "why": "Keeping the grab bag by the door is the wording 'placez votre kit dans un endroit facile d'accès'."
+  },
+  {
+   "id": "BG-16",
+   "item": "act_rotate_supplies",
+   "why": "Checking grab-bag dates twice a year and swapping clothing matches the wordings 'check go bag contents every six months' and changing clothing in the go bag."
+  },
+  {
+   "id": "BG-19",
+   "item": "sturdy_shoes",
+   "why": "Its main job is keeping walking shoes at work, a wording guides use for sturdy shoes ('comfortable walking shoes at your workplace')."
+  },
+  {
+   "id": "BG-20",
+   "item": "child_id_card",
+   "why": "Putting an ID card with contact details in each child's bag is the item."
+  },
+  {
+   "id": "BG-21",
+   "item": "map",
+   "why": "Putting a paper map with routes marked in the grab bag has the paper local map as its main job."
+  },
+  {
+   "id": "U4-08",
+   "item": "cooler",
+   "why": "Its main job is keeping frozen water and a cooler ready; the taxonomy merges wordings about ice and water bottles in the freezer into this item."
+  },
+  {
+   "id": "U4-09",
+   "item": "beverages",
+   "why": "Its main job is keeping powdered drink mix, which the scope names."
+  },
+  {
+   "id": "X4-08",
+   "item": "water",
+   "why": "Its main job is storing drinking water, here bought sealed."
+  },
+  {
+   "id": "X4-10",
+   "item": "water_hygiene",
+   "why": "Its main job is setting a separate water budget for washing, apart from drinking water, which is exactly this item's scope."
+  },
+  {
+   "id": "U4-17",
+   "item": "act_rotate_supplies",
+   "why": "Replacing stored water every six months is a taxonomy wording of this item ('change stored water every six months')."
+  },
+  {
+   "id": "U4-23",
+   "item": "act_locate_water_sources",
+   "why": "Learning where extra water sits in the home is the scope's 'water inside the home' (wordings: ice cubes, hot water tank, pipes)."
+  },
+  {
+   "id": "U4-24",
+   "item": "act_utilities_shutoff",
+   "why": "Finding and shutting the main water valve is one of the utilities the scope names."
+  },
+  {
+   "id": "X4-05",
+   "item": "act_locate_water_sources",
+   "why": "Finding where public water would be handed out is the scope's 'know nearby water supply points'."
+  },
+  {
+   "id": "U4-31",
+   "item": "act_secure_home",
+   "why": "Strapping the water heater matches the wordings 'anchor water heater' and 'bolt down water heater'."
+  },
+  {
+   "id": "U4-32",
+   "item": "act_heating_maintenance",
+   "why": "Flushing the water heater each year is servicing a hot-water appliance; the guides' wordings include 'flush your water heater annually'."
+  },
+  {
+   "id": "X3-01",
+   "item": "food_ready_to_eat",
+   "why": "Its main job is stocking food that needs no cooking."
+  },
+  {
+   "id": "U3-04",
+   "item": "act_build_supplies",
+   "why": "Adding one extra item each grocery trip is the scope's 'add a few items each shopping trip'."
+  },
+  {
+   "id": "U3-08",
+   "item": "baby_supplies",
+   "why": "Stocking infant food or formula and the water to make it is the item."
+  },
+  {
+   "id": "U3-11",
+   "item": "act_rotate_supplies",
+   "why": "Rotating stored food before it expires is the scope's 'replace water and food on a schedule' (taxonomy: 'check expiration dates and rotate food out')."
+  },
+  {
+   "id": "X3-07",
+   "item": "act_rotate_supplies",
+   "why": "A self-rotating everyday pantry is the 'daily stockpile' / first-in-first-out rotation that the item covers."
+  },
+  {
+   "id": "U3-12",
+   "item": "act_plan_cooking_without_power",
+   "why": "Choosing a main and a backup way to get a meal without power is planning how to prepare food during an outage."
+  },
+  {
+   "id": "U3-14",
+   "item": "food_special_diet",
+   "why": "Its main job is planning food for allergies, medical diets and food customs, which matches the scope."
+  },
+  {
+   "id": "U3-15",
+   "item": "utensils",
+   "why": "Its main job is keeping disposable plates, cups and utensils, which the scope names."
+  },
+  {
+   "id": "U3-21",
+   "item": "matches_lighter",
+   "why": "Its main job is keeping matches and lighters ready to light a stove."
+  },
+  {
+   "id": "U3-22",
+   "item": "fire_extinguisher",
+   "why": "The action's main job is having a fire extinguisher within reach where you cook."
+  },
+  {
+   "id": "U3-24",
+   "item": "cooking_fuel",
+   "why": "Its main job is choosing and stocking fuel for an outdoor stove or grill."
+  },
+  {
+   "id": "U3-28",
+   "item": "can_opener",
+   "why": "Its main job is buying a hand-operated can opener."
+  },
+  {
+   "id": "X5-02",
+   "item": "emergency_toilet",
+   "why": "Its main job is setting up a bag toilet in the toilet bowl, matching the taxonomy wordings about fitting a plastic bag in the bowl."
+  },
+  {
+   "id": "X5-03",
+   "item": "emergency_toilet",
+   "why": "Its main job is stocking toilet bags, which the scope names."
+  },
+  {
+   "id": "U5-06",
+   "item": "menstrual_products",
+   "why": "Its main job is planning a supply of period products."
+  },
+  {
+   "id": "U5-07",
+   "item": "gloves_disposable",
+   "why": "Stocking non-latex disposable gloves is the item."
+  },
+  {
+   "id": "U5-13",
+   "item": "act_know_plumbing",
+   "why": "Finding the septic system and learning its trouble signs matches the wordings 'know where your septic system is and what it consists of'."
+  },
+  {
+   "id": "U5-14",
+   "item": "act_know_plumbing",
+   "why": "Asking the HOA or property manager about pit-toilet sites matches the scope's latrine sites and the wording 'HOAs, property managers ... pre-identify latrine locations'."
+  },
+  {
+   "id": "U5-19",
+   "item": "emergency_toilet",
+   "why": "Its main job is setting up a bucket toilet."
+  },
+  {
+   "id": "PL-02",
+   "item": "power_bank",
+   "why": "Its main job is keeping a charged power bank for every phone."
+  },
+  {
+   "id": "PL-07",
+   "item": "lantern",
+   "why": "Its main job is lighting a room with battery lanterns."
+  },
+  {
+   "id": "PL-09",
+   "item": "batteries",
+   "why": "Its main job is stocking spare batteries for each light and radio."
+  },
+  {
+   "id": "PL-10",
+   "item": "batteries",
+   "why": "Its main job is adding rechargeable spare cells for lights and radios."
+  },
+  {
+   "id": "PL-11",
+   "item": "auto_emergency_light",
+   "why": "Its main job is installing plug-in power-failure lights."
+  },
+  {
+   "id": "PL-13",
+   "item": "act_charge_devices",
+   "why": "Charging everything before forecast severe weather is keeping devices and power banks charged."
+  },
+  {
+   "id": "PL-21",
+   "item": "cooling_devices",
+   "why": "Its main job is keeping a battery or USB fan."
+  },
+  {
+   "id": "HC-02",
+   "item": "act_heat_plan",
+   "why": "Picking the cool room is the scope's 'identify the coolest room'."
+  },
+  {
+   "id": "HC-03",
+   "item": "act_weatherize_home",
+   "why": "Shading windows from the outside matches the scope's reflective window film and the wordings 'exterior covers or reflective films that block the sun from windows'."
+  },
+  {
+   "id": "HC-07",
+   "item": "act_heat_plan",
+   "why": "Listing cool places you can walk to is the scope's 'places in the community to get cool'."
+  },
+  {
+   "id": "HC-09",
+   "item": "water",
+   "why": "Its main job is storing drinking water, with more allowed for hot weather."
+  },
+  {
+   "id": "HC-10",
+   "item": "act_heat_plan",
+   "why": "Finding the cooler spots lower in the building is identifying the coolest places to go in heat."
+  },
+  {
+   "id": "HC-14",
+   "item": "act_plan_heating",
+   "why": "Picking a warm room is the scope's 'one room to keep warm' without power."
+  },
+  {
+   "id": "HC-15",
+   "item": "act_weatherize_home",
+   "why": "Insulating the warm room by covering glass and blocking drafts is insulation and weather-stripping."
+  },
+  {
+   "id": "HC-19",
+   "item": "act_plan_heating",
+   "why": "Knowing the only safe heat source without grid power is the scope's back-up heating plan."
+  },
+  {
+   "id": "HC-22",
+   "item": "co_alarm",
+   "why": "The action's main job is installing a carbon monoxide alarm."
+  },
+  {
+   "id": "AR-03",
+   "item": "air_purifier",
+   "why": "The action's main job is running a HEPA air cleaner in the clean room."
+  },
+  {
+   "id": "AR-05",
+   "item": "face_masks",
+   "why": "Keeping N95 respirators for everyone is the face-masks item."
+  },
+  {
+   "id": "AR-08",
+   "item": "act_shelter_in_place",
+   "why": "Learning the shelter-in-place steps for a chemical release is the item."
+  },
+  {
+   "id": "AR-09",
+   "item": "act_shelter_in_place",
+   "why": "Choosing and preparing a seal-up room is the scope's 'seal a room'."
+  },
+  {
+   "id": "AR-18",
+   "item": "iodine_tablets",
+   "why": "Getting potassium iodide the official way, to take only when officials say so, matches the scope exactly."
+  },
+  {
+   "id": "U7-07",
+   "item": "first_aid_kit",
+   "why": "The action's main job is building the home first-aid kit."
+  },
+  {
+   "id": "X7-04",
+   "item": "otc_meds",
+   "why": "Keeping a pack of each basic over-the-counter medicine is the item."
+  },
+  {
+   "id": "U7-09",
+   "item": "first_aid_kit",
+   "why": "The action's main job is building a first-aid kit for the bag."
+  },
+  {
+   "id": "U7-11",
+   "item": "act_first_aid_training",
+   "why": "Booking and taking a first-aid and CPR class is the item exactly."
+  },
+  {
+   "id": "HC-23",
+   "item": "act_test_alarms",
+   "why": "Checking that every smoke alarm sounds when tested is the alarm testing in the scope."
+  },
+  {
+   "id": "HR-02",
+   "item": "act_building_fire_safety",
+   "why": "Reading the building's fire safety plan is learning the building's fire safety, as the scope describes."
+  },
+  {
+   "id": "HR-03",
+   "item": "act_building_fire_safety",
+   "why": "Finding out whether the building has sprinklers is named in the scope and in the guides' wordings."
+  },
+  {
+   "id": "HR-12",
+   "item": "act_building_fire_safety",
+   "why": "Keeping hallways, landings and stairs clear is the scope's 'keep exits clear'."
+  },
+  {
+   "id": "HR-15",
+   "item": "act_utilities_shutoff",
+   "why": "Learning the shut-offs inside your own unit is knowing how to turn off utilities."
+  },
+  {
+   "id": "HR-26",
+   "item": "act_insurance",
+   "why": "Checking that the policy pays for living somewhere else is a review of home/renter's coverage."
+  },
+  {
+   "id": "U6-01",
+   "item": "act_secure_home",
+   "why": "Anchoring tall furniture is the scope's 'anchor furniture'."
+  },
+  {
+   "id": "U6-05",
+   "item": "utility_wrench",
+   "why": "The action's main job is keeping a wrench beside the gas and water shut-offs, which is exactly the scope."
+  },
+  {
+   "id": "U6-06",
+   "item": "multi_tool",
+   "why": "The action's only job is keeping a multi-tool at home."
+  },
+  {
+   "id": "U6-08",
+   "item": "duct_tape",
+   "why": "The action's main job is keeping a roll of duct tape for repairs."
+  },
+  {
+   "id": "U6-11",
+   "item": "act_learn_fire_extinguisher",
+   "why": "Teaching everyone at home to use the extinguisher is learning to use a fire extinguisher."
+  },
+  {
+   "id": "X6-05",
+   "item": "act_learn_fire_extinguisher",
+   "why": "Finding the building's extinguishers and hose reels matches the scope's 'know where extinguishers ... are' and its standpipes."
+  },
+  {
+   "id": "U6-12",
+   "item": "blankets",
+   "why": "Its main job is keeping a sleeping bag or warm blankets for each person."
+  },
+  {
+   "id": "U6-15",
+   "item": "tent",
+   "why": "Its main job is keeping a tent or tarps for shelter."
+  },
+  {
+   "id": "U6-16",
+   "item": "act_evacuation_routes",
+   "why": "Learning how to find an open public shelter is 'know where shelters are'."
+  },
+  {
+   "id": "U6-18",
+   "item": "act_evacuation_routes",
+   "why": "Working out ways out from home, work, school and the neighbourhood is 'plan routes out'."
+  },
+  {
+   "id": "U6-20",
+   "item": "act_pets_plan",
+   "why": "Listing where pets could stay is planning pet-friendly shelter."
+  },
+  {
+   "id": "U6-23",
+   "item": "act_utilities_shutoff",
+   "why": "Showing every capable person how to shut off utilities is the item."
+  },
+  {
+   "id": "U6-27",
+   "item": "act_secure_home",
+   "why": "Hunting for home hazards and fixing them is 'reduce home hazards'."
+  },
+  {
+   "id": "U6-31",
+   "item": "act_utilities_shutoff",
+   "why": "Practising switching off the breakers is knowing how to turn off electricity, which the scope names."
+  },
+  {
+   "id": "U6-32",
+   "item": "act_utilities_shutoff",
+   "why": "Learning to turn off the gas is one of the three utilities the scope names."
+  },
+  {
+   "id": "X6-06",
+   "item": "act_identify_safe_spots",
+   "why": "Picking a tornado shelter spot at home matches the guides' wordings 'determine the best location in home ... to shelter from a tornado'."
+  },
+  {
+   "id": "U2-01",
+   "item": "act_know_risks",
+   "why": "Finding out which hazards are likely where you live is the item."
+  },
+  {
+   "id": "U2-02",
+   "item": "act_out_of_area_contact",
+   "why": "Its whole job is choosing the out-of-area contact everyone checks in with."
+  },
+  {
+   "id": "U2-03",
+   "item": "act_evacuation_routes",
+   "why": "Drawing your ways out of the neighbourhood is planning evacuation routes."
+  },
+  {
+   "id": "U2-05",
+   "item": "act_communication_plan",
+   "why": "Agreeing how to reach each other when apart is the family communication plan."
+  },
+  {
+   "id": "U2-09",
+   "item": "act_alerts",
+   "why": "Signing up for city or county emergency alerts is the core of the item."
+  },
+  {
+   "id": "U2-10",
+   "item": "act_alerts",
+   "why": "Switching on Wireless Emergency Alerts is registering for official alerts."
+  },
+  {
+   "id": "U2-11",
+   "item": "act_alerts",
+   "why": "Registering with OR-Alert is signing up for an official alert system."
+  },
+  {
+   "id": "U2-12",
+   "item": "act_alerts",
+   "why": "Installing an official earthquake early-warning app is registering for alerts (taxonomy includes 'disaster apps')."
+  },
+  {
+   "id": "U2-14",
+   "item": "act_alerts",
+   "why": "Following the local emergency management office is knowing official channels, which the scope names."
+  },
+  {
+   "id": "U2-15",
+   "item": "act_practice",
+   "why": "Talking the plan through every three months is 'review the plan regularly'."
+  },
+  {
+   "id": "U2-19",
+   "item": "act_special_needs_plan",
+   "why": "Planning around the aids and devices people rely on is planning for disability and medical needs."
+  },
+  {
+   "id": "U2-27",
+   "item": "act_practice",
+   "why": "Repeating the rehearsal every few months is practising the plan with children."
+  },
+  {
+   "id": "U2-29",
+   "item": "kit_container",
+   "why": "Keeping home supplies together in a lidded bin is the scope 'box, bin or tub to store home supplies'."
+  },
+  {
+   "id": "U2-32",
+   "item": "water_containers",
+   "why": "Its main job is collecting containers that are safe for drinking water."
+  },
+  {
+   "id": "U2-34",
+   "item": "water",
+   "why": "Its main job is building a stored drinking-water supply for everyone in the household."
+  },
+  {
+   "id": "U2-38",
+   "item": "food",
+   "why": "Its main job is building a stored food supply for everyone."
+  },
+  {
+   "id": "U2-39",
+   "item": "flashlight",
+   "why": "Its main job is a battery light (flashlight/headlamp) for each person; the room lantern is a secondary add-on."
+  },
+  {
+   "id": "U2-40",
+   "item": "radio",
+   "why": "Its main job is putting a battery, hand-crank or solar radio in the kit."
+  },
+  {
+   "id": "U2-43",
+   "item": "baby_supplies",
+   "why": "Adding what a baby or small child needs to the kit is the baby-supplies item."
+  },
+  {
+   "id": "U2-49",
+   "item": "matches_lighter",
+   "why": "Its main job is keeping matches or a lighter, sealed waterproof."
+  },
+  {
+   "id": "U2-53",
+   "item": "solar_charger",
+   "why": "Its main job is adding a solar charger to the kit."
+  },
+  {
+   "id": "U2-63",
+   "item": "garbage_bags",
+   "why": "Its main job is stocking heavy-duty garbage bags."
+  },
+  {
+   "id": "U2-64",
+   "item": "disinfectant",
+   "why": "Its main job is stocking a surface disinfectant for cleaning."
+  },
+  {
+   "id": "U2-66",
+   "item": "hygiene_items",
+   "why": "Soap is the first thing the scope names, and the taxonomy has the wording bar soap."
+  },
+  {
+   "id": "U2-78",
+   "item": "act_digital_backup",
+   "why": "Backing up important files to an external drive matches the wording 'important files backed up on an external hard drive'."
+  },
+  {
+   "id": "U2-79",
+   "item": "entertainment",
+   "why": "Packing books, games and comfort items for days without power is mainly the scope 'books, cards, games, puzzles'."
+  },
+  {
+   "id": "U2-89",
+   "item": "act_meeting_place",
+   "why": "Choosing two meeting places is the item."
+  },
+  {
+   "id": "U2-93",
+   "item": "act_transport_alternatives",
+   "why": "Writing down three ways to travel and what each needs is planning how to get around if the usual transport is disrupted."
+  },
+  {
+   "id": "X2-07",
+   "item": "act_kits_elsewhere",
+   "why": "Keeping a small kit at work is a smaller workplace kit."
+  },
+  {
+   "id": "X2-06",
+   "item": "emergency_plan_copy",
+   "why": "Keeping the plan on paper (and offline) is having a written copy of the household plan, matching wordings like 'paper copy of the emergency plan'."
+  },
+  {
+   "id": "U2-97",
+   "item": "act_utilities_shutoff",
+   "why": "Finding the breaker panel, water valves and gas valve is knowing where to shut off utilities."
+  },
+  {
+   "id": "U2-99",
+   "item": "act_know_kit_location",
+   "why": "Keeping the bags by the way out and marking them on the home sketch is keeping the kit in an easy-to-reach, known place."
+  },
+  {
+   "id": "U2-105",
+   "item": "eyeglasses",
+   "why": "A spare pair of glasses is the item."
+  },
+  {
+   "id": "U2-111",
+   "item": "act_alerts",
+   "why": "Its main job is signing up for alerts in an accessible form."
+  },
+  {
+   "id": "U2-114",
+   "item": "act_pets_plan",
+   "why": "Tagging, chipping and crating each pet is the scope's pet ID and microchip."
+  },
+  {
+   "id": "U2-131",
+   "item": "act_pets_plan",
+   "why": "Listing boarding kennels is planning where pets can be sheltered."
+  },
+  {
+   "id": "U2-132",
+   "item": "act_pets_plan",
+   "why": "Listing pet-friendly hotels on the way out is planning pet-friendly shelter."
+  },
+  {
+   "id": "U2-135",
+   "item": "act_alerts",
+   "why": "Learning the ways a warning will reach you is knowing the official warning channels."
+  },
+  {
+   "id": "U2-147",
+   "item": "contact_list",
+   "why": "An emergency numbers sheet per person is a written contact list; taxonomy has 'emergency numbers list for each household member'."
+  },
+  {
+   "id": "U2-159",
+   "item": "act_practice",
+   "why": "A leave-the-home drill is a household evacuation drill."
+  },
+  {
+   "id": "U2-160",
+   "item": "act_practice",
+   "why": "Repeating the drill from other rooms and exits is drilling the plan."
+  },
+  {
+   "id": "MD-01",
+   "item": "cash",
+   "why": "Setting aside emergency cash in small bills is exactly the scope 'cash in small notes/coins'."
+  },
+  {
+   "id": "MD-02",
+   "item": "documents",
+   "why": "Copies of ID for the bag are the first thing the scope names (copies of ID) and the action's whole job is making those copies."
+  },
+  {
+   "id": "MD-03",
+   "item": "act_digital_backup",
+   "why": "Scanning key documents into protected storage is the item exactly."
+  },
+  {
+   "id": "MD-04",
+   "item": "documents",
+   "why": "Keeping paper copies of key documents in a water-resistant pouch is the scope 'copies of ID, insurance... in a waterproof bag'."
+  },
+  {
+   "id": "MD-05",
+   "item": "act_insurance",
+   "why": "Checking what renters or contents insurance covers is the scope's review of home/renter's insurance and coverage."
+  },
+  {
+   "id": "MD-06",
+   "item": "act_home_inventory",
+   "why": "Filming the home room by room is the photo inventory of belongings for insurance."
+  },
+  {
+   "id": "MD-08",
+   "item": "act_cybersecurity",
+   "why": "A password manager and multi-factor sign-in are the scope's strong passwords and MFA."
+  },
+  {
+   "id": "MD-10",
+   "item": "act_ice_contacts",
+   "why": "Filling in the phone's Medical ID and emergency contacts matches the scope 'ICE contacts, Medical ID ... stored in every phone'."
+  },
+  {
+   "id": "MD-13",
+   "item": "payment_cards",
+   "why": "Carrying a second way to pay is the scope 'credit/debit cards, cheques, alternative ways to pay'."
+  },
+  {
+   "id": "MD-17",
+   "item": "act_insurance",
+   "why": "Asking about flood insurance is a coverage check, and the guides' wordings include 'consider flood insurance'."
+  },
+  {
+   "id": "CM-02",
+   "item": "contact_list",
+   "why": "A paper contact card for everyone is the scope's 'paper list of phone numbers and contacts' (taxonomy wordings include contact cards for each family member)."
+  },
+  {
+   "id": "CM-03",
+   "item": "act_communication_plan",
+   "why": "Check-in times and a no-contact fallback are backup ways to reach each other."
+  },
+  {
+   "id": "CM-06",
+   "item": "two_way_radio",
+   "why": "Its main job is getting two-way radios."
+  },
+  {
+   "id": "CM-09",
+   "item": "act_communication_plan",
+   "why": "One household group chat is the wording 'virtual meeting place (private group chat)'."
+  },
+  {
+   "id": "FN-02",
+   "item": "baby_supplies",
+   "why": "Stocking diapers and wipes is the item."
+  },
+  {
+   "id": "FN-07",
+   "item": "act_school_plans",
+   "why": "Getting each school and childcare's reunification plan is learning their emergency plans."
+  },
+  {
+   "id": "FN-08",
+   "item": "act_teach_children_emergency",
+   "why": "Teaching children their address, parents' numbers and when to call 911 is exactly what the scope describes."
+  },
+  {
+   "id": "FN-10",
+   "item": "act_talk_with_children",
+   "why": "Talking children through the plan is talking with them about emergencies and involving them in the planning."
+  },
+  {
+   "id": "FN-12",
+   "item": "prescription_meds",
+   "why": "Building a buffer of regular medicines with the prescriber is stocking a supply of prescription medicines."
+  },
+  {
+   "id": "FN-16",
+   "item": "medical_id",
+   "why": "Wearing or carrying a medical ID bracelet or card is the item."
+  },
+  {
+   "id": "FN-17",
+   "item": "act_special_needs_plan",
+   "why": "Building a support network of three people is the scope's 'personal support network'."
+  },
+  {
+   "id": "FN-22",
+   "item": "pet_food",
+   "why": "Stocking pet food and water for the target days is the item; litter is a small add-on."
+  },
+  {
+   "id": "NB-01",
+   "item": "act_neighbours",
+   "why": "Swapping numbers with neighbours builds a neighbour network."
+  },
+  {
+   "id": "NB-02",
+   "item": "act_neighbours",
+   "why": "A floor contact list with buddies is a community network for checking on neighbours."
+  },
+  {
+   "id": "NB-10",
+   "item": "act_practice",
+   "why": "A yearly stair walk or building drill is a drill (taxonomy: 'building disaster preparedness drills held regularly')."
+  },
+  {
+   "id": "NB-12",
+   "item": "act_neighbours",
+   "why": "Briefing new neighbours is getting to know and helping neighbours."
+  },
+  {
+   "id": "U8-04",
+   "item": "act_alerts",
+   "why": "Learning what outdoor sirens sound like is 'learn sirens/warning signals'."
+  },
+  {
+   "id": "U8-05",
+   "item": "act_alerts",
+   "why": "Learning what a ShakeAlert warning is and how to respond is knowing a warning signal."
+  },
+  {
+   "id": "U8-06",
+   "item": "act_neighbours",
+   "why": "Talking with neighbours about plans, skills and who needs help is getting to know and helping them."
+  },
+  {
+   "id": "X8-03",
+   "item": "act_verify_information",
+   "why": "Checking before you share is the item exactly."
+  },
+  {
+   "id": "U8-10",
+   "item": "act_alerts",
+   "why": "Keeping the local alert registration current is part of signing up for alerts."
+  },
+  {
+   "id": "U8-11",
+   "item": "act_alerts",
+   "why": "Adding more addresses to an alert registration is signing up for alerts."
+  },
+  {
+   "id": "U1-06",
+   "item": "act_secure_home",
+   "why": "Earthquake latches on cabinets secure heavy objects in the home."
+  },
+  {
+   "id": "U1-09",
+   "item": "act_utilities_shutoff",
+   "why": "Talking through who can shut off power, water and gas is knowing how to shut off the utilities."
+  },
+  {
+   "id": "U1-44",
+   "item": "warm_clothing",
+   "why": "Its main job is making sure everyone has warm clothes."
+  },
+  {
+   "id": "U1-46",
+   "item": "act_utilities_shutoff",
+   "why": "Confirming every adult can find and close the shut-offs is knowing how to shut off utilities."
+  },
+  {
+   "id": "X1-04",
+   "item": "act_practice",
+   "why": "A lights-out evening is the 'camping at home: spend one day using stocked goods' rehearsal in the taxonomy wordings."
+  },
+  {
+   "id": "U1-47",
+   "item": "act_mental_preparedness",
+   "why": "Learning a practiced calming routine and writing calm notes to yourself is the scope's psychological preparation and calming techniques."
+  }
+ ]
+}

@@ -3,7 +3,7 @@
     { "title": "Tell the site about your household", "ids": ["X1-06"] },
     { "title": "Turn on phone alerts and join your local alert system", "ids": ["U2-10", "U2-09"] },
     { "title": "Store the first three days of water", "ids": ["U4-11", "U2-33"] },
-    { "title": "Put shoes and a light beside every bed", "ids": ["U6-22"] },
+    { "title": "Get a light for each person and keep one by each bed", "ids": ["U2-39"] },
     { "title": "Keep a charged power bank for every phone", "ids": ["PL-02"] },
     { "title": "Test the smoke alarm and add a carbon monoxide alarm", "ids": ["HC-23", "HC-22"] },
     { "title": "Find and walk your stairwells, and read the building's fire plan", "ids": ["HR-04", "HR-05", "HR-02"] },

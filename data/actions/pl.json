@@ -122,7 +122,7 @@
     {
       "id": "PL-06",
       "level": 2,
-      "same_as": "U6-22",
+      "same_as": "U2-39",
       "section": "Light",
       "title": "Put a headlamp beside every bed",
       "why": "A headlamp leaves both hands free for the stair rail, a child or a bag when the building goes dark.",
@@ -244,7 +244,7 @@
       "section": "Light",
       "title": "Plug in power-failure lights from bed to front door",
       "why": "A light that comes on by itself the moment the power fails saves you searching for one in the dark.",
-      "how": "Power-failure lights are an extra, not a must: if you add them, look for a plug-in light with a UL listing that switches on by itself when the power fails and lifts out of the outlet to use as a flashlight. If you have them, plug one in the bedroom and one in the hall on the way to the front door, in outlets that are not hidden behind furniture. Press each one's test button when you test your kit (PL-20). Without them, the headlamp at each bed (U6-22) and the light by the front door (PL-08) do the same job.",
+      "how": "Power-failure lights are an extra, not a must: if you add them, look for a plug-in light with a UL listing that switches on by itself when the power fails and lifts out of the outlet to use as a flashlight. If you have them, plug one in the bedroom and one in the hall on the way to the front door, in outlets that are not hidden behind furniture. Press each one's test button when you test your kit (PL-20). Without them, the headlamp at each bed (U2-39) and the light by the front door (PL-08) do the same job.",
       "done": "Any power-failure lights you have are plugged in on the way from the bedroom to the front door and lit when you pressed their test buttons, or the headlamp at each bed and the light by the front door are in place.",
       "cost": "low",
       "time": "minutes",

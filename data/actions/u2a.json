@@ -251,7 +251,11 @@
     {
       "id": "U2-11",
       "level": 1,
-      "only": { "state": ["OR"] },
+      "only": {
+        "state": [
+          "OR"
+        ]
+      },
       "section": "Get alerts",
       "title": "Register with OR-Alert if you live in Oregon",
       "why": "Oregon runs one statewide front door that routes you to your county's alert system.",
@@ -957,7 +961,6 @@
     },
     {
       "id": "U2-39",
-      "same_as": "U6-22",
       "level": 2,
       "section": "Gather supplies",
       "title": "Get a battery light for each person and a lantern for the room",

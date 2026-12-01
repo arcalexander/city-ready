@@ -190,7 +190,7 @@
       "id": "flashlight",
       "module": "power",
       "name": "Handheld flashlights",
-      "need": "A handheld flashlight throws light further than a headlamp for checking a dark corridor, a fuse panel or a stairwell landing, and it is the light you can hand to a neighbor or leave by the door.",
+      "need": "A handheld flashlight throws light further than a headlamp for checking a dark corridor, a fuse panel or a stairwell landing, and it is the light you can hand to a neighbor or leave by the door. Keep one by the bed.",
       "how_to_choose": "Know what cells a flashlight takes, and stock spares or a way to recharge it. A light that runs on AA cells shares spares with other gear. A light built around a rechargeable lithium-ion cell is usually brighter and runs longer on a charge, and it tops up from a power bank by USB-C; its spare is a second cell of the same kind. Some lights take both. A low mode of 30 to 100 lumens that lasts many hours matters more than a very high top number. Some lights stand on their tail to light a room off the ceiling and some do not; each pick's notes say which.",
       "qty": {
         "basis": "fixed",

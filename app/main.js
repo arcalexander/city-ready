@@ -4,6 +4,7 @@ import { D, loadAll, TIERS, PRICE_TIERS, TIER_NAME, COMPACT_IS, SECTION_OF_LEVEL
 import * as H from './household.js';
 import * as P from './plan.js';
 import * as X from './exporter.js';
+import * as C from './consensus.js';
 import * as Art from './art.js';
 import * as Photos from './photos.js';
 import { createWorksheetFile, isDriveLink } from './drive.js';
@@ -23,7 +24,8 @@ const num = n => Number(n).toLocaleString('en-US');
 
 // accessOpen: the block for disability and medical devices was opened in this visit. It is not saved:
 // the site stores nothing that says whether it applies to anyone.
-const S = { store: null, user: null, data: P.emptyData(), hh: H.normalise(null), hhSet: false, tier: 'standard', hideDone: false, open: new Set(), msg: '', prompt: false, accessOpen: false };
+const S = { view: readView(), store: null, user: null, data: P.emptyData(), hh: H.normalise(null), hhSet: false, tier: 'standard', hideDone: false, open: new Set(), msg: '', prompt: false, accessOpen: false,
+  agreeView: 'national', agreeKind: 'supply', agreeOpen: new Set(), agreeSeen: '', calc: null };
 
 const COST = { free: 'Free', low: 'Under $25', mid: '$25 to $100', high: 'Over $100' };
 const TIME = { minutes: '15 min or less', hour: 'Up to an hour', afternoon: 'A few hours', ongoing: 'Ongoing' };
@@ -38,6 +40,9 @@ const BAG_SLOT = { grab: 'bag-grab', car: 'car', child: 'children', 'child-3-5':
 const BAG_ICON = { grab: 'bag', car: 'car', child: 'child', 'child-3-5': 'child', 'child-6-9': 'child', 'child-10-13': 'child', infant: 'infant', pet: 'pet' };
 
 /* ---------- state ---------- */
+// How the plan is followed: by section (the default) or week by week. Remembered in this browser, like the look.
+function readView() { try { return localStorage.getItem('cityready.view') === 'weeks' ? 'weeks' : 'sections'; } catch (e) { return 'sections'; } }
+function setView(v) { S.view = v === 'weeks' ? 'weeks' : 'sections'; try { localStorage.setItem('cityready.view', S.view); } catch (e) { /* still switches for this visit */ } }
 function refreshHousehold() {
   const h = S.user ? S.data.household : deviceHousehold.get();
   S.hhSet = !!h; S.hh = H.normalise(h);
@@ -83,7 +88,14 @@ const chainSec = L => D.sectionByKey[SECTION_OF_LEVEL[L]] || { name: '' };
 const secPic = (sec, o = {}) => pic(sec.pic, { fallback: sec.icon || 'shelter', ...o });
 const planProgress = sec => P.planProgress(D, sec, S.hh, S.data);
 const homeTag = n => (n === 0 ? '' : ` <span class="tag">${esc(H.homeLabel(S.hh, n))}</span>`);
-const meter = pct => `<span class="meter" role="img" aria-label="${pct}% done"><i style="width:${pct}%"></i></span>`;
+const meter = (pct, label) => `<span class="meter" role="img" aria-label="${label ? esc(label) : `${pct}% done`}"><i style="width:${pct}%"></i></span>`;
+// The quiet line on a pick: how many governments' guides recommend it, from the Consensus Kit, with a link
+// to the item on "What governments agree on", and to the disagreement where guides contradict each other.
+function govLine(kind, id) {
+  const it = C.itemFor(D, kind, id), c = C.countFor(D, it); if (!c) return '';
+  const dis = C.contradictionsFor(D, it);
+  return `<div class="govline small"><a href="#/agree/item/${esc(it.id)}">${esc(C.recommendedBy(c))}</a>${dis.length ? `\u00a0\u00b7 <a class="disagree" href="#/agree/disagree/${esc(dis[0].id)}">Guides disagree</a>` : ''}</div>`;
+}
 // Old names kept so every page still builds: the two green notices are gone.
 const signInBanner = () => '';
 const hhBanner = () => hhLine();
@@ -115,7 +127,7 @@ function renderChrome(route) {
   }).join('');
   const lib = D.library ? `<span class="sep" aria-hidden="true"></span><a href="#/library" ${route[0] === 'library' ? 'aria-current="page"' : ''}><b>The Library</b></a>` : '';
   $('#primaryNav').innerHTML = lv + (pl ? '<span class="sep" aria-hidden="true"></span>' + pl : '') + lib;
-  $('#more').innerHTML = `<div class="in">${[['#/', 'Home'], ['#/sky', D.sky ? D.sky.short : 'Sky is falling'], ['#/start', 'Start here: 20 actions'], ['#/scenario/outage', 'By scenario'], ['#/bags', 'Bag list'], ['#/medicine', 'Medicine cabinet'], ['#/shopping/all', 'Shopping list'], ['#/library', 'The Library'],
+  $('#more').innerHTML = `<div class="in">${[['#/', 'Home'], ['#/sky', D.sky ? D.sky.short : 'Sky is falling'], ...(D.consensus ? [['#/agree', 'What governments agree on']] : []), ['#/start', 'Start here: 20 actions'], ['#/scenario/outage', 'By scenario'], ['#/bags', 'Bag list'], ['#/medicine', 'Medicine cabinet'], ['#/shopping/all', 'Shopping list'], ['#/library', 'The Library'], ['#/reading', 'Further reading'],
     ...D.plan.map(s => ['#/plan/' + s.section, s.name]),
     ['#/worksheets', 'Worksheets'], ['#/modules', 'All modules'], ['#/setup', 'Household setup'], ['#/privacy', 'Privacy'], ['#/about', 'How we choose, and sources'], ['#/credits', 'Picture credits'], ['#/account', 'Account']]
     .map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}</div>`;
@@ -204,7 +216,7 @@ function articleBody(a, units, multi) {
   const anyApartment = H.homeList(S.hh).some(n => H.hhFor(S.hh, n).home !== 'house');
   const plan = a.see_plan && D.plan.find(s => s.section === a.see_plan);
   const wt = s => withTitles(s, a.id);
-  return `<p class="why">${text(wt(a.why))}</p>
+  return `<p class="why">${text(wt(a.why))}</p>${govLine('action', a.id)}
     <h4 class="lbl">How</h4>${steps(wt(a.how))}
     ${a.done ? `<h4 class="lbl">Done when</h4><p class="donewhen">${text(wt(a.done))}</p>` : ''}
     ${a.list === 'first-aid-kit' ? kitBody() : ''}
@@ -289,16 +301,17 @@ function itemRow(e) {
   const it = e.it, { pick } = pickFor(it), L = e.L, prevL = L - 1;
   const own = P.ownedLevel(S.data, it.id, e.n), have = own >= L, rec = P.ownedMap(S.data, e.n)[it.id];
   let carry = '';
-  if (e.prev > 0) carry = own >= prevL && !have ? `<div class="small">You already have ${e.prev} from ${esc(chainSec(prevL).name)}. Add ${Math.max(0, e.qty - e.prev)} more.</div>` : `<div class="small">${esc(chainSec(prevL).name)} asked for ${e.prev}. This section needs ${e.qty} in total.</div>`;
+  const fromL = e.from != null ? e.from : L, earlier = e.from != null ? (e.prevNo ? `week ${e.prevNo}` : 'an earlier week') : chainSec(prevL).name;
+  if (e.prev > 0) carry = own >= fromL - 1 && !have ? `<div class="small">You already have ${e.prev} from ${esc(earlier)}. Add ${Math.max(0, e.qty - e.prev)} more.</div>` : `<div class="small">${esc(earlier.charAt(0).toUpperCase() + earlier.slice(1))} asked for ${e.prev}. ${e.from != null ? 'This week' : 'This section'} needs ${e.qty} in total.</div>`;
   const unit = pick ? (pick.unit_label || 'unit') : 'unit';
   const rule = it.override && (it.override.at || it.override.qty) ? (it.override.at && it.override.at[L]) || it.override.qty : it.qty;
   const own1 = rule && rule.basis === 'count_yourself';
   return `<div class="itemrow">
-    <input class="tick own" type="checkbox" data-item="${esc(it.id)}" data-level="${L}" data-home="${e.n}" ${have ? 'checked' : ''} aria-label="Bought${e.n ? ' for the ' + esc(H.homeLabel(S.hh, e.n).toLowerCase()) : ''}: ${esc(it.name)}">
+    <input class="tick own" type="checkbox" data-item="${esc(it.id)}" data-level="${L}"${fromL !== L ? ` data-from="${fromL}"` : ''} data-home="${e.n}" ${have ? 'checked' : ''} aria-label="Bought${e.n ? ' for the ' + esc(H.homeLabel(S.hh, e.n).toLowerCase()) : ''}: ${esc(it.name)}">
     ${thumb(it)}
     <div><a href="#/item/${esc(it.id)}"><b>${esc(it.name)}</b></a>${homeTag(e.n)}
       <div class="small">${pickLabel(it)}</div>${carry}
-      <div class="small rule">${esc(H.ruleText(it, pick, L, P.hhOfUnit(it, S.hh, e.n), it.override))}</div>
+      <div class="small rule">${esc(H.ruleText(it, pick, L, P.hhOfUnit(it, S.hh, e.n), it.override))}</div>${govLine('product', it.id)}
       ${have ? `<div class="doneon">Bought${rec && rec.date ? ', ' + fmtDate(rec.date) : ''}</div>` : ''}</div>
     <div class="qty">${own1 ? 'Count your own' : `${e.qty} × ${esc(unit)}`}</div></div>`;
 }
@@ -308,7 +321,7 @@ function altRow(e) {
   return `<div class="itemrow alt"><span class="tickgap" aria-hidden="true"></span>${thumb(it)}
     <div><a href="#/item/${esc(it.id)}"><b>${esc(it.name)}</b></a> <span class="tag">Alternative</span>
       <div class="small">${pickLabel(it)}</div>
-      <div class="small rule">${esc(H.ruleText(it, pick, e.L, P.hhOfUnit(it, S.hh, e.n), it.override))}</div></div>
+      <div class="small rule">${esc(H.ruleText(it, pick, e.L, P.hhOfUnit(it, S.hh, e.n), it.override))}</div>${govLine('product', it.id)}</div>
     <div class="qty">Count your own</div></div>`;
 }
 // The rows of a buy box. A group that names its products lists them in that order, so an alternative sits
@@ -342,6 +355,11 @@ function leftLine(p) {
 // The next three unticked actions, in the order the site lists them.
 function nextThree() {
   const out = [];
+  if (S.view === 'weeks' && D.path) {
+    const pf = pathNow();
+    for (const x of pf.weeks.slice(pf.current)) for (const r of x.v.required) { if (allDone(r.a, r.units)) continue; out.push(r.a); if (out.length === 3) return out; }
+    return out;
+  }
   for (const sec of SECS()) {
     if (sec.calendar) continue;
     const p = secProgress(sec.key);
@@ -389,24 +407,24 @@ V.home = () => {
       ${meter(pct)}
       ${next.length ? `<ol>${next.map((a, i) => `<li><span class="big" aria-hidden="true">${i + 1}</span><div>
         <a class="what" href="#/action/${esc(a.id)}">${esc(a.title)}</a>
-        <div class="where">${esc(secName(a))}, ${esc(modByCode(a.module).name)} · ${a.time === 'minutes' && +a.minutes > 0 ? `${+a.minutes} min` : (TIME[a.time] || '')} · ${COST[a.cost] || ''}</div>
+        <div class="where">${S.view === 'weeks' && D.path ? `Week ${weekNoOf(a.id)}` : `${esc(secName(a))}, ${esc(modByCode(a.module).name)}`}${a.kind === 'check' ? '' : ` · ${a.time === 'minutes' && +a.minutes > 0 ? `${+a.minutes} min` : (TIME[a.time] || '')} · ${COST[a.cost] || ''}`}</div>
         ${i === 0 ? `<p class="go"><a class="btn signal" href="#/action/${esc(a.id)}">Do this one now</a></p>` : ''}</div></li>`).join('')}</ol>` : `<p><a class="btn" href="#/plan/${D.plan[0] ? D.plan[0].section : 'legal'}">Go on to your papers</a></p>`}
     </div></section>`;
   } else {
     top = `<section class="cover">${pic('cover', { ratio: '', sizes: '100vw', eager: true, fallback: 'building' })}
       <div class="label"><p class="kicker">A household plan for city homes</p><h1>${esc(config.siteName)}</h1>
       <p class="lead">Make a home safe on an ordinary day, then get it ready for a power cut, a dry tap or a fast exit, one small step at a time, and put your papers in order along the way.</p>
-      <p><a class="btn signal" href="#/section/first">Start with the first steps</a></p></div></section>`;
+      <p>${S.view === 'weeks' && D.path ? '<a class="btn signal" href="#/week">Start with week 1</a>' : '<a class="btn signal" href="#/section/first">Start with the first steps</a>'}</p></div></section>`;
   }
   // The side door: for someone who arrived frightened and wants tonight's list, not the plan.
   const door = D.sky ? `<section class="band skyband"><div class="wrap"><a class="skydoor" href="#/sky"><span class="kicker">In a hurry tonight?</span><b>${esc(D.sky.title)}</b><span>${esc(D.sky.door)}</span></a></div></section>` : '';
   return `${FULL}${top}${door}
-  <section class="band"><div class="wrap"><p class="kicker">Make your home safe, then prepare it</p><h2>${['', 'One section', 'Two sections', 'Three sections', 'Four sections', 'Five sections', 'Six sections', 'Seven sections'][lv.length] || 'The sections'}, in order</h2>
-    <div class="cards levels">${levelCards}</div></div></section>
+  ${S.view === 'weeks' && D.path ? weeksBand() : `<section class="band"><div class="wrap">${viewSwitch()}<p class="kicker">Make your home safe, then prepare it</p><h2>${['', 'One section', 'Two sections', 'Three sections', 'Four sections', 'Five sections', 'Six sections', 'Seven sections'][lv.length] || 'The sections'}, in order</h2>
+    <div class="cards levels">${levelCards}</div></div></section>`}
   ${planCards ? `<section class="band"><div class="wrap"><p class="kicker">Put your papers in order</p><h2>Legal, Money, Medical</h2><p class="read">Plain checklists. A tick and a date are all this site keeps; the details stay with you.</p>
     <div class="cards small">${planCards}</div></div></section>` : ''}
   <section class="band"><div class="wrap"><p class="kicker">Other ways in</p>
-    <ul class="ways"><li><a href="#/sky">Sky is falling</a></li><li><a href="#/start">Start here: 20 actions</a></li><li><a href="#/scenario/outage">By scenario</a></li><li><a href="#/bags">Bag list</a></li><li><a href="#/medicine">Medicine cabinet</a></li><li><a href="#/shopping/all">Shopping list</a></li><li><a href="#/library">The Library</a></li><li><a href="#/worksheets">Worksheets</a></li><li><a href="#/modules">All modules</a></li></ul>
+    <ul class="ways"><li><a href="#/sky">Sky is falling</a></li>${D.consensus ? '<li><a href="#/agree">What governments agree on</a></li>' : ''}<li><a href="#/start">Start here: 20 actions</a></li><li><a href="#/scenario/outage">By scenario</a></li><li><a href="#/bags">Bag list</a></li><li><a href="#/medicine">Medicine cabinet</a></li><li><a href="#/shopping/all">Shopping list</a></li><li><a href="#/library">The Library</a></li><li><a href="#/reading">Further reading</a></li><li><a href="#/worksheets">Worksheets</a></li><li><a href="#/modules">All modules</a></li></ul>
     ${hhLine()}
     <p class="small read">The structure and many of the actions come from Oregon's Be 2 Weeks Ready toolkit, rewritten for apartments and extended where the toolkit assumes a house with a yard. See <a href="#/about">How we choose, and sources</a>.</p></div></section>`;
 };
@@ -427,7 +445,7 @@ function levelArt(sec, p) {
   return `<h3>Where things live in an apartment</h3>` + Art.apartmentMap([
     `By the door: ${link('BG-14', 'the grab bag')}, with ${link('BG-21', 'your marked paper map')} folded into it.`,
     `A hall closet shelf an adult can reach without a stool: ${link('U7-07', 'the first-aid kit')}.`,
-    `Under or beside each bed: ${link('U6-22', 'closed shoes and a flashlight')}.`,
+    `Beside each bed: ${link('U2-39', 'a flashlight')}.`,
     `Under beds and sofas and on the closet floor: ${link('X3-06', 'stored food and water in low, flat bins')}.`,
     `The most private room with a door and a floor you can wipe: ${link('U5-25', 'the two-bucket toilet')}.`,
     `The breaker panel and the stop valves under each sink: ${link('U2-97', 'know where they are')}.`]);
@@ -523,6 +541,119 @@ function keepBody() {
     ${block('On its own date', list.filter(e => e.when === 'dated'), k.dated_intro)}`;
 }
 
+/* ---------- week by week ---------- */
+// The same plan in a second order (data/path.json). A week holds the same actions, checklist items and products
+// as the sections, with the same tick boxes; only its title and its paragraph are its own.
+const actionWeekLink = id => { if (!D.path) return ''; const wid = P.pathPlacement(D).actionWeek.get(id), n = wid && weekNoOf(id); return n ? ` · <a href="#/week/${encodeURIComponent(wid)}">Week ${n}</a>` : ''; };
+const weekNoOf = id => { const wid = P.pathPlacement(D).actionWeek.get(id), x = pathNow().weeks.find(y => y.entry.w.id === wid); return x ? x.no : ''; };
+// A long week's actions under its few short headings (`heads`). A heading whose action is hidden stands above
+// the next action shown.
+function actionRowsWithHeads(w, rows) {
+  if (!rows.length) return '';
+  const heads = w.heads || {}, at = new Map(rows.map(r => [r.a.id, r]));
+  let out = '', pending = '', open = false;
+  for (const id of w.actions || []) {
+    if (heads[id]) pending = heads[id];
+    const r = at.get(id); if (!r) continue;
+    if (pending) { if (open) out += '</div>'; out += `<h3>${esc(pending)}</h3><div class="rows">`; open = true; pending = ''; }
+    else if (!open) { out += '<div class="rows">'; open = true; }
+    out += actionCard(r.a);
+  }
+  return open ? out + '</div>' : out;
+}
+const pathNow = () => P.pathFor(D, S.hh, S.data, S.tier, { accessOpen: S.accessOpen });
+const weekHref = w => `#/week/${encodeURIComponent(w.id)}`;
+// The switch at the top of the plan: By section · Week by week.
+function viewSwitch() {
+  if (!D.path) return '';
+  return `<div class="viewswitch noprint"><span class="small" id="viewLabel">Follow the plan</span><div class="looks" role="group" aria-labelledby="viewLabel">
+    <button data-cmd="view" data-pick="sections" aria-pressed="${S.view !== 'weeks'}">By section</button><button data-cmd="view" data-pick="weeks" aria-pressed="${S.view === 'weeks'}">Week by week</button></div></div>`;
+}
+// What a week's status line says. A week of the disability and medical-device block that nobody has opened
+// asks nothing of you until it applies.
+function weekState(x) {
+  const v = x.v;
+  if (!v.required.length && v.access.length && !v.accessCounted) return 'Open it if it applies';
+  if (!v.total) return 'Optional';
+  return v.done ? 'Done' : `${v.doneN} of ${v.total} done`;
+}
+// Every week, by layer, as links: the way to jump to any week.
+function weekList(pf, curId) {
+  return D.path.layers.map(L => {
+    const ws = pf.weeks.filter(x => x.entry.layer === L); if (!ws.length) return '';
+    return `<h3>${esc(L.name)}</h3><ol class="weeklist">${ws.map(x => `<li${x.v.done ? ' class="done"' : ''}><a href="${weekHref(x.entry.w)}"${x.entry.w.id === curId ? ' aria-current="page"' : ''}><span class="n">${x.no}</span> ${esc(x.entry.w.title)}</a><span class="count">${esc(weekState(x))}</span></li>`).join('')}</ol>`;
+  }).join('');
+}
+// The home page's band in Week by week: where you are, and every week.
+function weeksBand() {
+  const pf = pathNow(); if (!pf.weeks.length) return '';
+  const x = pf.weeks[pf.current], w = x.entry.w, all = pf.weeks.length;
+  const allDone = pf.doneWeeks === all;
+  return `<section class="band"><div class="wrap">${viewSwitch()}<p class="kicker">Week by week</p><h2>${allDone ? 'Every week is done' : `This week: ${esc(w.title)}`}</h2>
+    <p class="weekline">Week ${x.no} of ${all} · ${esc(x.entry.layer.name)}</p>
+    <p class="read">${esc(w.why)}</p>
+    <p><a class="btn signal" href="${weekHref(w)}">Open week ${x.no}</a></p>
+    <p class="small read">The same plan as the sections, one short unit a week, in three layers. A tick here is the same tick as in the sections, so you can switch at any time.</p>
+    <details class="weeksall"><summary>Jump to any week</summary>${weekList(pf, '')}</details></div></section>`;
+}
+V.week = (id) => {
+  if (!D.path) return '<h1>Week by week</h1><p>The week-by-week order did not load.</p>';
+  const pf = pathNow(), list = pf.weeks;
+  if (!list.length) return '<h1>Week by week</h1><p>No weeks apply to this household setup.</p>';
+  let i = id ? list.findIndex(x => x.entry.w.id === id) : pf.current;
+  if (i < 0) {
+    const hidden = P.pathWeeks(D).find(e => e.w.id === id);
+    return hidden ? `<h1>${esc(hidden.w.title)}</h1><p>Nothing in this week applies to your household setup, so it is skipped. <a href="#/week">Go to your current week</a> or <a href="#/setup">change the setup</a>.</p>` : `<h1>Not found</h1><p>No week called “${esc(id)}”. <a href="#/week">Go to your current week</a>.</p>`;
+  }
+  const x = list[i], v = x.v, w = x.entry.w, L = x.entry.layer, all = list.length;
+  const prev = list[i - 1], next = list[i + 1];
+  const firstOfLayer = !prev || prev.entry.layer !== L;
+  const noOf = new Map(list.map(y => [y.entry.w.id, y.no]));
+  // Preps to buy: the products this week's actions name, each once in the whole path.
+  const has = e => P.ownedLevel(S.data, e.it.id, e.n) >= e.L;
+  const items = v.items.map(e => ({ ...e, prevNo: e.prevWeek ? noOf.get(e.prevWeek) : null }));
+  const alts = v.optional.filter(e => e.it.alternative && e.n <= 1), opts = v.optional.filter(e => !e.it.alternative);
+  const most = new Set(D.path.most_own || []);
+  const ownNote = [...new Set(items.filter(e => most.has(e.it.id)).map(e => e.it))];
+  const buyN = items.length + v.cabinet.length;
+  const optLine = opts.length ? `<p class="small">Optional extra${opts.length > 1 ? 's' : ''}, not counted: ${[...new Set(opts.map(e => e.it))].map(it => `<a href="#/item/${esc(it.id)}">${esc(it.name)}</a>`).join(', ')}.</p>` : '';
+  // A week whose only product is an optional extra gets one line, not a shopping block.
+  const buys = !items.length && !alts.length && !v.cabinet.length ? optLine : `<section class="group weekbuy" id="w-buy" aria-labelledby="h-buy"><div class="group-head"><div><h2 id="h-buy"><span class="mark">${Art.icon('box', '')}</span>Preps to buy ${buyN ? `<small class="count">${v.bought} of ${buyN} bought</small>` : ''}</h2>
+      <p>One shopping trip. Tick each thing once you have bought it or already own something good enough. ${D.notes && D.notes.quantities ? esc(D.notes.quantities) : ''}</p></div></div>
+      ${ownNote.length ? `<p class="small">Most homes already have ${ownNote.map(it => `<a href="#/item/${esc(it.id)}">${esc(it.name.toLowerCase())}</a>`).join(', ').replace(/, ([^,]*)$/, ' and $1')}. Check yours before you buy.</p>` : ''}
+      <p class="small noprint">Prices use this tier, or your own pick where you set one:</p>${tierChips()}
+      ${items.length || alts.length ? `<div class="buybox">${[...items.map(itemRow), ...alts.map(altRow)].join('')}</div>` : ''}
+      ${optLine}
+      ${v.cabinet.length ? `<div class="buybox"><h3>The family medicine cabinet</h3><p class="small">${v.cabinet.filter(c => P.cabinetHas(S.data, c.line.id)).length} of ${v.cabinet.length} lines in the cabinet, for the ages in your setup. <a href="#/medicine">Open it as a page</a>.</p><details class="cabinetfold"><summary>Show the ${v.cabinet.length} lines, with a tick box for each</summary>${cabinetBody()}</details></div>` : ''}
+      ${w.id === 'grab-bag' ? '<p class="small"><a href="#/bags">The bag list, item by item</a></p>' : ''}${w.id === 'car' && P.carKit(D, S.hh, S.tier, S.data, false) ? `<div class="read"><h3>The car kit, item by item</h3>${bagCard(P.carKit(D, S.hh, S.tier, S.data, false))}</div>` : ''}</section>`;
+  // Action items: the actions and checklist items, opening to the same detail as in the sections.
+  const shown = r => !S.hideDone || !allDone(r.a, r.units);
+  const main = v.own.filter(r => !P.inAccess(D, r.a));
+  const ptrs = v.rows.filter(r => r.target);
+  const accessHtml = v.access.length ? `<section class="group accessblock"><div class="group-head"><div><h3>${esc(D.access.name)}</h3><p>The setup never asks about this, so these weeks are shown to everyone and ask nothing until you open the block or tick one of its boxes.</p></div></div>
+      <details data-access ${v.accessCounted ? 'open' : ''}><summary>${v.accessCounted ? 'These are counted.' : `Open this if it applies to someone at home: ${v.access.length} action${v.access.length === 1 ? '' : 's'}, left out of the counts until you do.`}</summary><div class="rows">${v.access.filter(shown).map(r => actionCard(r.a)).join('')}</div></details></section>` : '';
+  const acts = `<section class="group" id="w-acts" aria-labelledby="h-acts"><div class="group-head"><div><h2 id="h-acts"><span class="mark">${Art.icon('plan', '')}</span>Action items <small class="count">${esc(weekState(x))}</small></h2>
+      <p>Tick each one when it is done. A tick here is the same tick as in ${main.some(r => r.a.kind === 'check') ? 'the sections and in Legal, Money and Medical' : 'the sections'}.</p></div></div>
+      ${main.length ? actionRowsWithHeads(w, main.filter(shown)) || '<p class="small">All done here.</p>' : ''}
+      ${accessHtml}
+      ${ptrs.length ? `<details class="ptrs"><summary>${ptrs.length} line${ptrs.length > 1 ? 's' : ''} from Oregon’s toolkit and this site that ${ptrs.length > 1 ? 'are' : 'is'} the same job as an action above</summary><div class="rows">${ptrs.map(r => actionCard(r.a)).join('')}</div></details>` : ''}</section>`;
+  const nav = `<nav class="weeknav noprint" aria-label="Weeks">${prev ? `<a class="btn sec" href="${weekHref(prev.entry.w)}">Week ${prev.no}: ${esc(prev.entry.w.title)}</a>` : '<span></span>'}${next ? `<a class="btn${v.done ? ' signal' : ' sec'}" href="${weekHref(next.entry.w)}">Week ${next.no}: ${esc(next.entry.w.title)}</a>` : '<a class="btn sec" href="#/section/keep">The Keep it up calendar</a>'}</nav>`;
+  const doneBand = v.done && v.total ? `<section class="donemoment" aria-label="Week ${x.no} done"><div class="wrap"><p class="kicker">Week ${x.no} of ${all}</p><h2>This week is done.</h2>
+      <p>Every action in it is ticked for your household${twoHomes() ? ' and both homes' : ''}.</p>${next ? `<p><a class="btn signal" href="${weekHref(next.entry.w)}">Go on to week ${next.no}</a></p>` : ''}</div></section>` : '';
+  const rail = `<aside class="rail" aria-label="Your progress week by week"><div class="sticky">
+    <div class="block"><h2>Week by week</h2><div class="big count">${pf.doneWeeks} of ${all}</div><p class="small">weeks done.</p>${meter(Math.round(100 * pf.doneWeeks / all))}${i !== pf.current ? `<p class="small"><a href="${weekHref(list[pf.current].entry.w)}">Your current week: ${list[pf.current].no}</a></p>` : ''}</div>
+    <div class="block">${hhLine()}${twoHomes() ? '<p class="small">Two homes: anything that depends on the building has a tick box for each home.</p>' : ''}</div>
+    <details class="block weekjump"><summary>Jump to any week</summary>${weekList(pf, w.id)}</details>
+    <div class="block noprint"><div class="chips"><button data-cmd="print">Print this week</button><button data-cmd="hidedone" aria-pressed="${S.hideDone}">Hide done</button></div><p class="small"><a href="#/worksheets">Worksheets</a> · <a href="#/shopping/all">Shopping list</a></p></div>
+  </div></aside>`;
+  return `${FULL}<header class="opener"><div class="in"><div class="text">${viewSwitch()}<p class="kicker">${esc(L.name)}</p><h1>${esc(w.title)}</h1>
+    <p class="weekline">Week ${x.no} of ${all}</p>
+    ${firstOfLayer ? `<div class="aside"><p><b>${esc(L.name)}.</b> ${esc(L.intro)}</p></div>` : ''}
+    <p class="lead">${esc(w.why)}</p></div></div></header>
+  ${doneBand}
+  <div class="layout">${rail}<div class="col">${buys}${acts}${nav}</div></div>`;
+};
+
 V.level = n => V.section(SECTION_OF_LEVEL[Math.max(0, Math.min(3, parseInt(n, 10) || 0))]);   // old links still land
 V.section = (key) => {
   const sec = D.sectionByKey[key] || D.sections[0];
@@ -598,7 +729,7 @@ V.section = (key) => {
     <div class="block late noprint">${tools}</div>
   </div></aside>`;
   const all = SECS().length;
-  return `${FULL}<header class="opener"><div class="in"><div class="text"><p class="kicker">Section ${secNo(sec)} of ${all}</p><h1>${esc(sec.name)}</h1><p class="lead">${esc(sec.intro)}</p>
+  return `${FULL}<header class="opener"><div class="in"><div class="text">${viewSwitch()}<p class="kicker">Section ${secNo(sec)} of ${all}</p><h1>${esc(sec.name)}</h1><p class="lead">${esc(sec.intro)}</p>
     <p class="small">${p.acts.length} actions apply to your household. ${esc(leftLine(p))}.</p>
     ${sec.key === 'first' && notes.before0 ? `<p class="aside">${esc(notes.before0)}</p>` : ''}</div>
     ${secPic(sec, { ratio: '', eager: true })}</div></header>
@@ -693,7 +824,7 @@ V.item = (id) => {
     <div class="acts noprint">${S.user ? `<button class="linkbtn" data-cmd="photo-add" data-item="${esc(it.id)}">Add my own photo</button><button class="linkbtn" data-cmd="photo-remove" data-item="${esc(it.id)}">Remove it</button><input type="file" accept="image/*" data-photo-input="${esc(it.id)}" hidden>` : '<span class="small">Signed in, you can put your own photo of the one you bought here.</span>'}</div>
     <p class="small noprint">Your photo stays on this device. This site shows no product pictures of its own.</p></div>`;
   return `${FULL}<div class="pagehead"><p class="kicker"><a href="${secHref(isec)}">${esc(isec.name)}</a> · ${esc(modByCode(it.moduleCode).name)}${it.alternative ? ' · an alternative' : it.optional ? ' · optional extra' : ''}${twoHomes() && it.scope === 'home' ? ' · bought for each home' : ''}</p>
-    <div class="itemhead"><div><h1>${esc(it.name)}</h1><p class="lead">${esc(it.need)}</p>
+    <div class="itemhead"><div><h1>${esc(it.name)}</h1><p class="lead">${esc(it.need)}</p>${govLine('product', it.id)}
       </div>${slot}</div></div>
   <div class="layout left"><div class="col">
     <div class="read">${(it.item_flags || []).filter(Boolean).map(f => `<div class="aside signal">${esc(f)}</div>`).join('')}
@@ -740,7 +871,7 @@ V.action = (id) => {
   const a = D.actionById[id] || D.checkById[id]; if (!a) return `<h1>Not found</h1><p><a href="#/">Home</a></p>`;
   if (a.kind === 'check') { const sec = D.plan.find(s => s.section === a.plan) || { name: '' }; return `<p class="kicker"><a href="#/plan/${esc(a.plan)}">${esc(sec.name)}</a></p>${visible(a) ? '' : '<div class="aside">This item is hidden for your household setup or your state.</div>'}<div class="rows">${actionCard(a)}</div>`; }
   const units = unitsOf(a), multi = units.length > 1 || (twoHomes() && units[0] > 0);
-  return `${FULL}<article><div class="pagehead"><p class="kicker">${secOf(a) ? `<a href="${secHref(secOf(a))}">${esc(secName(a))}</a> · ` : ''}<a href="#/module/${a.module}">${esc(modByCode(a.module).name)}</a>${a.section ? ' · ' + esc(a.section) : ''}</p>
+  return `${FULL}<article><div class="pagehead"><p class="kicker">${secOf(a) ? `<a href="${secHref(secOf(a))}">${esc(secName(a))}</a> · ` : ''}<a href="#/module/${a.module}">${esc(modByCode(a.module).name)}</a>${a.section ? ' · ' + esc(a.section) : ''}${actionWeekLink(a.id)}</p>
     <h1 class="read">${esc(a.title)}</h1>${labels(a)}
     ${visible(a) ? '' : '<div class="aside">This action is hidden for your household setup.</div>'}
     ${a.more ? '<div class="aside">This line is kept from Oregon\u2019s toolkit. It is not preparedness a city household needs, so it has no tick box and is not counted.</div>' : ptrTarget(a) ? `<div class="aside">This is the same job as <a href="#/action/${esc(ptrTarget(a).id)}">${esc(ptrTarget(a).id)}, ${esc(ptrTarget(a).title)}</a>. It is ticked there, once, and counted once.</div>` : units.length ? (multi ? `<div class="hometicks">${units.map(n => tickBox(a, n, true)).join('')}</div>` : `<label class="tickline hometick">${tickBox(a, units[0], false)}<span>${allDone(a, units) ? 'Done' + doneLine(a, units).replace(' · Done', '') : 'Mark this done'}</span></label>`) : ''}</div>
@@ -859,6 +990,145 @@ V.sky = () => {
   <p class="noprint"><button class="btn sec" data-cmd="print">Print this page</button></p></div>`;
 };
 
+/* ---------- what governments agree on: a side door, counted nowhere ---------- */
+// Everything on this page comes from data/consensus.json, which scripts/import-consensus.mjs writes from the
+// Consensus Kit. Nothing here is a count, quote or quantity of this site's own.
+const STANCE = { recommend: 'Recommends it', optional: 'Lists it as optional', conditional: 'For some households', advise_against: 'Advises against it', safety: 'A safety warning' };
+const UNIT = { 'L/person/day': 'litres per person a day', 'L/pet/day': 'litres per pet a day', 'kcal/person/day': 'kcal per person a day', 'use/person/day': 'uses per person a day', 'days of supply': 'days of supply' };
+const nf = (n, d = 1) => Number(n).toLocaleString('en-US', { maximumFractionDigits: d });
+const inView = (v, voice) => { const x = D.consensus.voices[voice]; return !!x && D.consensus.views[v].levels.includes(x.level); };
+const voiceName = id => (D.consensus.voices[id] || {}).label || D.consensus.voice_labels[id] || id;
+// The site's own unchanged copy of a guide, where the library holds the same file (same sha256).
+const libCopy = g => (g && g.sha256 && libDocs().find(d => d.mirror && d.sha256 === g.sha256)) || null;
+function qtyWords(q) {
+  if (!q) return '';
+  const p = [`${q.n}${q.max ? `–${q.max}` : ''}`, (q.unit && +q.n === 1 && !q.max ? q.unit.replace(/s$/, '') : q.unit) || ''];
+  if (q.per) p.push(`per ${q.per}`);
+  if (q.per_time === 'day') p.push('a day');
+  return p.filter(Boolean).join(' ') + (q.duration ? ` (${q.duration})` : '');
+}
+// Where a quote can be checked: the page, our copy at that page if the library has one, and the guide's
+// official address.
+function whereLine(g, page) {
+  if (!g) return '';
+  const copy = libCopy(g), bits = [];
+  if (g.web) bits.push('web page');
+  else if (page) bits.push(copy ? `<a href="${esc(copy.mirror)}#page=${page}">page ${page}, our copy</a>` : `page ${page}`);
+  if (g.url) bits.push(ext(g.url, 'the guide'));
+  return bits.join(' · ');
+}
+function quoteLi(q, { stance = true } = {}) {
+  const g = D.consensus.guides[q.guide] || null;
+  const lvl = g && g.level !== 'national' ? ` <span class="small">${esc(D.consensus.levels[g.level] || '')}</span>` : '';
+  const old = g && g.status === 'older_edition' ? ' <span class="tag">Older edition</span>' : g && g.topic ? ' <span class="tag">Topic guide</span>' : '';
+  const facts = [stance ? esc(STANCE[q.stance] || q.stance) + (q.conditions ? `: ${esc(q.conditions)}` : '') : '', q.qty ? esc(qtyWords(q.qty)) : '', whereLine(g, q.page)].filter(Boolean).join(' · ');
+  return `<li><p class="who"><b>${esc(voiceName(q.voice))}</b>${lvl} <span class="small">${g ? `${esc(g.title)}${g.year ? `, ${g.year}` : ''}` : ''}</span>${old}</p>
+    <p class="said">“${esc(q.quote)}”${q.visual ? ' <span class="small">(read from the page image)</span>' : ''}</p>
+    ${q.original ? `<p class="small orig">${g && g.translated ? 'Translated by the Consensus Kit. ' : ''}Original${q.lang ? ` (${esc(q.lang)})` : ''}: “${esc(q.original)}”</p>` : ''}
+    <p class="small">${facts}</p></li>`;
+}
+function medianLine(it, v) {
+  const q = (it.quantities || {})[v] || {};
+  return Object.entries(q).map(([u, s]) => `median ${nf(s.median, 2)} ${UNIT[u] || u} (${s.n} guide${s.n === 1 ? '' : 's'}${s.n > 1 ? `, ${nf(s.min, 2)} to ${nf(s.max, 2)}` : ''})`).join('; ');
+}
+function sitePicks(it) {
+  const l = (D.agreePicksOf[it.id] || []).map(p => p.kind === 'product' ? (D.itemById[p.id] ? `<a href="#/item/${esc(p.id)}">${esc(D.itemById[p.id].name)}</a>` : '') : (D.actionById[p.id] ? `<a href="#/action/${esc(p.id)}">${esc(D.actionById[p.id].title)}</a>` : '')).filter(Boolean);
+  return l.length ? `On this site: ${l.join(', ')}` : '';
+}
+function kitBodyFor(it, v) {
+  const s = it[v], ev = it.evidence.filter(q => inView(v, q.voice));
+  const forIt = ev.filter(q => q.stance !== 'advise_against' && q.stance !== 'safety'), against = ev.filter(q => q.stance === 'advise_against'), safety = ev.filter(q => q.stance === 'safety');
+  const order = new Map(s.voices.map((x, i) => [x, i]));
+  forIt.sort((a, b) => (order.has(a.voice) ? order.get(a.voice) : 999) - (order.has(b.voice) ? order.get(b.voice) : 999));
+  const dis = C.contradictionsFor(D, it), med = medianLine(it, v), picks = sitePicks(it);
+  return `<div class="kitbody" id="agb-${esc(it.id)}">
+    <p class="small">What counts as this item: ${esc(it.scope)}</p>
+    <p>${s.strict} of the ${s.n} recommend it outright; ${s.n - s.strict} ${s.n - s.strict === 1 ? 'lists' : 'list'} it as optional or for some households.${s.against ? ` ${s.against} advise${s.against === 1 ? 's' : ''} against it: ${esc(s.against_voices.map(voiceName).join(', '))}.` : ''}</p>
+    ${med ? `<p class="small">Quantity, as the guides give it: ${esc(med)}.</p>` : ''}
+    ${dis.length ? `<p class="small">Guides disagree: ${dis.map(c => `<a href="#/agree/disagree/${esc(c.id)}">${esc(c.title)}</a>`).join('; ')}.</p>` : ''}
+    ${picks ? `<p class="small">${picks}.</p>` : ''}
+    <h4 class="lbl">What each guide says (${forIt.length} guide${forIt.length === 1 ? '' : 's'})</h4><ul class="quotes">${forIt.map(q => quoteLi(q)).join('')}</ul>
+    ${against.length ? `<h4 class="lbl">Against</h4><ul class="quotes">${against.map(q => quoteLi(q)).join('')}</ul>` : ''}
+    ${safety.length ? `<h4 class="lbl">Safety warnings</h4><ul class="quotes">${safety.map(q => quoteLi(q)).join('')}</ul>` : ''}</div>`;
+}
+// The calculator starts from the household setup as it is now; S.calc holds only what the visitor changed
+// on the page (this visit only), so a setup that loads or changes later still shows.
+function calcState() {
+  const h = S.hh; S.calc = S.calc || {};
+  const base = { adults: h.adults, children: h.children + h.infants, pets: h.pets, days: [3, 7, 14, 30].includes(+h.targetDays) ? +h.targetDays : 14 };
+  return new Proxy(base, { get: (t, k) => (k in S.calc ? S.calc[k] : t[k]), set: (t, k, v) => { S.calc[k] = v; return true; } });
+}
+// The quantity calculator: the kit's median figures times the people (or pets) and days chosen. A figure
+// that no national guide gives is taken from all governments' guides, and says so.
+function calcOut() {
+  const K = D.consensus, v = S.agreeView, c = calcState(), ppl = c.adults + c.children, days = c.days;
+  const pick = (it, u) => { const q = it.quantities || {}; if (q[v] && q[v][u]) return { s: q[v][u], from: v }; if (v === 'national' && q.government && q.government[u]) return { s: q.government[u], from: 'government' }; return null; };
+  const rows = [];
+  for (const it of K.items) for (const u of ['L/person/day', 'use/person/day', 'L/pet/day']) {
+    const f = pick(it, u); if (!f) continue;
+    const who = u === 'L/pet/day' ? c.pets : ppl; if (!who) continue;
+    const total = f.s.median * who * days;
+    const amount = u === 'use/person/day' ? `${nf(total, 0)} uses` : `${nf(total, 1)} litres, about ${nf(total / 3.78541, 1)} US gallons`;
+    rows.push(`<tr><th scope="row">${esc(it.label)}${u === 'L/pet/day' ? ': the water' : ''}</th><td>${amount}</td><td class="small">${nf(f.s.median, 2)} ${esc(UNIT[u])} × ${who} ${u === 'L/pet/day' ? (who === 1 ? 'pet' : 'pets') : (who === 1 ? 'person' : 'people')} × ${days} days. Median of ${f.s.n} guide${f.s.n === 1 ? '' : 's'}${f.s.n > 1 ? ` (${nf(f.s.min, 2)} to ${nf(f.s.max, 2)})` : ''}${f.from !== v ? ', from all governments: no national guide gives a figure' : ''}.</td></tr>`);
+  }
+  const sup = K.items.map(it => ({ it, f: pick(it, 'days of supply') })).filter(x => x.f && x.f.from === v);
+  const pd = K.planning_days[v];
+  const none = !ppl && !c.pets ? 'Add at least one person or pet to see amounts.' : 'The guides in this count give no per-person or per-pet figure to multiply.';
+  return `${rows.length ? `<table class="calctable"><thead><tr><th>Supply</th><th>For ${ppl ? `${ppl} ${ppl === 1 ? 'person' : 'people'}` : 'no people'}${c.pets ? ` and ${c.pets} pet${c.pets === 1 ? '' : 's'}` : ''}, ${days} days</th><th>How</th></tr></thead><tbody>${rows.join('')}</tbody></table>` : `<p class="small">${none}</p>`}
+    <p class="small">Every person counts the same, children included, because the guides give their figures per person.</p>
+    ${sup.length ? `<h3>How many days of each, as the guides put it</h3><ul class="calcdays">${sup.map(({ it, f }) => `<li><b>${esc(it.label)}</b>: median ${nf(f.s.median, 1)} days (${f.s.n} guide${f.s.n === 1 ? '' : 's'}${f.s.n > 1 ? `, ${nf(f.s.min, 1)} to ${nf(f.s.max, 1)}` : ''}). ${days > f.s.median ? `Your ${days} days is more.` : days < f.s.median ? `Your ${days} days is fewer.` : `The same as your ${days}.`}</li>`).join('')}</ul>` : ''}
+    <p class="small">How long to plan for: the ${esc(K.views[v].label.toLowerCase())}’ guides give a median of ${nf(pd.median_days, 1)} days (${pd.n} guides, ${nf(pd.min, 0)} to ${nf(pd.max, 0)}).</p>`;
+}
+V.agree = (sub, id) => {
+  const K = D.consensus; if (!K) return `<h1>What governments agree on</h1><p>The comparison is not loaded.</p>`;
+  // Opened from a pick's line: show that item (in the view that has it) or that disagreement, once per link.
+  if (location.hash !== S.agreeSeen) {
+    S.agreeSeen = location.hash;
+    if (sub === 'item' && D.agreeItem[id]) { const it = D.agreeItem[id]; S.agreeOpen.add(id); S.agreeKind = it.kind === 'action' ? 'action' : 'supply'; if (!it[S.agreeView].n) S.agreeView = 'government'; }
+  }
+  const v = S.agreeView, view = K.views[v], nat = K.views.national.of, all = K.views.government.of;
+  const kinds = { supply: 'Supplies', action: 'Things to do' };
+  const listed = k => K.items.filter(it => (it.kind === 'action' ? 'action' : 'supply') === k && it[v].n > 0);
+  const list = listed(S.agreeKind).map((it, i) => ({ it, i })).sort((a, b) => b.it[v].n - a.it[v].n || a.i - b.i).map(x => x.it);
+  const rows = list.map(it => {
+    const s = it[v], rank = 1 + list.filter(x => x[v].n > s.n).length, open = S.agreeOpen.has(it.id), dis = C.contradictionsFor(D, it).length, med = medianLine(it, v);
+    return `<li class="kitrow${open ? ' open' : ''}" id="ag-${esc(it.id)}"><span class="rank" aria-hidden="true">${rank}</span><div>
+      <button class="t" data-cmd="agree-open" data-id="${esc(it.id)}" aria-expanded="${open}" aria-controls="agb-${esc(it.id)}">${esc(it.label)}</button>
+      <div class="kitcount"><span class="count"><b>${s.n}</b> of ${s.of}</span>${meter(Math.round(100 * s.n / s.of), `${s.n} of ${s.of} governments`)}</div>
+      <div class="labels">${[esc(K.categories[it.category] || it.category), med ? esc(med) : '', dis ? 'Guides disagree' : '', (D.agreePicksOf[it.id] || []).length ? 'On this site' : ''].filter(Boolean).map(x => `<span>${x}</span>`).join('')}</div>
+      ${open ? kitBodyFor(it, v) : ''}</div></li>`;
+  }).join('');
+  const c = calcState();
+  const contra = (K.contradictions || []).map(x => `<article class="contra" id="c-${esc(x.id)}"><h3>${esc(x.title)}</h3><p>${esc(x.summary)}</p>
+    ${x.sides.map(sd => `<h4 class="lbl">${esc(sd.position)} <small class="count">(${sd.quotes.length} guide${sd.quotes.length === 1 ? '' : 's'})</small></h4><ul class="quotes">${sd.quotes.map(q => quoteLi(q, { stance: false })).join('')}</ul>`).join('')}
+    ${x.items.filter(i => D.agreeItem[i]).length ? `<p class="small">About: ${x.items.filter(i => D.agreeItem[i]).map(i => `<a href="#/agree/item/${esc(i)}">${esc(D.agreeItem[i].label)}</a>`).join(', ')}.</p>` : ''}</article>`).join('');
+  const seg = (cmd, cur, opts, label) => `<div class="viewswitch noprint"><span class="small" id="${cmd}L">${label}</span><div class="looks" role="group" aria-labelledby="${cmd}L">${Object.entries(opts).map(([k, t]) => `<button data-cmd="${cmd}" data-pick="${k}" aria-pressed="${cur === k}">${t}</button>`).join('')}</div></div>`;
+  return `<div class="agreepage"><p class="kicker">From the official guides</p><h1>What governments agree on</h1>
+  <p class="lead">The household preparedness guides of ${nat} national governments, and of ${all - nat} state, provincial and city governments, compared item by item. Here is what they tell households to keep and to do, how many of them say it, and where they disagree.</p>
+  <p class="small">From the Consensus Kit, built ${longDate(K.generated)}. Each count is of governments, not documents: a government with two current guides counts once. Read more in <a href="#agree-method" data-jump="agree-method">How this was made</a>.</p>
+  <p class="small noprint">Jump to: <a href="#calc" data-jump="calc">The quantity calculator</a> · <a href="#disagree" data-jump="disagree">Where guides disagree</a> · <a href="#agree-method" data-jump="agree-method">How this was made</a></p>
+  ${seg('agree-view', v, { national: `National governments (${nat})`, government: `All governments (${all})` }, 'Count')}
+  <h2 id="kit">${v === 'national' ? 'The kit, ranked by national governments' : 'The kit, ranked by all governments'}</h2>
+  <p class="small">${v === 'national' ? `Out of ${nat} national governments.` : `Out of ${all} governments: ${nat} national and ${all - nat} state, provincial and city.`} A count includes guides that list an item as optional or for some households; open an item to see each guide’s own words.</p>
+  ${seg('agree-kind', S.agreeKind, { supply: `${kinds.supply} (${listed('supply').length})`, action: `${kinds.action} (${listed('action').length})` }, 'Show')}
+  <ol class="kit">${rows}</ol>
+  <section class="band calc" id="calc" aria-labelledby="calcH"><h2 id="calcH">How much, for your household</h2>
+    <p>${S.hhSet ? 'Filled in from your household setup.' : 'Filled in from the site’s default household; <a href="#/setup">set yours</a> or change the numbers here.'} Nothing you type here is saved.</p>
+    <div class="calcin noprint"><div><label for="c-adults">Adults</label><input id="c-adults" type="number" inputmode="numeric" min="0" max="99" value="${c.adults}" data-calc="adults"></div>
+      <div><label for="c-children">Children</label><input id="c-children" type="number" inputmode="numeric" min="0" max="99" value="${c.children}" data-calc="children"></div>
+      <div><label for="c-pets">Pets</label><input id="c-pets" type="number" inputmode="numeric" min="0" max="99" value="${c.pets}" data-calc="pets"></div></div>
+    ${seg('agree-days', String(c.days), { 3: '3 days', 7: '7 days', 14: '14 days', 30: '30 days' }, 'For')}
+    <div id="calcOut" aria-live="polite">${calcOut()}</div>
+    <p class="small">These are the guides’ medians, not this site’s amounts. The site’s own quantities are on each product, worked out for your setup.</p></section>
+  <section class="band" id="disagree" aria-labelledby="disH"><h2 id="disH">Where guides disagree</h2>
+    <p class="small">${(K.contradictions || []).length} topics where official guides say opposite things. Each side in its own words; some quotes come from older editions, topic guides or guides outside government, and are marked.</p>${contra}</section>
+  <section class="band" id="agree-method" aria-labelledby="methH"><h2 id="methH">How this was made</h2><div class="read">
+    <p>Each guide was read page by page, twice, by two separate readers, and every recommendation was recorded against a shared list of items, with the page and a quote of under 20 words in the guide’s own wording. A script checked every quote against its page. Guides in other languages are quoted in English with the original beside it.</p>
+    <p>Only each government’s current general guide is counted. Topic guides (on toilets, heat or water treatment, say) and older editions are read, and may be quoted in a disagreement, but do not count. Guides from outside government, such as the Red Cross, are in the kit but not on this page.</p>
+    <p>“Recommended by” counts every government whose guide recommends the item, lists it as optional, or recommends it for some households (with children or pets, say). Quantities are medians of one figure per government.</p>
+    <p>The full method and every file are described in <a href="${esc(K.method.readme)}">the kit’s README</a>.</p></div></section></div>`;
+};
+
 /* ---------- the library: official PDFs, a reference shelf ---------- */
 const LIB_STATES = { IL: 'Illinois', MI: 'Michigan' };
 const STATE_NAMES = { IL: 'Illinois', MI: 'Michigan', OR: 'Oregon', WA: 'Washington', CA: 'California', UT: 'Utah', NY: 'New York' };
@@ -877,7 +1147,7 @@ function libCard(d, { lead = false } = {}) {
     <p class="facts">${facts}${d.stale ? ' <span class="tag">Older edition</span>' : ''}</p>
     <p class="why">${esc(d.why)}</p>
     <p class="acts">${own}<a class="btn${d.mirror ? ' sec' : ''}" href="${safeUrl(d.original_url) || '#'}" target="_blank" rel="noopener noreferrer">From the publisher</a></p>
-    <p class="checked">${d.mirror ? 'Our copy is the publisher’s file, unchanged. ' : 'Linked only: this site keeps copies of US government works and nothing else. '}Checked ${fmtDate(d.checked.date)}.</p>
+    <p class="checked">${d.mirror ? (d.rights === 'license-allows' && d.license ? `Our copy is the publisher’s file, unchanged: a copy of the version at ${ext(d.original_url, d.original_url)}, kept under ${d.license_url ? ext(d.license_url, d.license) : esc(d.license)}. ` : 'Our copy is the publisher’s file, unchanged. ') : 'Linked only: this site keeps copies only of US government works and of guides whose licence allows it. '}Checked ${fmtDate(d.checked.date)}.</p>
   </article>`;
 }
 V.library = (f) => {
@@ -907,7 +1177,55 @@ V.library = (f) => {
     ${shelves}
     ${books}
     <p class="small">${esc(L.how)}</p>
+    <p class="aside noprint">Looking for more? <a href="#/reading">Further reading</a> is a longer, annotated list of official and free manuals, from other countries’ national guides to military survival handbooks. It is not checked the way the Library is.</p>
   </div>`;
+};
+/* ---------- further reading: the owner's annotated list of official and free manuals ---------- */
+// data/reading.json is about 200 KB, so it is fetched only when this page is first opened.
+function loadReading() {
+  if (S.readingLoad) return;
+  S.readingLoad = fetch('data/reading.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(j => { D.reading = j; }, e => { D.reading = { failed: String(e.message || e) }; })
+    .then(() => {
+      const r = parse(); if (r[0] !== 'reading') return;
+      render(true);
+      const el = r[1] && document.getElementById('rds-' + r[1]); if (el) el.scrollIntoView({ block: 'start' });
+    });
+}
+const rdRuns = rs => (rs || []).map(r => {
+  let h = r.href ? ext(r.href, r.t) : esc(r.t);
+  if (r.i) h = `<i>${h}</i>`;
+  if (r.b) h = `<b>${h}</b>`;
+  return h;
+}).join('');
+function rdBlock(b) {
+  if (b.p) return `<p>${rdRuns(b.p)}</p>`;
+  if (b.h3) return `<h3 class="rdsub">${esc(b.h3)}</h3>`;
+  if (b.ul) return `<ul>${b.ul.map(l => `<li>${rdRuns(l)}</li>`).join('')}</ul>`;
+  if (b.also) return `<div class="rdalso"><h3>Also noted</h3><ul>${b.also.map(l => `<li>${rdRuns(l)}</li>`).join('')}</ul></div>`;
+  if (b.table) return `<div class="rdtable"><table><thead><tr>${b.table.head.map(c => `<th scope="col">${rdRuns(c)}</th>`).join('')}</tr></thead>
+    <tbody>${b.table.rows.map(r => `<tr>${r.map((c, i) => i ? `<td>${rdRuns(c)}</td>` : `<th scope="row">${rdRuns(c)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  if (b.entry) {
+    const e = b.entry;
+    return `<article class="rdentry" id="rd-${esc(e.id)}"><h3>${esc(e.title)}</h3><p class="facts">${rdRuns(e.meta)}</p>
+      ${e.body.map(p => `<p>${rdRuns(p)}</p>`).join('')}
+      ${e.fields.length ? `<dl>${e.fields.map(f => `<div><dt>${esc(f.label)}</dt><dd>${rdRuns(f.runs)}</dd></div>`).join('')}</dl>` : ''}</article>`;
+  }
+  return '';
+}
+V.reading = () => {
+  const R = D.reading;
+  if (!R) { loadReading(); return `<h1>Further reading</h1><p>Loading the list…</p>`; }
+  if (R.failed) return `<h1>Further reading</h1><p>The list could not be loaded (${esc(R.failed)}). Reload the page to try again.</p>`;
+  const n = R.sections.reduce((a, s) => a + s.blocks.filter(b => b.entry).length, 0);
+  return `<p class="kicker">Reference</p><h1>${esc(R.title)}</h1>
+    <p class="lead">${esc(R.intro)}</p>
+    <p class="aside">${esc(R.caveat)} <a href="#/library">Go to the Library</a>.</p>
+    <nav class="rdtoc noprint" aria-labelledby="rd-toc"><h2 id="rd-toc">${n} entries in ${R.sections.length} parts</h2>
+      <ol>${R.sections.map(s => `<li><a href="#/reading/${esc(s.id)}">${esc(s.title)}</a></li>`).join('')}</ol></nav>
+    ${R.sections.map(s => `<section class="rdsec" id="rds-${esc(s.id)}" aria-labelledby="rdh-${esc(s.id)}"><h2 id="rdh-${esc(s.id)}">${esc(s.title)}</h2>
+      ${s.blocks.map(rdBlock).join('')}</section>`).join('')}
+    <p class="small">From the owner’s notes, ${esc(R.source.doc)}, as of ${longDate(R.source.read)}.</p>`;
 };
 // The small row at the end of each section page.
 function fromLibrary(key) {
@@ -1093,6 +1411,10 @@ function render(keepScroll) {
   $('#main').innerHTML = html.startsWith(FULL) ? status + html : `<div class="wrap page">${status}${html}</div>`;
   S.msg = '';
   if (keepScroll) window.scrollTo(0, y); else { window.scrollTo(0, 0); }
+  // "What governments agree on" opened at one item or one disagreement: bring it into view.
+  if (!keepScroll && r[0] === 'agree' && r[2]) { const el = document.getElementById((r[1] === 'disagree' ? 'c-' : 'ag-') + r[2]); if (el) el.scrollIntoView({ block: 'start' }); }
+  else if (!keepScroll && r[0] === 'reading' && r[1]) { const el = document.getElementById('rds-' + r[1]); if (el) el.scrollIntoView({ block: 'start' }); }
+  else if (!keepScroll && r[0] === 'agree' && r[1] === 'calc') { const el = document.getElementById('calc'); if (el) el.scrollIntoView({ block: 'start' }); }
   const h1 = $('#main h1') ? $('#main h1').textContent.trim() : '';
   document.title = (h1 && h1 !== config.siteName ? h1 + ' · ' : '') + config.siteName;
   Photos.hydrate(S.user && S.user.uid, $('#main'));
@@ -1138,7 +1460,7 @@ async function onChange(e) {
     if (!S.user) { t.checked = !t.checked; askToSignIn(`input.own[data-item="${t.dataset.item}"][data-level="${t.dataset.level}"][data-home="${t.dataset.home}"]`); return; }
     const id = t.dataset.item, L = +t.dataset.level, it = D.itemById[id], map = P.ownedMap(S.data, +t.dataset.home || 0);
     if (t.checked) map[id] = { level: L, date: today() };
-    else if (it && L - 1 >= it.level) map[id] = { level: L - 1, date: (map[id] && map[id].date) || today() };
+    else if (it && (t.dataset.from ? +t.dataset.from : L) - 1 >= it.level) map[id] = { level: (t.dataset.from ? +t.dataset.from : L) - 1, date: (map[id] && map[id].date) || today() };
     else delete map[id];
     await persist(); render(true);
   }
@@ -1157,7 +1479,12 @@ async function onClick(e) {
   else if (cmd === 'prompt-close') { closePrompt(); }
   else if (cmd === 'look') { setLook(c.dataset.pick); renderChrome(parse()); const b = document.querySelector(`[data-cmd=look][data-pick="${c.dataset.pick}"]`); if (b) b.focus(); }
   else if (cmd === 'print') { window.print(); }
+  else if (cmd === 'view') { setView(c.dataset.pick); if (S.view === 'weeks' && parse()[0] === 'section') location.hash = '#/week'; else if (S.view === 'sections' && parse()[0] === 'week') location.hash = '#/'; else render(true); const b = document.querySelector(`[data-cmd=view][data-pick="${S.view}"]`); if (b) b.focus(); }
   else if (cmd === 'tier') { S.tier = c.dataset.tier; render(true); }
+  else if (cmd === 'agree-view') { S.agreeView = c.dataset.pick === 'government' ? 'government' : 'national'; render(true); const b = document.querySelector(`[data-cmd=agree-view][data-pick="${S.agreeView}"]`); if (b) b.focus(); }
+  else if (cmd === 'agree-kind') { S.agreeKind = c.dataset.pick === 'action' ? 'action' : 'supply'; render(true); const b = document.querySelector(`[data-cmd=agree-kind][data-pick="${S.agreeKind}"]`); if (b) b.focus(); }
+  else if (cmd === 'agree-open') { const id = c.dataset.id; S.agreeOpen.has(id) ? S.agreeOpen.delete(id) : S.agreeOpen.add(id); render(true); const b = document.querySelector(`[data-cmd=agree-open][data-id="${id}"]`); if (b) b.focus({ preventScroll: true }); }
+  else if (cmd === 'agree-days') { calcState().days = +c.dataset.pick; render(true); const b = document.querySelector(`[data-cmd=agree-days][data-pick="${c.dataset.pick}"]`); if (b) b.focus({ preventScroll: true }); }
   else if (cmd === 'hidedone') { S.hideDone = !S.hideDone; render(true); }
   else if (cmd === 'export') { if (!S.user) return; download(`household-plan-export_${today()}.md`, X.exportMarkdown(D, S.hh, S.hhSet, S.data, S.tier).text); }
   else if (cmd === 'plan-download') { download(`household-plan_${today()}.md`, X.planMarkdown(D, S.hh, S.hhSet, S.tier).text); }
@@ -1223,6 +1550,8 @@ async function boot() {
   } catch (e) { console.error(e); $('#main').innerHTML = `<div class="wrap page"><h1>The site could not start</h1><p>${esc(e.message)}</p></div>`; return; }
   refreshHousehold();
   document.addEventListener('change', onChange);
+  // The calculator on "What governments agree on" answers as you type; nothing is saved.
+  document.addEventListener('input', e => { const t = e.target; if (!t.matches || !t.matches('input[data-calc]')) return; const v = Math.max(0, Math.min(99, parseInt(t.value, 10) || 0)); calcState()[t.dataset.calc] = v; const o = $('#calcOut'); if (o) o.innerHTML = calcOut(); });
   document.addEventListener('click', onClick);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closePrompt(); });
   $('#main').addEventListener('submit', onSubmit);

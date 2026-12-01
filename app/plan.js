@@ -342,3 +342,133 @@ export function skyTick(D, h, hhSet, data, lineId, on, date) {
   }
   return true;
 }
+
+/* ---------- week by week ---------- */
+// A second order for the same plan (data/path.json): layers, then weeks. A week names actions, pointers
+// and checklist items by ID; its products are the ones its actions name, unless its own `products` list
+// claims them. Nothing is copied, and every tick is the same tick the sections use.
+//
+// The weeks in path order, flat: { w, layer, li, wi, i }.
+export function pathWeeks(D) {
+  if (!D.path) return [];
+  if (!D.path._flat) { const out = []; D.path.layers.forEach((layer, li) => (layer.weeks || []).forEach((w, wi) => out.push({ w, layer, li, wi, i: out.length }))); D.path._flat = out; }
+  return D.path._flat;
+}
+// The depths a product is bought at: once for Household, Car and optional extras; otherwise its own level and
+// each later one (Bag 1, 72 hours 2, Two weeks 3), because a later section may ask for more of it.
+export const itemDepths = it => (it.part || it.optional ? [it.level] : [1, 2, 3].filter(L => L >= it.level));
+const parseClaim = s => { const m = String(s).match(/^(.+?)(?:@([123]))?$/); return { id: m[1], d: m[2] ? +m[2] : null }; };
+// Where each product depth goes. The same for every household, so a product sits in one week only.
+//   1. A week's own `products` list claims what it names ("id" for the product's first depth, "id@3" for one depth).
+//   2. A product's first depth goes to the first week whose actions name it.
+//   3. A later depth goes to the first week, from that one on, with a naming action at that level or above;
+//      if there is none, it joins the week of the depth before it.
+// Depths that land in one week are shown as one row, bought at the deepest of them.
+export function pathPlacement(D) {
+  if (!D.path) return { unitWeek: new Map(), rows: new Map(), actionWeek: new Map(), errors: [] };
+  if (D.path._place) return D.path._place;
+  const weeks = pathWeeks(D), unitWeek = new Map(), actionWeek = new Map(), errors = [];
+  for (const { w } of weeks) for (const id of w.actions || []) { if (actionWeek.has(id)) errors.push(`${id} is in ${actionWeek.get(id)} and ${w.id}`); else actionWeek.set(id, w.id); }
+  for (const { w } of weeks) for (const s of w.products || []) {
+    const { id, d } = parseClaim(s), it = D.itemById[id];
+    if (!it) { errors.push(`${w.id} claims unknown product ${s}`); continue; }
+    const depth = d == null ? itemDepths(it)[0] : d;
+    if (!itemDepths(it).includes(depth)) { errors.push(`${w.id} claims ${s}, a depth ${it.id} does not have`); continue; }
+    const k = `${id}@${depth}`; if (unitWeek.has(k)) errors.push(`${s} is claimed twice`); else unitWeek.set(k, w.id);
+  }
+  const live = id => { const a = D.actionById[id]; return a && !a.same_as && !a.more ? a : null; };
+  const namers = (wk, id) => (wk.w.actions || []).map(live).filter(a => a && (a.products || []).includes(id));
+  for (const it of D.items) {
+    const ds = itemDepths(it);
+    ds.forEach((d, k) => {
+      const key = `${it.id}@${d}`; if (unitWeek.has(key)) return;
+      let at = null;
+      if (k === 0) { const f = weeks.find(x => namers(x, it.id).length); at = f ? f.w.id : null; }
+      else {
+        const prevW = unitWeek.get(`${it.id}@${ds[k - 1]}`), from = prevW ? weeks.findIndex(x => x.w.id === prevW) : 0;
+        const f = weeks.slice(Math.max(0, from)).find(x => namers(x, it.id).some(a => a.level >= d));
+        at = f ? f.w.id : prevW || null;
+      }
+      if (at) unitWeek.set(key, at);
+    });
+  }
+  // One row per product per week, over the run of depths placed there.
+  const rows = new Map();
+  for (const it of D.items) {
+    let cur = null;
+    for (const d of itemDepths(it)) {
+      const wid = unitWeek.get(`${it.id}@${d}`); if (!wid) { cur = null; continue; }
+      if (cur && cur.week === wid && cur.to === d - 1) { cur.to = d; continue; }
+      cur = { id: it.id, from: d, to: d, week: wid };
+      if (!rows.has(wid)) rows.set(wid, []);
+      rows.get(wid).push(cur);
+    }
+  }
+  // In each week, products follow the order its actions name them; claimed ones come last.
+  for (const { w } of weeks) {
+    const list = rows.get(w.id); if (!list) continue;
+    const order = []; for (const id of w.actions || []) { const a = live(id); for (const p of (a && a.products) || []) if (!order.includes(p)) order.push(p); }
+    const at = r => { const i = order.indexOf(r.id); return i < 0 ? 999 : i; };
+    list.sort((x, y) => at(x) - at(y) || x.from - y.from);
+  }
+  D.path._place = { unitWeek, rows, actionWeek, errors };
+  return D.path._place;
+}
+// One week as this household sees it. `rows` are the actions and checklist items it shows ({ a, units } and,
+// for a pointer whose job another action in the week does, `target`). `required` is what must be ticked for
+// the week to be done: every box except optional actions, and the block for disability and medical devices
+// only once it is counted (opened, or one of its boxes ticked, as in the sections).
+export function pathWeekView(D, entry, h, data, tier, opts = {}) {
+  const w = entry.w, place = pathPlacement(D);
+  const counted = accessCounted(D, h, data, opts.accessOpen);
+  const rows = [];
+  for (const id of w.actions || []) {
+    const a = D.actionById[id] || D.checkById[id]; if (!a || a.more) continue;
+    const units = actionUnits(D, a, h); if (!units.length) continue;
+    const target = a.kind === 'check' ? null : pointerTarget(D, a, h);
+    rows.push(target ? { a, units, target } : { a, units });
+  }
+  const own = rows.filter(x => !x.target);
+  const access = own.filter(x => inAccess(D, x.a));
+  const required = own.filter(x => !x.a.optional && (counted || !inAccess(D, x.a)));
+  const items = [], optional = [];
+  for (const r of place.rows.get(w.id) || []) {
+    const it = D.itemById[r.id]; if (!it) continue;
+    for (const n of itemHomes(it, h)) {
+      const hh = hhOfUnit(it, h, n), qty = need(it, r.to, hh, tier, data); if (!qty) continue;
+      const prev = r.from > it.level ? need(it, r.from - 1, hh, tier, data) : 0;
+      if (r.from > it.level && qty <= prev) continue;            // nothing more to buy at this depth
+      const e = { it, n, qty, prev, L: r.to, from: r.from, prevWeek: r.from > it.level ? place.unitWeek.get(`${it.id}@${r.from - 1}`) : null };
+      (it.optional ? optional : items).push(e);
+    }
+  }
+  const cabinet = w.cabinet ? cabinetLines(D, h) : [];
+  const total = required.reduce((s, x) => s + x.units.length, 0);
+  const doneN = required.reduce((s, x) => s + unitsDone(data, x.a, x.units), 0);
+  const bought = items.filter(e => ownedLevel(data, e.it.id, e.n) >= e.L).length + cabinet.filter(c => cabinetHas(data, c.line.id)).length;
+  const empty = !own.length && !items.length && !optional.length && !cabinet.length;
+  return { entry, w, rows, own, access, accessCounted: counted, required, items, optional, cabinet, total, doneN, bought, buys: items.length + cabinet.length, empty, done: doneN === total };
+}
+// The path for this household: the weeks it sees (an empty week is skipped), numbered from 1, and the first
+// week not done. With no household (`h` null) every week is listed and numbered, for the unfiltered download.
+export function pathFor(D, h, data, tier, opts = {}) {
+  const weeks = [];
+  for (const entry of pathWeeks(D)) {
+    const v = h ? pathWeekView(D, entry, h, data || emptyData(), tier, opts) : null;
+    if (v && v.empty) continue;
+    weeks.push({ entry, v, no: weeks.length + 1 });
+  }
+  const cur = weeks.findIndex(x => x.v && !x.v.done);
+  // A week that asks nothing of this household (only optional actions, or the disability block nobody has
+  // opened) is never the current week and is not counted as done.
+  return { weeks, current: cur < 0 ? weeks.length - 1 : cur, doneWeeks: weeks.filter(x => x.v && x.v.done && x.v.total > 0).length };
+}
+// The week number of every action, checklist item and product, for the downloads.
+export function pathNumbers(D, h) {
+  const out = new Map(), place = pathPlacement(D), no = new Map();
+  for (const x of pathFor(D, h, emptyData(), 'standard').weeks) no.set(x.entry.w.id, x.no);
+  for (const [id, wid] of place.actionWeek) if (no.has(wid)) out.set(id, no.get(wid));
+  for (const [key, wid] of place.unitWeek) if (no.has(wid)) out.set(key, no.get(wid));
+  const cab = pathWeeks(D).find(e => e.w.cabinet); if (cab && no.has(cab.w.id)) out.set('cabinet', no.get(cab.w.id));
+  return out;
+}

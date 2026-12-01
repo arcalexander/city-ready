@@ -1,6 +1,7 @@
+import { prepare as prepareConsensus } from './consensus.js';
 // Loads every plain data file listed in data/index.json. A missing file is skipped and reported on the
 // "How we choose, and sources" page, so content can be added or re-checked without touching code.
-export const D = { modules: [], actions: [], actionById: {}, items: [], itemById: {}, sources: {}, sections: [], sectionByKey: {}, cabinet: null, keep: null, kit: null, retired: {}, bags: [], worksheets: [], commodities: [], start: [], opinions: {}, pictures: {}, plan: [], checkById: {}, replacers: {}, missing: [], productFiles: [], swapsTo: {}, pointersTo: {} };
+export const D = { modules: [], actions: [], actionById: {}, items: [], itemById: {}, sources: {}, sections: [], sectionByKey: {}, cabinet: null, keep: null, kit: null, retired: {}, bags: [], worksheets: [], commodities: [], start: [], opinions: {}, pictures: {}, plan: [], path: null, checkById: {}, replacers: {}, missing: [], productFiles: [], swapsTo: {}, pointersTo: {} };
 
 async function fetchJson(path) {
   const r = await fetch('data/' + path, { cache: 'no-store' });
@@ -152,6 +153,14 @@ export async function loadAll(reader = fetchJson) {
     }
     D.plan.push(file);
   });
+  // Week by week: the same plan in a second order. It names actions, checklist items and products by ID
+  // and adds only titles and one paragraph a week, so nothing is copied.
+  const path = idx.path ? await get(idx.path) : null;
+  D.path = path && Array.isArray(path.layers) ? path : null;
+  // What governments agree on: the Consensus Kit's counts and quotes, and which site picks they are about.
+  // A side door like the sky page: it counts towards nothing.
+  const [ck, ckMap] = await Promise.all([idx.consensus ? get(idx.consensus) : null, idx.consensus_map ? get(idx.consensus_map) : null]);
+  prepareConsensus(D, ck, ckMap);
   return D;
 }
 

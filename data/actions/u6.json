@@ -670,7 +670,7 @@
     },
     {
       "id": "U6-22",
-      "level": 0,
+      "level": 2,
       "section": "Right after an emergency",
       "title": "Put shoes and a light beside every bed",
       "why": "After a shock or in a night-time outage the floor may be covered in broken glass, and cut feet stop you getting out.",
@@ -686,34 +686,8 @@
         "outage",
         "evacuation"
       ],
-      "toolkit_page": "20-26"
-    },
-    {
-      "id": "X6-04",
-      "level": 2,
-      "section": "Right after an emergency",
-      "title": "Put on shoes and switch on a light before you move",
-      "why": "After an earthquake, an explosion or a window-breaking storm, the first danger indoors is broken glass and fallen things in the dark.",
-      "how": "Make it the household rule: after any shock, nobody steps off the bed or out of the room until they have shoes on and a battery light in hand. Use a flashlight, headlamp or phone, never a match, lighter or candle, because gas may be leaking. If you smell gas or hear hissing, follow the gas steps (AR-13). With no sign of gas, check people first and the home second (U6-25).",
-      "done": "Everyone at home has heard the shoes and light rule and has said it back aloud.",
-      "cost": "free",
-      "time": "minutes",
-      "minutes": 5,
-      "effort": "easy",
-      "optional": false,
-      "scenarios": [
-        "earthquake",
-        "outage"
-      ],
-      "apartment": "Expect more broken glass and shifted furniture on upper floors, where a tall building sways the most.",
-      "cites": [
-        "ready-quake",
-        "ready-skills",
-        "tokyo-bousai",
-        "peoples-gas-emergency",
-        "dte-gas-leak",
-        "nicor-gas-safety"
-      ]
+      "toolkit_page": "20-26",
+      "same_as": "U2-39"
     },
     {
       "id": "U6-23",
@@ -769,7 +743,7 @@
       "section": "Right after an emergency",
       "title": "Learn the checks to make after an earthquake",
       "why": "The hour after the shaking stops is when fires, gas leaks and aftershocks do further harm, and a fixed order of checks keeps you from missing one.",
-      "how": "Work in this order. 1) People: check yourself and others, press firmly on any bleeding, and move a badly hurt person only if they are in immediate danger. 2) Shoes on, battery light on, and expect aftershocks. 3) Fire: put out a small one or leave and close the door. 4) Gas: if you smell gas or hear hissing, follow the gas steps (AR-13), and do not go into a building that may have a leak. 5) Structure: look for cracks and leaning, and leave if you see them. 6) Radio on for official news. 7) Then water, food and appliances; open cabinets slowly; clean up spilled chemicals. 8) Stay off the roads unless you must leave; near the coast, move inland to high ground as soon as the shaking stops.",
+      "how": "Work in this order. 1) People: check yourself and others, press firmly on any bleeding, and move a badly hurt person only if they are in immediate danger. 2) If glass may have broken, put shoes on before you walk. Use a battery light, never a match or candle, and expect aftershocks. 3) Fire: put out a small one or leave and close the door. 4) Gas: if you smell gas or hear hissing, follow the gas steps (AR-13), and do not go into a building that may have a leak. 5) Structure: look for cracks and leaning, and leave if you see them. 6) Radio on for official news. 7) Then water, food and appliances; open cabinets slowly; clean up spilled chemicals. 8) Stay off the roads unless you must leave; near the coast, move inland to high ground as soon as the shaking stops.",
       "done": "Every adult at home has read the checks through in order, or has heard them read aloud.",
       "cost": "free",
       "time": "minutes",
@@ -781,7 +755,7 @@
       ],
       "region": {
         "label": "Earthquake country",
-        "general": "After any event that may have damaged your building (an explosion, a vehicle impact, a storm, a flood or a fire), make the same checks in the same order: people, shoes and light, fire, gas smell, structure, official information, then water and food."
+        "general": "After any event that may have damaged your building (an explosion, a vehicle impact, a storm, a flood or a fire), make the same checks in the same order: people, shoes before you walk on glass, fire, gas smell, structure, official information, then water and food."
       },
       "apartment": "In an apartment also use the stairs and not the elevator, do not flush, even with a bucket, until management says the drains are safe (X5-01), and report damage to management (HR-19).",
       "cites": [

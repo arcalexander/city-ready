@@ -5,6 +5,7 @@
 import { TIERS, PRICE_TIERS, TIER_NAME, medName, medBrand } from './data.js';
 import * as H from './household.js';
 import * as P from './plan.js';
+import * as C from './consensus.js';
 
 const COST = { free: 'Free', low: 'Under $25', mid: '$25 to $100', high: 'Over $100' };
 const TIME = { minutes: '15 minutes or less', hour: 'Up to an hour', afternoon: 'A few hours', ongoing: 'Ongoing' };
@@ -48,6 +49,23 @@ const cites = (D, ids) => (ids || []).map(id => D.sources[id]).filter(Boolean).m
 const unitTag = (h, n) => (n === 0 ? '' : ` \u2014 ${H.homeLabel(h, n)}`);
 
 /* ---------- pieces shared by both files ---------- */
+// Week by week: the week number beside each action, checklist item and product, so either order can be
+// followed from the file. The numbers are the household's own (an empty week is skipped), or, in the
+// unfiltered plan, every week's.
+const wk = (nums, key) => (nums && nums.has(key) ? ` \u00b7 Week ${nums.get(key)}` : '');
+function weekLines(D, h, data) {
+  if (!D.path) return [];
+  const pf = P.pathFor(D, h, data || (h ? P.emptyData() : null), 'standard');
+  const out = ['## Week by week', '', 'The same plan in a second order: one short unit a week, in three layers. Each action, checklist item and product above carries its week number; a tick is the same tick in either order.', ''];
+  let layer = null;
+  for (const x of pf.weeks) {
+    if (x.entry.layer !== layer) { layer = x.entry.layer; out.push(`### ${layer.name}`, '', one(layer.intro), ''); }
+    const st = x.v && data ? (x.v.total ? (x.v.done ? ' (done)' : ` (${x.v.doneN} of ${x.v.total} done)`) : '') : '';
+    out.push(`- Week ${x.no}: ${one(x.entry.w.title)}${st}`);
+  }
+  out.push('');
+  return out;
+}
 function actionDetail(D, a, h, full) {
   const out = [];
   const wt = s => one(withTitles(D, s, a.id));
@@ -61,6 +79,8 @@ function actionDetail(D, a, h, full) {
   if (a.apartment) out.push(`  - In an apartment: ${wt(a.apartment)}`);
   if (a.region) out.push(`  - ${a.region.label}-specific. Elsewhere: ${one(a.region.general)}`);
   if (full && a.only) out.push(`  - Applies to: ${applies(a.only)}`);
+  const gov = C.exportLine(D, 'action', a.id);
+  if (gov) out.push(`  - ${gov}`);
   if ((a.products || []).length) out.push(`  - What to buy: ${a.products.map(id => D.itemById[id] ? `${D.itemById[id].name} (${id}${D.itemById[id].alternative ? ', alternative' : D.itemById[id].optional ? ', optional extra' : ''})` : id).join('; ')}`);
   const ws = a.worksheet && D.worksheets.find(w => w.id === a.worksheet);
   if (ws) out.push(`  - Worksheet: ${ws.title}`);
@@ -192,6 +212,8 @@ function testerLines(D, it) {
 }
 function itemDetail(D, it, qtyLine) {
   const out = [`  - Why you need it: ${one(it.need)}`];
+  const gov = C.exportLine(D, 'product', it.id);
+  if (gov) out.push(`  - ${gov}`);
   if (qtyLine) out.push(`  - ${qtyLine}`);
   for (const f of (it.item_flags || []).filter(Boolean)) out.push(`  - Note: ${one(f)}`);
   if (it.how_to_choose) out.push(`  - How to choose: ${one(it.how_to_choose)}`);
@@ -242,6 +264,7 @@ function skyLines(D, h, hhSet) {
 export function planMarkdown(D, h, hhSet, tier = 'standard', date = fileDate()) {
   const full = !hhSet;                         // no setup: the full unfiltered plan
   const hh = full ? H.normalise(null) : h;
+  const nums = D.path ? P.pathNumbers(D, full ? null : hh) : null;
   const none = P.emptyData();
   const L = [], counts = [];
   // The file opens on its title, the date and the note. How to read it is at the end.
@@ -280,7 +303,7 @@ export function planMarkdown(D, h, hhSet, tier = 'standard', date = fileDate()) 
       for (const s of g.subs) {
         if (s.name) out.push(g.part ? `**${s.name}**` : `#### ${s.name}`, '');
         for (const { a, units } of s.rows) {
-          for (const n of units) out.push(`- [ ] **${a.id}** ${one(a.title)}${full ? '' : unitTag(hh, n)}`);
+          for (const n of units) out.push(`- [ ] **${a.id}** ${one(a.title)}${full ? '' : unitTag(hh, n)}${wk(nums, a.id)}`);
           out.push(...actionDetail(D, a, hh, full), '');
         }
       }
@@ -289,7 +312,7 @@ export function planMarkdown(D, h, hhSet, tier = 'standard', date = fileDate()) 
       if (mi.length || mo.length) sec.push(`${g.part ? '**' : '#### '}What to buy: ${g.name}${g.part ? '**' : ''}`, '');
       for (const e of [...mi, ...mo]) {
         const it = e.it, pk = P.pickFor(it, tier, none).pick, unit = (pk || {}).unit_label || 'unit', opt = it.optional;
-        const head = `**${it.id}** ${it.name}${full ? '' : unitTag(hh, e.n)}`;
+        const head = `**${it.id}** ${it.name}${full ? '' : unitTag(hh, e.n)}${wk(nums, `${it.id}@${e.L}`)}`;
         if (full) {
           const q = (it.part ? [it.level] : [1, 2, 3].filter(x => x >= it.level)).map(x => `${it.part ? S.name : D.sectionByKey[['', 'bag', 'h72', 'w2'][x]].name}: ${P.need(it, x, hh, tier, none)}`).join(' · ');
           const who = it.only ? ' Applies to: ' + applies(it.only) + '.' : '';
@@ -310,7 +333,7 @@ export function planMarkdown(D, h, hhSet, tier = 'standard', date = fileDate()) 
       if (mc.length) {
         sec.push(...cabinetHead(D, hh, full));
         let cg = null;
-        for (const c of mc) { if (c.group !== cg) { cg = c.group; sec.push(`**${one(cg.name)}**`, ''); } sec.push(...cabinetLine(D, c, '- [ ] '), ''); }
+        for (const c of mc) { if (c.group !== cg) { cg = c.group; sec.push(`**${one(cg.name)}**`, ''); } sec.push(...cabinetLine(D, c, '- [ ] ').map((l, i) => (i === 0 ? l + wk(nums, 'cabinet') : l)), ''); }
       }
       if (g.bag === 'car') { const kit = P.carKit(D, hh, tier, none, full); if (kit) sec.push(...bagLines(kit, tier)); }
     }
@@ -349,7 +372,7 @@ export function planMarkdown(D, h, hhSet, tier = 'standard', date = fileDate()) 
       sec.push(`### ${g.group}`, '');
       for (const r of g.rows) {
         const a = r.a, st = a.states && a.states.length ? ` [${a.states.map(x => H.STATES[x] || x).join(', ')} only]` : '';
-        for (const n of r.units) sec.push(`- [ ] **${a.id}** ${one(a.title)}${st}${full ? '' : unitTag(hh, n)}`);
+        for (const n of r.units) sec.push(`- [ ] **${a.id}** ${one(a.title)}${st}${full ? '' : unitTag(hh, n)}${wk(nums, a.id)}`);
         if (r.done) sec.push(`  - Done when: ${one(r.done).replace(/^Done when\s*/i, '')}`);
         if (r.isRef) sec.push(`  - The reason and full how-to are under ${secNameOf(D, a, full ? null : hh)}, ${modName(D, a.module)}.`);
         if (a.form) sec.push(`  - ${a.form.label}: ${a.form.url}`);
@@ -365,6 +388,7 @@ export function planMarkdown(D, h, hhSet, tier = 'standard', date = fileDate()) 
     counts.push([s.name, count(clean)]);
     L.push(...clean.filter((x, i) => !(x === '' && clean[i - 1] === '')));
   }
+  L.push(...weekLines(D, full ? null : hh, null));
   L.push(...skyLines(D, hh, !full));
   L.push(...libraryLines(D));
   L.push('## Appendix: blank worksheets', '', 'Blank forms for the things this plan asks you to write down, printed here in full so they can be filled in by hand with no connection. The site never holds what you write' + (D.noSignIn ? '.' : ': signed in, each also opens as a file in your own Google Drive.'), '');
@@ -376,7 +400,9 @@ export function planMarkdown(D, h, hhSet, tier = 'standard', date = fileDate()) 
     `Product quantities and prices use the ${TIER_NAME[tier]} pick where one exists. Order of the lines under each product: Cadillac, Standard, Budget, Compact (the best small one, where there is one), My pick, Wirecutter, Consumer Reports, then other testers.`, '',
     'Things that depend on the building (water, heat, power, alarms, storage, exits) have one tick box per home. Everything about people, bags, documents, money and medical has one tick box per household.', '',
     ...(notes.quantities ? [one(notes.quantities), ''] : []),
-    'A line that starts with a star and says "same job as" is a repeat of another action. It has no box and is counted once, where the box is.', '');
+    'A line that starts with a star and says "same job as" is a repeat of another action. It has no box and is counted once, where the box is.', '',
+    ...(D.consensus ? [`A line that starts "Governments:" says how many governments' household preparedness guides recommend that action or product, from the Consensus Kit's comparison of ${D.consensus.views.national.of} national governments' guides (and ${D.consensus.views.government.of} governments in all, counting states and cities). "Recommended" includes guides that list it as optional or for some households. The quotes behind each count are on the site's page "What governments agree on".`, ''] : []),
+    ...(D.path ? [`"Week N" beside a line is its place in Week by week, the second order for the same plan; the weeks are listed under "Week by week". ${full ? 'With no setup every week is numbered; a household that skips a week (the Car, say) sees later weeks numbered one lower.' : 'A week with nothing for this household is skipped and not numbered.'}`, ''] : []));
   L.push('## Counts in this file', '', '| Section | Tick boxes |', '| --- | ---: |', ...counts.map(([n, c]) => `| ${n} | ${c} |`), '');
   return { text: L.join('\n').replace(/\n{3,}/g, '\n\n'), counts: Object.fromEntries(counts) };
 }
@@ -399,6 +425,7 @@ function libraryLines(D) {
 export function exportMarkdown(D, h, hhSet, data, tier = 'standard', date = fileDate()) {
   const L = [], counts = [];
   const box = d => (d ? '- [x] ' : '- [ ] ');
+  const nums = D.path ? P.pathNumbers(D, h) : null;
   L.push('# Household plan export', '', `Exported ${date} from City Ready.`, '',
     `**This file is one household's progress:** what is ticked and when, each "My pick", and what has been bought. The plan itself, with every reason and how-to, is in the other file, the whole plan (\`household-plan_${date}.md\`).`, '',
     '`[x]` means ticked, `[ ]` means not yet. Dates are the day the box was ticked. Item text is written in full so this file can be read without the site.', '',
@@ -418,7 +445,7 @@ export function exportMarkdown(D, h, hhSet, data, tier = 'standard', date = file
       if (g.access && !g.counted) { sec.push(`### ${g.name}`, '', `Not opened: ${g.rows.filter(x => !x.target).length} actions, left out of the counts.`, ''); continue; }
       sec.push(`### ${g.part ? g.part + ': ' : ''}${g.name}`, '');
       for (const s of g.subs) for (const { a, units } of s.rows) {
-        for (const n of units) { const d = P.doneDate(data, a.id, n); sec.push(`${box(d)}**${a.id}** ${one(a.title)}${unitTag(h, n)}${d ? ` (done ${d})` : ''}`); }
+        for (const n of units) { const d = P.doneDate(data, a.id, n); sec.push(`${box(d)}**${a.id}** ${one(a.title)}${unitTag(h, n)}${wk(nums, a.id)}${d ? ` (done ${d})` : ''}`); }
         // The site's way round: the line sits on the action that stands in, and names what it replaces.
         const stands = (D.swapsTo[a.id] || []).map(id => D.actionById[id]).filter(x => x && !P.actionVisible(D, x, h));
         if (stands.length) sec.push(`  - Stands in for ${stands.map(x => `${x.id} (${one(x.title)})`).join('; ')}, which ${stands.length > 1 ? 'do' : 'does'} not fit your home.`);
@@ -427,10 +454,10 @@ export function exportMarkdown(D, h, hhSet, data, tier = 'standard', date = file
       if (mi.length || mo.length) sec.push('', `Products for ${g.name}:`, '');
       for (const e of mi) {
         const it = e.it, o = P.ownedMap(data, e.n)[it.id], have = P.ownedLevel(data, it.id, e.n) >= e.L, unit = (P.pickFor(it, tier, data).pick || {}).unit_label || 'unit';
-        sec.push(`${box(have)}**${it.id}** ${it.name}${unitTag(h, e.n)}: ${((it.override && ((it.override.at && it.override.at[e.L]) || it.override.qty)) || it.qty || {}).basis === 'count_yourself' ? 'count your own' : `need ${e.qty} \u00d7 ${unit}`}. Bought: ${have ? `yes${o && o.date ? ` (${o.date})` : ''}` : (o && o.level ? `an earlier section's amount only${o.date ? ` (${o.date})` : ''}` : 'no')}. ${pickNote(it)}.`);
+        sec.push(`${box(have)}**${it.id}** ${it.name}${unitTag(h, e.n)}${wk(nums, `${it.id}@${e.L}`)}: ${((it.override && ((it.override.at && it.override.at[e.L]) || it.override.qty)) || it.qty || {}).basis === 'count_yourself' ? 'count your own' : `need ${e.qty} \u00d7 ${unit}`}. Bought: ${have ? `yes${o && o.date ? ` (${o.date})` : ''}` : (o && o.level ? `an earlier section's amount only${o.date ? ` (${o.date})` : ''}` : 'no')}. ${pickNote(it)}.`);
       }
       for (const e of mo) { const it = e.it, o = P.ownedMap(data, e.n)[it.id]; sec.push(`* ${it.alternative ? 'Alternative' : 'Optional extra'}, not counted: **${it.id}** ${it.name}${unitTag(h, e.n)}. Bought: ${o && o.level >= e.L ? `yes${o.date ? ` (${o.date})` : ''}` : 'no'}. ${pickNote(it)}.`); }
-      if (mc.length) { sec.push('', 'The family medicine cabinet:', ''); for (const c of mc) { const o = (data.owned || {})[c.line.id]; sec.push(`${box(o)}**${c.line.id}** ${one(c.line.name)}: ${c.qty} \u00d7 ${(c.line.qty || {}).unit || 'pack'}. In the cabinet: ${o ? `yes${o.date ? ` (${o.date})` : ''}` : 'no'}.`); } }
+      if (mc.length) { sec.push('', 'The family medicine cabinet:', ''); for (const c of mc) { const o = (data.owned || {})[c.line.id]; sec.push(`${box(o)}**${c.line.id}** ${one(c.line.name)}: ${c.qty} \u00d7 ${(c.line.qty || {}).unit || 'pack'}. In the cabinet: ${o ? `yes${o.date ? ` (${o.date})` : ''}` : 'no'}.${wk(nums, 'cabinet')}`); } }
       sec.push('');
     }
     if (prog.covered.length) sec.push(`Already covered by earlier sections: ${[...new Set(prog.covered.map(e => e.it.name))].join('; ')}.`, '');
@@ -442,12 +469,13 @@ export function exportMarkdown(D, h, hhSet, data, tier = 'standard', date = file
     if (s.disclaimer) sec.push(`**${one(s.disclaimer)}**`, '');
     for (const g of P.planRows(D, s, h)) {
       sec.push(`### ${g.group}`, '');
-      for (const r of g.rows) for (const n of r.units) { const d = P.doneDate(data, r.a.id, n); sec.push(`${box(d)}**${r.a.id}** ${one(r.a.title)}${r.a.states && r.a.states.length ? ` [${r.a.states.join(', ')}]` : ''}${unitTag(h, n)}${d ? ` (done ${d})` : ''}${r.isRef ? ` (also listed under ${secNameOf(D, r.a, h)})` : ''}`); }
+      for (const r of g.rows) for (const n of r.units) { const d = P.doneDate(data, r.a.id, n); sec.push(`${box(d)}**${r.a.id}** ${one(r.a.title)}${r.a.states && r.a.states.length ? ` [${r.a.states.join(', ')}]` : ''}${unitTag(h, n)}${wk(nums, r.a.id)}${d ? ` (done ${d})` : ''}${r.isRef ? ` (also listed under ${secNameOf(D, r.a, h)})` : ''}`); }
       sec.push('');
     }
     counts.push([s.name, ticked(sec), count(sec)]);
     L.push(...sec);
   }
+  L.push(...weekLines(D, h, data));
   const files = Object.keys(data.files || {});
   if (!D.noSignIn || files.length) L.push('## Worksheets opened in Google Drive', '', files.length ? files.map(id => `- ${(D.worksheets.find(w => w.id === id) || { title: id }).title}: ${data.files[id]}`).join('\n') : 'None yet.', '',
     'The site holds only these links. It never reads what is inside the files.', '');

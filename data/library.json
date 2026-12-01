@@ -1,6 +1,6 @@
 {
   "note": "The Library: official PDFs, each opened and checked. `year` is read from the PDF itself (`year_from` says where: a printed date, or the file's own date when none is printed). `checked` is the day the original_url last answered with a real PDF; `sha256` is of that file. `mirror` is our unchanged copy in library/, kept only when `rights` is public-domain or license-allows; otherwise null and the card links to the publisher. `sections` are the site's section keys, first one is the shelf it sits on. `states` is empty for national documents. `stale`: more than 8 years old with no newer edition, kept because nothing newer covers the topic as well (its `why` says so). Re-check with node scripts/check-library.mjs; rebuild the zip with node scripts/build-library-zip.mjs. Dropped documents and the reasons are in DECISIONS.md, D-102 to D-108.",
-  "checked": "2026-11-18",
+  "checked": "2026-11-29",
   "intro": "The guides the experts publish, in one place: FEMA, the CDC, the Weather Service, the Red Cross, the pediatricians, the states. This is a reference shelf, not more to read. Print the short shelf below before you need it, and come back for the rest when a section of the plan sends you here.",
   "print_first_intro": "Eight documents a household should have on paper before the power goes out: the kit checklist, the family contact plan, how to make water safe, what to throw out of the fridge, the papers to copy, the steps to stop bleeding, and your state’s guide. Print them, put them in a folder by the grab bag, and you have the core of the plan with no phone and no power.",
   "sky_line": "One useful thing to do in the first hour: print the eight documents on the library’s short shelf while the printer still works.",
@@ -10,10 +10,10 @@
     "bag": "Kit lists, the papers to copy, and what to pack for babies and pets.",
     "car": "",
     "h72": "Water, food, power, cold, heat, storms, and the first hours after a nuclear explosion.",
-    "w2": "The long guides, and two weeks of water and food.",
+    "w2": "The long guides, two weeks of water and food, and other countries’ national guides.",
     "keep": "Keeping going once the big lists are done."
   },
-  "how": "Every document here was found on its publisher’s own website, downloaded, opened and read on the date shown. Where the publisher is the US federal government, the site keeps an exact copy, so the link still works when an agency moves its page. Everything else opens at the publisher. Nothing here has been edited, compressed or re-branded. The library is re-checked every three months.",
+  "how": "Every document here was found on its publisher’s own website, downloaded, opened and read on the date shown. Where the publisher is the US federal government, or its licence allows it, the site keeps an exact copy, so the link still works when an agency moves its page. Everything else opens at the publisher. Nothing here has been edited, compressed or re-branded. The library is re-checked every three months.",
   "books_intro": "",
   "books": [],
   "documents": [
@@ -972,6 +972,226 @@
       "print_first": false,
       "stale": false,
       "mirror": null
+    },
+    {
+      "id": "nz-get-ready",
+      "title": "Get Ready: What would you do?",
+      "publisher": "National Emergency Management Agency (New Zealand Government)",
+      "short_publisher": "New Zealand NEMA",
+      "year": 2024,
+      "year_from": "file date: the PDF prints no date; created 2024-09-26 (the file name says sep24)",
+      "pages": 24,
+      "original_url": "https://getready.govt.nz/assets/Uploads/documents/preparedness/get-ready-booklets/booklet-info-en-sep24.pdf",
+      "landing_url": "https://getready.govt.nz/prepared/household",
+      "why": "New Zealand’s national booklet, built round six situations (stuck at home, can’t get home, evacuating, no power, no water, no phone), with one checklist for the home and the evacuation bag.",
+      "rights": "link-only",
+      "rights_note": "Get Ready’s About page licenses its material under CC BY 4.0 but excludes logos and emblems, which the booklet carries, so it is linked, not copied. No page on getready.govt.nz was found that links this file; its address answered with the PDF.",
+      "file_size": 3171924,
+      "sha256": "9a82325c442465d34342b0e6aaa020ee7c7811015c30a932c58b041510e09686",
+      "checked": {
+        "date": "2026-11-29",
+        "result": "HTTP 200, the bytes are a PDF (start with %PDF-), opened and read; the same bytes as the copy the Consensus Kit read"
+      },
+      "sections": [
+        "w2"
+      ],
+      "states": [],
+      "print_first": false,
+      "stale": false,
+      "mirror": null
+    },
+    {
+      "id": "dk-prepared-for-crises",
+      "title": "Prepared for Crises (English edition)",
+      "publisher": "Danish Agency for Societal Security (formerly the Danish Emergency Management Agency)",
+      "short_publisher": "Denmark",
+      "year": 2024,
+      "year_from": "file date: the PDF prints no date; last revised 2024-09-24",
+      "pages": 6,
+      "original_url": "https://samsik.dk/wp-content/uploads/2025/08/EN-prepared-for-crises.pdf",
+      "landing_url": "https://samsik.dk/forberedt/prepared-for-crises-translated/",
+      "why": "Denmark’s six-page leaflet asking every household to be ready to manage on its own for three days, with a checklist on the last two pages.",
+      "rights": "link-only",
+      "rights_note": "No copyright or reuse notice on samsik.dk.",
+      "file_size": 144642,
+      "sha256": "9e35c1d6fc2de9d2e354e2d592d4a61f7b2bc7c248e53330cab655095ef9ba55",
+      "checked": {
+        "date": "2026-11-29",
+        "result": "HTTP 200, the bytes are a PDF (start with %PDF-), opened and read; the same bytes as the copy the Consensus Kit read"
+      },
+      "sections": [
+        "w2"
+      ],
+      "states": [],
+      "print_first": false,
+      "stale": false,
+      "mirror": null
+    },
+    {
+      "id": "lt-war-or-crisis",
+      "title": "What Should I Do If War or Crisis Comes (English edition)",
+      "publisher": "Ministry of National Defence of the Republic of Lithuania",
+      "short_publisher": "Lithuania",
+      "year": 2024,
+      "year_from": "printed: © Ministry of National Defence of the Republic of Lithuania, 2024",
+      "pages": 20,
+      "original_url": "https://civil-protection-knowledge-network.europa.eu/system/files/2025-12/if-war-or-crisis-comes-what-should-i-do.pdf",
+      "landing_url": "https://civil-protection-knowledge-network.europa.eu/media/publication-population-preparedness-lithuania",
+      "why": "Lithuania’s national guide: a home checklist, the first-aid kit and medicines, food and water, and a grab bag in three tiers.",
+      "rights": "link-only",
+      "rights_note": "The Ministry’s own sites (kam.lt, lt72.lt) refused the automated reader; this is the copy the EU Civil Protection Knowledge Network publishes, whose licence covers only the EU’s own content.",
+      "file_size": 1723048,
+      "sha256": "7fbaa0ba0f5650ea30ce390d7083aac623ed86c3892e7bfaf044884681e229dd",
+      "checked": {
+        "date": "2026-11-29",
+        "result": "HTTP 200, the bytes are a PDF (start with %PDF-), opened and read; the same bytes as the copy the Consensus Kit read"
+      },
+      "sections": [
+        "w2"
+      ],
+      "states": [],
+      "print_first": false,
+      "stale": false,
+      "mirror": null
+    },
+    {
+      "id": "pl-safety-handbook",
+      "title": "Safety Handbook (English edition of Poradnik bezpieczeństwa)",
+      "publisher": "Government Centre for Security (RCB), with the Ministry of the Interior and Administration and the Ministry of National Defence, Poland",
+      "short_publisher": "Poland RCB",
+      "year": 2025,
+      "year_from": "printed: Publication number 1/2025, Warsaw 2025",
+      "pages": 54,
+      "original_url": "https://www.gov.pl/attachment/4d6947da-a6b2-4890-83ef-b2c8eb4a11df",
+      "landing_url": "https://www.gov.pl/web/rcb-en/crisis-and-war-guide",
+      "why": "The handbook Poland sent to every household: a three-day home stockpile, an evacuation backpack, blackouts, floods, pets and farm animals.",
+      "rights": "license-allows",
+      "license": "Creative Commons Attribution 3.0 Poland (CC BY 3.0 PL)",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/pl/",
+      "mirror": "library/poland-rcb_2025_safety-handbook.pdf",
+      "rights_note": "The page that offers it says: “All content published on this website is covered by a Creative Commons Attribution 3.0 PL license, unless stated otherwise.” The handbook states nothing otherwise.",
+      "file_size": 1448384,
+      "sha256": "7abf23a0b7ad765c9bc2f6a2058cb23610a20a70bef7b7ad6f02e4a43e0ac88d",
+      "checked": {
+        "date": "2026-11-29",
+        "result": "HTTP 200, the bytes are a PDF (start with %PDF-), opened and read; the same bytes as the copy the Consensus Kit read"
+      },
+      "sections": [
+        "w2"
+      ],
+      "states": [],
+      "print_first": false,
+      "stale": false
+    },
+    {
+      "id": "ie-be-emergency-ready",
+      "title": "Be Emergency Ready",
+      "publisher": "Office of Emergency Planning, Department of Defence (Government of Ireland)",
+      "short_publisher": "Ireland",
+      "year": 2026,
+      "year_from": "file date: the PDF prints no date; created 2026-08-31",
+      "pages": 10,
+      "original_url": "https://assets.gov.ie/static/documents/749e8ee7/JAV16262_OEP_Preparedness_Campaign_Accessible_EN_V4_Web.pdf",
+      "landing_url": "https://www.gov.ie/en/office-of-emergency-planning/campaigns/be-emergency-ready/",
+      "why": "Ireland’s ten-page national booklet: a one-page checklist, leaving home, and a contact card to fill in.",
+      "rights": "link-only",
+      "rights_note": "No reuse terms found on the campaign page or on gov.ie’s About page.",
+      "file_size": 1115813,
+      "sha256": "5816ead9b9aab06bb0922eda98131c826de1bd5ebf20dcab2a6bfb412c2fb089",
+      "checked": {
+        "date": "2026-11-29",
+        "result": "HTTP 200, the bytes are a PDF (start with %PDF-), opened and read; the same bytes as the copy the Consensus Kit read"
+      },
+      "sections": [
+        "w2"
+      ],
+      "states": [],
+      "print_first": false,
+      "stale": false,
+      "mirror": null
+    },
+    {
+      "id": "be-prepared-together",
+      "title": "Prepared Together",
+      "publisher": "National Crisis Center, FPS Home Affairs (Belgium)",
+      "short_publisher": "Belgium NCCN",
+      "year": 2026,
+      "year_from": "file date: the PDF prints no date; created 2026-09-29",
+      "pages": 28,
+      "original_url": "https://crisiscenter.be/sites/default/files/documents/files/WEB-Brochure%20Prepared%20Together-EN.pdf",
+      "landing_url": "https://crisiscenter.be/en/brochure-prepared-together",
+      "why": "Belgium’s national brochure: a home kit for at least 72 hours, an evacuation backpack, power cuts and pets.",
+      "rights": "link-only",
+      "rights_note": "Its terms allow non-commercial reproduction of the website’s information but put images under prior permission, and the brochure is illustrated.",
+      "file_size": 1355438,
+      "sha256": "95472135dafbef8bd390767cef14cc8457d24c7bab21190f0f3b10103e18987b",
+      "checked": {
+        "date": "2026-11-29",
+        "result": "HTTP 200, the bytes are a PDF (start with %PDF-), opened and read; the same bytes as the copy the Consensus Kit read"
+      },
+      "sections": [
+        "w2"
+      ],
+      "states": [],
+      "print_first": false,
+      "stale": false,
+      "mirror": null
+    },
+    {
+      "id": "fr-tous-responsables",
+      "title": "Tous responsables face aux risques : agissons (in French)",
+      "publisher": "Secrétariat général de la défense et de la sécurité nationale (SGDSN), Government of France",
+      "short_publisher": "France SGDSN",
+      "year": 2025,
+      "year_from": "file date: the PDF prints no date; last revised 2025-11-20",
+      "pages": 15,
+      "original_url": "https://www.ecologie.gouv.fr/sites/default/files/documents/SGDSN_Guide_Tous%20responsables.pdf",
+      "landing_url": "https://www.ecologie.gouv.fr/actualites/guide-tous-responsables-comment-se-preparer-aux-risques-majeurs",
+      "why": "France’s national guide, in French only: an illustrated 72-hour kit, a checklist, what to do in each hazard, and volunteering.",
+      "rights": "link-only",
+      "rights_note": "ecologie.gouv.fr offers its content under the Licence Ouverte 2.0 except where a third party holds rights, and the guide’s kit illustration is credited “©Antoine Dagan – CITIZENPRESS”.",
+      "file_size": 9986177,
+      "sha256": "7166afe887c40b6696140d68347f06502459785690df42f1de332b0317b37949",
+      "checked": {
+        "date": "2026-11-29",
+        "result": "HTTP 200, the bytes are a PDF (start with %PDF-), opened and read; the same bytes as the copy the Consensus Kit read"
+      },
+      "sections": [
+        "w2"
+      ],
+      "states": [],
+      "print_first": false,
+      "stale": false,
+      "mirror": null
+    },
+    {
+      "id": "ca-72-hours",
+      "title": "Your Emergency Preparedness Guide: 72 Hours, Is Your Family Prepared?",
+      "publisher": "Public Safety Canada (Government of Canada)",
+      "short_publisher": "Canada",
+      "year": 2012,
+      "year_from": "printed: © Her Majesty the Queen in Right of Canada, 2012",
+      "pages": 24,
+      "original_url": "https://publications.gc.ca/collections/collection_2012/sp-ps/PS4-26-1-1-2012-eng.pdf",
+      "landing_url": "https://publications.gc.ca/site/eng/9.695019/publication.html",
+      "why": "Canada’s national booklet in three steps (know the risks, make a plan, get a kit), with forms to fill in. It is from 2012 and stays because it is the edition the Government of Canada’s publications catalogue offers, and the guide Canada is counted by on What governments agree on.",
+      "stale": true,
+      "rights": "license-allows",
+      "license": "Government of Canada terms: non-commercial reproduction without charge or further permission",
+      "license_url": "https://www.canada.ca/en/transparency/terms.html",
+      "mirror": "library/public-safety-canada_2012_your-emergency-preparedness-guide.pdf",
+      "rights_note": "The terms ask a copy to give the title, the author and the address of the original; the card gives all three. The file answered in a real browser (a plain request got an “archived” notice page) and is byte for byte the file the catalogue serves.",
+      "file_size": 1899504,
+      "sha256": "a42a9b311bcdfefde077dbbebd5734847bd8b25ce5e361d4a14f763c92144160",
+      "checked": {
+        "date": "2026-11-29",
+        "result": "HTTP 200, the bytes are a PDF (start with %PDF-), opened and read (opened in a real browser)"
+      },
+      "sections": [
+        "w2"
+      ],
+      "states": [],
+      "print_first": false
     }
   ],
   "zip": {

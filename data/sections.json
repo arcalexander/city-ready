@@ -341,7 +341,8 @@
   "retired": {
     "actions": [
       "BG-06",
-      "BG-07"
+      "BG-07",
+      "X6-04"
     ],
     "items": [
       "bag-gethome-pack",
@@ -350,7 +351,7 @@
     "bags": [
       "daily"
     ],
-    "why": "The daily bag was dropped on November 16, 2026 (DECISIONS D-56)."
+    "why": "The daily bag was dropped on November 16, 2026 (DECISIONS D-56). X6-04 (the shoes and light rule) was removed on November 18, 2026: its one step lives in U6-25 (DECISIONS D-116)."
   },
   "assumptions": [
     "Children: the setup asks how many children are in each age band (under 1, 1 to 2, 3 to 5, 6 to 9, 10 to 13, 14 to 17), and how many are in diapers, fed formula, or cannot walk a mile. A teenager of 14 to 17 counts as an adult for bags, food, water and respirators. A setup saved before the bands existed keeps working: its infants become \"under 1\" and its children are asked for their ages once.",

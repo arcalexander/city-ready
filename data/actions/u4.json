@@ -312,7 +312,7 @@
         "outage",
         "earthquake"
       ],
-      "apartment": "With an all-electric kitchen you cannot boil water in an outage, so make bleach, tablets or a filter your main method.",
+      "apartment": "With an all-electric kitchen you cannot boil water in an outage, so make bleach or tablets your main method. Use a filter only to clear cloudy water first: most portable filters do not stop viruses.",
       "products": [
         "water-bleach",
         "water-treatment-tablets",
@@ -590,7 +590,7 @@
         ]
       },
       "swap": "X3-04",
-      "apartment": "Boiling over a stove, grill or fire needs open ground away from the building, so in an apartment treat water with bleach, tablets or a filter, and follow X3-04 for heating.",
+      "apartment": "Boiling over a stove, grill or fire needs open ground away from the building, so in an apartment treat water with bleach or tablets, filtering cloudy water first, and follow X3-04 for heating.",
       "cites": [
         "cdc-co",
         "epa-disinfect",

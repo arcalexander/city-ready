@@ -1,0 +1,1238 @@
+{
+  "note": "Week by week: a second order for the same plan. Each week names actions, pointers and checklist items by ID and adds only its title, one paragraph and a few headings; its products are the ones its actions name. Nothing is copied, and every tick is the same tick as in the sections. Edit this file by hand, then run node scripts/check-path.mjs. Format and rules: data/path/SCHEMA.md.",
+  "most_own": [
+    "manual-can-opener",
+    "flashlight",
+    "cooler",
+    "trash-bags-contractor",
+    "work-gloves",
+    "usb-charging-kit",
+    "water-bleach",
+    "plastic-sheeting-tape",
+    "disinfectant-surface",
+    "hand-sanitizer",
+    "menstrual-backup",
+    "batteries-disposable",
+    "multi-tool"
+  ],
+  "layers": [
+    {
+      "id": "three-days",
+      "name": "The first three days",
+      "intro": "Finish this layer and your home can warn you of a fire and get everyone out, and you can treat an injury on the spot. You can also get through three days at home with no power and no tap water, or leave in minutes with a bag that is already packed. Your papers are copied and your contacts are on paper.",
+      "weeks": [
+        {
+          "id": "alarms",
+          "title": "Alarms, an extinguisher and the first free steps",
+          "why": "A fire at night can fill a home with smoke before anyone wakes, and carbon monoxide has no smell. A working alarm is what wakes you in time. While you are at the hardware store, pick up an extinguisher for the kitchen. The free steps at the end take a few minutes each: tell the site who lives with you, choose one contact far away, find your shut-offs, and switch on the alerts.",
+          "actions": [
+            "X1-06",
+            "HC-23",
+            "HC-24",
+            "U2-100",
+            "HC-22",
+            "HC-25",
+            "U3-22",
+            "U6-10",
+            "U2-44",
+            "U6-11",
+            "X6-11",
+            "X6-05",
+            "U3-02",
+            "HC-18",
+            "HC-19",
+            "PL-04",
+            "HR-14",
+            "X3-04",
+            "U3-26",
+            "AR-13",
+            "X7-01",
+            "PL-17",
+            "HR-23",
+            "U2-02",
+            "U2-97",
+            "U2-09",
+            "U2-10",
+            "U2-140",
+            "X5-01"
+          ],
+          "heads": {
+            "X1-06": "Start here",
+            "HC-23": "Alarms and an extinguisher",
+            "U3-02": "Heat, cooking and gas without poisoning anyone",
+            "PL-17": "Batteries that can catch fire",
+            "U2-02": "The first free steps"
+          }
+        },
+        {
+          "id": "ways-out",
+          "title": "Two ways out of a fire",
+          "why": "An alarm only helps if everyone knows where to go when it sounds. In an apartment the right move depends on where the fire is, so learn your building’s plan before you need it. Walk your exits once, pick a place to meet outside, and run the drill.",
+          "actions": [
+            "X2-09",
+            "X6-09",
+            "HR-04",
+            "HR-05",
+            "X1-02",
+            "HR-02",
+            "HR-03",
+            "HR-06",
+            "HR-07",
+            "HR-12",
+            "HR-13",
+            "HR-17",
+            "HR-08",
+            "HR-09",
+            "U2-101",
+            "U2-89",
+            "U2-04",
+            "X2-08",
+            "U2-90",
+            "U2-146",
+            "U1-07",
+            "U2-159"
+          ],
+          "heads": {
+            "X2-09": "Your ways out",
+            "HR-02": "Your building’s fire plan",
+            "U2-101": "Practice"
+          }
+        },
+        {
+          "id": "first-aid",
+          "title": "A first-aid kit and a medicine cabinet",
+          "why": "Many emergencies at home are small: a cut, a burn, a fall, a fever in the night. A kit built from a list, and a cabinet with one of each basic medicine, means you deal with them on the spot instead of hunting. Lock away what a child could swallow while you are at it.",
+          "actions": [
+            "U7-01",
+            "U7-02",
+            "U7-07",
+            "U2-31",
+            "U2-98",
+            "U7-08",
+            "X7-04",
+            "U2-60",
+            "U7-05",
+            "U1-32",
+            "U7-06",
+            "X7-07",
+            "FN-27",
+            "FN-04",
+            "ME-01",
+            "ME-02"
+          ],
+          "cabinet": true,
+          "heads": {
+            "U7-01": "The kit",
+            "X7-04": "The medicine cabinet",
+            "FN-27": "Out of reach"
+          }
+        },
+        {
+          "id": "cpr",
+          "title": "A first-aid and CPR class",
+          "why": "If someone’s heart stops, the people in the room are the ones who can start CPR. A class lets you practice the compressions with your own hands, which no page can teach. Book it this week, because classes fill up, and tick it once you have taken it.",
+          "actions": [
+            "U7-11",
+            "U7-10",
+            "U7-14",
+            "U7-15",
+            "U7-16",
+            "U7-17",
+            "U7-18",
+            "U7-19",
+            "U7-20",
+            "U7-21"
+          ]
+        },
+        {
+          "id": "reach",
+          "title": "Furniture, windows and what small hands can reach",
+          "why": "A tall piece of furniture that tips, or a window that opens wide, can badly hurt a small child, and the same straps keep a bookcase standing in an earthquake. Small batteries, medicines and laundry packets belong where a child cannot reach them.",
+          "actions": [
+            "U6-01",
+            "U1-05",
+            "U1-06",
+            "HR-24",
+            "FN-36",
+            "FN-37",
+            "FN-38",
+            "FN-39"
+          ]
+        },
+        {
+          "id": "shutoffs",
+          "title": "Your shut-offs, and who to ask in your building",
+          "why": "When water is pouring through a ceiling or a breaker keeps tripping, the person who knows where the valve is saves the day. Find yours, show everyone who can use them, and get your building’s answers on paper while things are calm.",
+          "actions": [
+            "HR-01",
+            "U4-26",
+            "X4-01",
+            "X5-07",
+            "HR-16",
+            "X6-03",
+            "U1-46",
+            "U6-23",
+            "U6-31",
+            "U6-32",
+            "U4-24",
+            "U6-33",
+            "U4-28",
+            "X4-06",
+            "X4-07",
+            "HR-15",
+            "HR-25",
+            "U1-09",
+            "PL-18",
+            "PL-14",
+            "U6-05",
+            "U2-45"
+          ],
+          "heads": {
+            "HR-01": "Ask your building",
+            "U1-46": "Find and learn the shut-offs",
+            "PL-18": "The breaker panel"
+          }
+        },
+        {
+          "id": "warnings",
+          "title": "How a warning reaches you",
+          "why": "Warnings come by phone, siren, radio and app, and each one fails in a different way. Set up more than one, learn what the sirens mean, and agree how your household will check in when the phone lines jam.",
+          "actions": [
+            "U2-01",
+            "U2-133",
+            "U2-135",
+            "U2-14",
+            "U2-136",
+            "U8-07",
+            "U8-08",
+            "U2-141",
+            "U8-04",
+            "U8-05",
+            "U8-10",
+            "U2-23",
+            "U8-11",
+            "U2-24",
+            "X8-02",
+            "U2-11",
+            "U2-137",
+            "U2-12",
+            "X6-06",
+            "X6-07",
+            "X6-12",
+            "CM-01",
+            "CM-09",
+            "CM-03",
+            "ME-10"
+          ],
+          "heads": {
+            "U2-01": "What could happen where you live",
+            "U2-135": "Alerts",
+            "X6-06": "Storms and floods",
+            "CM-01": "Checking in when the network is jammed"
+          }
+        },
+        {
+          "id": "contacts",
+          "title": "Everyone’s numbers, on paper",
+          "why": "Phones die, and few people know a number by heart. Put everyone’s numbers on paper in each wallet and bag, brief the person far away who will relay news, and swap numbers with the people next door.",
+          "actions": [
+            "U2-147",
+            "U2-85",
+            "U2-95",
+            "CM-13",
+            "U2-155",
+            "U2-96",
+            "U2-156",
+            "U2-157",
+            "CM-02",
+            "U2-158",
+            "U2-05",
+            "U2-06",
+            "MD-10",
+            "CM-18",
+            "CM-10",
+            "NB-01",
+            "FN-18",
+            "MN-05",
+            "ME-08"
+          ],
+          "heads": {
+            "U2-147": "Numbers on paper",
+            "NB-01": "Neighbors and the people who can help"
+          }
+        },
+        {
+          "id": "water3",
+          "title": "Water for three days",
+          "why": "Water is the supply you can least do without, and in a tall building the taps can stop when the pumps lose power. Work out what your household needs for three days, then fill containers from the tap. Most of this week is free once you have the containers.",
+          "actions": [
+            "U4-01",
+            "X4-11",
+            "U4-02",
+            "U4-11",
+            "U2-32",
+            "U4-04",
+            "U4-05",
+            "U4-07",
+            "X4-08",
+            "U4-13",
+            "U4-14",
+            "U2-33",
+            "U4-15",
+            "U4-16",
+            "U4-23",
+            "X4-02",
+            "HC-09",
+            "HR-22"
+          ],
+          "heads": {
+            "U4-01": "How much you need",
+            "U2-32": "Containers and where they go",
+            "U4-13": "Fill them",
+            "U4-23": "Water already in your home"
+          }
+        },
+        {
+          "id": "safe-water",
+          "title": "Safe water, and the fridge in an outage",
+          "why": "Stored water keeps, but water from anywhere else may not be safe to drink. Learn how to tell, and choose your way to treat it before you need it. The fridge rules are here too, because both are about what you can safely swallow when the power is off.",
+          "actions": [
+            "U4-10",
+            "X4-09",
+            "U3-31",
+            "U2-35",
+            "U4-21",
+            "U4-22",
+            "X4-12",
+            "X4-13",
+            "U4-08",
+            "U4-18",
+            "X3-10",
+            "U3-01",
+            "X3-03",
+            "U3-03",
+            "X7-02",
+            "FN-13"
+          ],
+          "heads": {
+            "U4-10": "Making water safe",
+            "U4-08": "The fridge and freezer"
+          }
+        },
+        {
+          "id": "food3",
+          "title": "Food for three days that needs no cooking",
+          "why": "Three days of food that needs no cooking is a few extra things from your normal shop, not a special supply. Choose what you already eat, and make sure you have a way to open the cans.",
+          "actions": [
+            "X3-01",
+            "U2-37",
+            "U3-07",
+            "U3-13",
+            "U3-14",
+            "U3-04",
+            "U3-15",
+            "U2-42",
+            "U3-28",
+            "U3-29",
+            "U2-65",
+            "U3-08",
+            "X3-08",
+            "U2-08",
+            "U2-29"
+          ],
+          "heads": {
+            "X3-01": "What to stock",
+            "U3-15": "The kitchen kit",
+            "U2-08": "Gather what you already own"
+          }
+        },
+        {
+          "id": "toilet3",
+          "title": "A toilet that works with no water",
+          "why": "A toilet that cannot flush quickly becomes a health problem. Bags and a gelling agent turn your own toilet into one that works with no water. Do the practice run once, so the first time is not in the dark.",
+          "actions": [
+            "X5-02",
+            "X5-03",
+            "X5-08",
+            "X5-13",
+            "U5-07",
+            "X5-04",
+            "X5-09",
+            "X5-10",
+            "U5-06",
+            "U2-58",
+            "U5-01",
+            "U2-56",
+            "U2-62",
+            "X5-12",
+            "U5-12",
+            "U2-64",
+            "U2-66",
+            "U2-108"
+          ],
+          "heads": {
+            "X5-02": "The toilet",
+            "U5-07": "Waste and trash",
+            "U5-01": "Keeping clean"
+          }
+        },
+        {
+          "id": "medicines",
+          "title": "Medicines, a medical summary and a cover plan",
+          "why": "Running out of a daily medicine can turn an outage into an emergency. Write down what everyone takes, ask about a few days in hand, and put the details a paramedic would need on one page.",
+          "actions": [
+            "FN-11",
+            "U1-34",
+            "U1-35",
+            "U1-36",
+            "FN-12",
+            "U2-20",
+            "U2-59",
+            "X7-05",
+            "U6-13",
+            "X7-06",
+            "ME-03",
+            "ME-04",
+            "ME-11"
+          ]
+        },
+        {
+          "id": "light",
+          "title": "Light, a radio and power for phones",
+          "why": "Candles can start fires, and a phone used as a torch is a phone running flat. A light for each person, a lantern for the room and a radio that needs no grid see you through the dark, and a power bank keeps the phones going.",
+          "actions": [
+            "X1-03",
+            "PL-12",
+            "CM-07",
+            "PL-07",
+            "U6-03",
+            "PL-08",
+            "PL-11",
+            "PL-09",
+            "U2-41",
+            "U2-39",
+            "PL-06",
+            "U6-22",
+            "U2-40",
+            "U6-07",
+            "U2-13",
+            "CM-11",
+            "U2-138",
+            "U2-139",
+            "U8-01",
+            "U8-02",
+            "U8-03",
+            "PL-02",
+            "PL-13",
+            "CM-04",
+            "CM-12"
+          ],
+          "heads": {
+            "X1-03": "What needs power",
+            "PL-07": "Light",
+            "U2-40": "A radio",
+            "PL-02": "Phones"
+          }
+        },
+        {
+          "id": "heat-cold",
+          "title": "Heat and cold with the power off",
+          "why": "Without power the temperature indoors drifts toward the temperature outside. Pick one room to keep cool in summer and one to keep warm in winter, and learn to cool or warm the body rather than the room.",
+          "actions": [
+            "HC-01",
+            "HC-02",
+            "HC-04",
+            "HC-05",
+            "HC-06",
+            "HC-07",
+            "HC-08",
+            "HC-14",
+            "HC-15",
+            "HC-16",
+            "HC-17",
+            "HC-21",
+            "HC-27",
+            "U6-12",
+            "U2-47"
+          ],
+          "heads": {
+            "HC-01": "Heat",
+            "HC-14": "Cold"
+          }
+        },
+        {
+          "id": "leaving",
+          "title": "When to leave, and where you would go",
+          "why": "Often staying home is the safer choice, but sometimes the building has to be left. Decide in advance what would make you go, where you would go, and how you would get there without a car.",
+          "actions": [
+            "X1-05",
+            "U2-91",
+            "X6-01",
+            "X2-05",
+            "U2-151",
+            "U2-03",
+            "U6-18",
+            "X2-03",
+            "U6-17",
+            "U2-92",
+            "U2-153",
+            "U2-93",
+            "U2-152",
+            "X2-04",
+            "U2-94",
+            "U6-16",
+            "U2-16",
+            "U2-26",
+            "U2-142",
+            "ME-09",
+            "MN-25",
+            "MN-23"
+          ],
+          "heads": {
+            "X1-05": "When you would leave",
+            "U2-03": "Where you would go and how",
+            "U2-16": "Walk it once"
+          }
+        },
+        {
+          "id": "copies",
+          "title": "Copies of your papers, and cash",
+          "why": "After a disaster you may need to prove who you are, where you live and what you own. Copies kept safe and dry, plus some cash in small bills, make the first days of recovery much easier.",
+          "actions": [
+            "MD-02",
+            "U2-67",
+            "MD-03",
+            "U2-21",
+            "MD-04",
+            "U2-22",
+            "MD-07",
+            "U2-68",
+            "U2-69",
+            "U2-77",
+            "U2-70",
+            "U2-72",
+            "U2-75",
+            "U2-76",
+            "MD-01",
+            "U6-41",
+            "U2-50",
+            "ME-05",
+            "ME-06",
+            "ME-07",
+            "MN-18"
+          ],
+          "heads": {
+            "MD-02": "Copies",
+            "MD-01": "Cash, and the papers in the checklists"
+          }
+        },
+        {
+          "id": "grab-bag",
+          "title": "Pack the grab bag",
+          "why": "A bag packed now means you can leave in five minutes, not fifty. Pack it from the list, weigh it, and keep it by the door.",
+          "actions": [
+            "BG-01",
+            "BG-02",
+            "U2-28",
+            "BG-03",
+            "BG-04",
+            "U6-34",
+            "U6-35",
+            "U6-36",
+            "U6-37",
+            "U6-39",
+            "U6-40",
+            "U6-43",
+            "U2-07",
+            "U2-36",
+            "U2-46",
+            "U2-48",
+            "U2-52",
+            "U2-54",
+            "U2-55",
+            "BG-05",
+            "BG-12",
+            "U6-38",
+            "BG-13",
+            "BG-14",
+            "BG-17",
+            "U2-99",
+            "U7-09",
+            "U2-105"
+          ],
+          "heads": {
+            "BG-01": "Choose the bag",
+            "BG-04": "Pack it",
+            "BG-14": "Keep it ready"
+          }
+        },
+        {
+          "id": "get-home",
+          "title": "Getting home from work, and a test walk with the bag",
+          "why": "Disasters do not wait for you to be at home. Plan how each person gets back from work or school on foot, keep a few things at work, and walk the route once with the bag on your back.",
+          "actions": [
+            "X2-01",
+            "X2-07",
+            "X2-06",
+            "CM-08",
+            "BG-19",
+            "BG-21",
+            "U6-04",
+            "U6-19",
+            "U6-42",
+            "BG-18",
+            "BG-15"
+          ]
+        },
+        {
+          "id": "kids-bags",
+          "title": "Children’s bags and the school plan",
+          "why": "Children cope better when they have their own bag and know the plan is for them too. Find out what each school or childcare does in an emergency, and who is allowed to collect your child.",
+          "actions": [
+            "BG-09",
+            "BG-10",
+            "BG-20",
+            "FN-06",
+            "U2-25",
+            "FN-03",
+            "FN-28",
+            "FN-07",
+            "X2-02",
+            "FN-29",
+            "LG-03",
+            "LG-18",
+            "LG-26",
+            "MN-15"
+          ]
+        },
+        {
+          "id": "kids-home",
+          "title": "A baby at home, and children who know the plan",
+          "why": "A baby cannot wait for the power to come back. Plan feeding, warmth and sleep with no electricity, and give older children the part of the plan that fits their age.",
+          "actions": [
+            "FN-01",
+            "FN-02",
+            "FN-05",
+            "FN-34",
+            "FN-35",
+            "FN-31",
+            "U2-43",
+            "FN-08",
+            "FN-10",
+            "FN-32",
+            "FN-33",
+            "FN-30"
+          ],
+          "heads": {
+            "FN-01": "A baby",
+            "FN-08": "Children who know the plan"
+          }
+        },
+        {
+          "id": "pets",
+          "title": "Pets: a bag, a tag and somewhere to stay",
+          "why": "If you would not leave without your pet, plan for it. An ID tag, a carrier, a few days of food and a place to stay mean you never have to choose.",
+          "actions": [
+            "BG-11",
+            "U6-21",
+            "U2-119",
+            "U2-121",
+            "U2-122",
+            "U2-123",
+            "U2-124",
+            "U2-125",
+            "U2-126",
+            "U2-114",
+            "U2-115",
+            "U2-116",
+            "U2-117",
+            "U2-118",
+            "U2-120",
+            "U2-127",
+            "U2-128",
+            "U2-129",
+            "U2-130",
+            "U2-145",
+            "U2-17",
+            "FN-23",
+            "U6-20",
+            "FN-22",
+            "FN-24"
+          ]
+        },
+        {
+          "id": "air",
+          "title": "Clean air: a room for smoke days and a room you can seal",
+          "why": "Wildfire smoke and chemical leaks reach city homes too. One room with clean air, and one you know how to seal, keep everyone breathing safely until it passes.",
+          "actions": [
+            "AR-01",
+            "AR-02",
+            "AR-03",
+            "AR-04",
+            "AR-05",
+            "U6-09",
+            "U2-61",
+            "AR-06",
+            "AR-07",
+            "AR-17",
+            "AR-08",
+            "AR-09",
+            "U6-14",
+            "U2-51",
+            "AR-10",
+            "AR-11",
+            "AR-18",
+            "AR-19",
+            "AR-16"
+          ],
+          "heads": {
+            "AR-01": "Smoke days",
+            "AR-08": "A room you can seal",
+            "AR-18": "Other air hazards"
+          }
+        },
+        {
+          "id": "phones-money",
+          "title": "A second way to pay, and phones you can lose",
+          "why": "Losing a phone in an emergency can lock you out of everything at once. Set things up so a lost phone is an annoyance, not a disaster, and carry a second way to pay.",
+          "actions": [
+            "MD-13",
+            "CM-16",
+            "CM-17",
+            "MD-08",
+            "MD-09",
+            "U2-88",
+            "U2-71",
+            "U2-150",
+            "MN-01",
+            "MN-02",
+            "MN-22",
+            "MN-20",
+            "MN-19"
+          ],
+          "heads": {
+            "MD-13": "Ways to pay",
+            "CM-16": "Phones and accounts",
+            "MN-01": "Bank accounts"
+          }
+        },
+        {
+          "id": "lists",
+          "title": "Insurance, utilities and the household sheet",
+          "why": "When a pipe bursts or the power is out for days, the right phone number and policy number save a long and anxious search. Fill in the sheets once, film each room, and check what your insurance covers.",
+          "actions": [
+            "U2-144",
+            "U2-84",
+            "U2-148",
+            "U2-86",
+            "U2-149",
+            "U6-24",
+            "U2-87",
+            "X8-01",
+            "MD-05",
+            "MD-06",
+            "U2-73",
+            "U2-154",
+            "MN-09",
+            "MN-10",
+            "MN-12",
+            "MN-13"
+          ]
+        },
+        {
+          "id": "car",
+          "title": "The car kit",
+          "why": "A car can be a shelter, a charger and a way out, but only if it is ready. Build the kit that lives in it, and keep the tank from running low.",
+          "actions": [
+            "BG-08",
+            "BG-22",
+            "HC-26",
+            "HC-28",
+            "PL-16",
+            "HC-12",
+            "HR-21",
+            "LG-10",
+            "LG-32",
+            "LG-33",
+            "MN-11",
+            "MN-24"
+          ]
+        },
+        {
+          "id": "access-stairs",
+          "title": "If someone at home cannot manage the stairs",
+          "why": "Stairs are the way out of a building in a fire and after an earthquake, and elevators stop. If anyone at home cannot manage them, plan how they get down, and when it is safer to wait for help.",
+          "actions": [
+            "X7-03",
+            "HR-10",
+            "HR-11",
+            "U2-102",
+            "U2-162",
+            "FN-21"
+          ]
+        },
+        {
+          "id": "access-devices",
+          "title": "If someone relies on a medical device or an aid",
+          "why": "A medical device that runs on electricity needs a plan for when the power goes. List each one, what it draws, and how you would keep it running.",
+          "actions": [
+            "U2-106",
+            "PL-05",
+            "U2-104",
+            "FN-14",
+            "U1-38",
+            "U1-39",
+            "U1-40",
+            "U2-19",
+            "U2-103",
+            "FN-15"
+          ]
+        },
+        {
+          "id": "access-people",
+          "title": "If someone needs other people to get through",
+          "why": "Some people need others to get through an emergency. Build a small circle who will check in, and make sure responders can read what they need to know.",
+          "actions": [
+            "U2-110",
+            "U2-111",
+            "U2-112",
+            "FN-16",
+            "U2-113",
+            "FN-17",
+            "U2-109",
+            "FN-20",
+            "U2-107"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-weeks",
+      "name": "Two weeks at home",
+      "intro": "Finish this layer and the three days stretch to two weeks: water, food, a toilet, power and heat for a long outage, a building whose neighbors know each other, and the legal and money papers that let someone act for you. It ends with an evening at home with the lights off, to see what you missed.",
+      "weeks": [
+        {
+          "id": "two-weeks-paper",
+          "title": "Two weeks on paper, and two days on stored water",
+          "why": "Before you buy anything for two weeks, walk through the two weeks on paper and live on your stored water for two days. You will find out what you actually use, which is rarely what you guessed.",
+          "actions": [
+            "U1-10",
+            "U1-01",
+            "U1-08",
+            "U1-11",
+            "U1-12",
+            "U1-13",
+            "U1-14",
+            "U1-15",
+            "U1-16",
+            "U1-17",
+            "U1-18",
+            "U1-19",
+            "U1-20",
+            "U1-21",
+            "U1-22",
+            "U1-23",
+            "U1-24",
+            "U1-25",
+            "U1-26",
+            "U1-27",
+            "U1-28",
+            "U1-30",
+            "U1-33",
+            "U1-41",
+            "U1-42",
+            "U4-12",
+            "U1-37"
+          ]
+        },
+        {
+          "id": "floor",
+          "title": "Your floor and your building",
+          "why": "In a long outage your neighbors are your first help, and you are theirs. Make a list for your floor and find out what the building itself has stored.",
+          "actions": [
+            "NB-02",
+            "NB-03",
+            "NB-04",
+            "NB-05",
+            "HR-27",
+            "HR-28",
+            "HR-29",
+            "HR-20",
+            "HR-26"
+          ]
+        },
+        {
+          "id": "building",
+          "title": "Organizing the building",
+          "why": "A building that has a plan copes far better than a building of strangers. Help set one up, with floor wardens and a place for notices, and welcome new neighbors to it.",
+          "actions": [
+            "NB-06",
+            "NB-07",
+            "NB-08",
+            "NB-09",
+            "NB-12",
+            "U8-06",
+            "CM-15",
+            "X8-03",
+            "CM-06",
+            "CM-05",
+            "CM-14"
+          ]
+        },
+        {
+          "id": "water14",
+          "title": "Water for two weeks",
+          "why": "Two weeks of water takes space, so spread it around the home, low and against walls. Plan how you would carry more up the stairs, and where the city would hand it out.",
+          "actions": [
+            "U2-34",
+            "U4-06",
+            "X4-03",
+            "U4-09",
+            "X4-10",
+            "U4-03",
+            "X4-04",
+            "X4-05",
+            "U4-25",
+            "U4-27",
+            "U4-29",
+            "U4-30"
+          ],
+          "heads": {
+            "U2-34": "Two weeks of water",
+            "X4-04": "Carrying it, and water from outside",
+            "U4-25": "The water heater, in a house"
+          }
+        },
+        {
+          "id": "food14",
+          "title": "Food for two weeks, and where it fits",
+          "why": "Two weeks of food is mostly more of what you already eat, stored well and eaten in turn. Check it against a calorie budget, keep pests out, and choose one way to get a hot meal without power.",
+          "actions": [
+            "U2-38",
+            "U3-05",
+            "U3-06",
+            "U3-16",
+            "X3-02",
+            "U3-17",
+            "U3-09",
+            "X3-06",
+            "U3-10",
+            "X3-09",
+            "U3-12",
+            "U2-49",
+            "U3-30"
+          ],
+          "products": [
+            "infant-formula-ready@3"
+          ],
+          "heads": {
+            "U2-38": "Two weeks of food",
+            "U3-09": "Storing it",
+            "U3-12": "A hot meal without power"
+          }
+        },
+        {
+          "id": "outdoor-cooking",
+          "title": "Cooking and boiling outdoors, with a yard",
+          "why": "With a yard, an outdoor stove or grill can boil water and cook a meal when the power is out. Keep it outdoors and well away from the house.",
+          "actions": [
+            "X3-05",
+            "U3-23",
+            "U1-43",
+            "U3-24",
+            "U3-21",
+            "U3-25",
+            "U4-19",
+            "U4-20"
+          ]
+        },
+        {
+          "id": "toilet14",
+          "title": "A bucket toilet, trash and washing for two weeks",
+          "why": "Toilet bags cover the first days. After that, a two-bucket toilet, enough liners and a place to keep sealed waste carry you through. Washing by hand is part of the same job.",
+          "actions": [
+            "X5-05",
+            "U5-19",
+            "U5-20",
+            "U5-21",
+            "U5-22",
+            "U5-23",
+            "U5-24",
+            "U5-25",
+            "U5-04",
+            "U5-11",
+            "X5-06",
+            "U2-63",
+            "U5-02",
+            "U5-18",
+            "U5-16",
+            "U5-17",
+            "U5-10",
+            "X5-11"
+          ],
+          "heads": {
+            "X5-05": "The bucket toilet",
+            "U5-02": "Washing"
+          }
+        },
+        {
+          "id": "yard-waste",
+          "title": "Toilet waste and trash when you have a yard",
+          "why": "A yard gives you more choices for toilet waste and trash, and more ways to get them wrong. Check where pipes and cables run before you dig, and ask what your HOA or landlord allows.",
+          "actions": [
+            "U5-03",
+            "U5-05",
+            "U5-09",
+            "U5-13",
+            "U5-14",
+            "U5-15"
+          ]
+        },
+        {
+          "id": "heat14",
+          "title": "A hot or cold fortnight",
+          "why": "Heat waves and cold snaps last days, not hours. Shade the windows, protect your pipes, find out how your medicines behave in heat, and keep warm clothes ready for everyone.",
+          "actions": [
+            "HC-03",
+            "HC-11",
+            "HC-13",
+            "HC-10",
+            "HC-20",
+            "U1-44",
+            "AR-15",
+            "FN-25"
+          ]
+        },
+        {
+          "id": "quake",
+          "title": "Earthquake: the hazard hunt and the checks after",
+          "why": "Indoors, much of the harm in an earthquake comes from what falls and what breaks. Hunt for hazards room by room, fix what you can, and learn the checks to make once the shaking stops.",
+          "actions": [
+            "U1-03",
+            "U1-45",
+            "HR-18",
+            "HR-19",
+            "U6-25",
+            "U6-27",
+            "U6-02",
+            "U6-28",
+            "U6-29",
+            "U6-30",
+            "U2-134",
+            "U4-31",
+            "U2-161",
+            "U1-04"
+          ]
+        },
+        {
+          "id": "shelter-kit",
+          "title": "A camp kit for one room, and a plan for floods",
+          "why": "If one room has to do for everything, a small camp kit makes it bearable. A few dry bags keep what water would ruin, and a flood plan and the right insurance protect the rest.",
+          "actions": [
+            "X6-02",
+            "U6-06",
+            "U6-08",
+            "U6-15",
+            "U6-26",
+            "AR-12",
+            "AR-14",
+            "U2-30",
+            "U2-57",
+            "U2-79",
+            "U2-80",
+            "U2-81",
+            "U2-82",
+            "U2-83",
+            "FN-09",
+            "X6-08",
+            "X6-10",
+            "MD-17",
+            "LG-08",
+            "LG-09",
+            "LG-23",
+            "LG-34"
+          ],
+          "heads": {
+            "X6-02": "One room for everything",
+            "X6-08": "Floods"
+          }
+        },
+        {
+          "id": "accounts",
+          "title": "Who can act for you, and the bills that keep running",
+          "why": "If you were hurt or away, someone would need to pay the rent and talk to the bank. Set up who can act for you, list the bills that run on their own, and lock your credit against fraud.",
+          "actions": [
+            "MD-11",
+            "MD-12",
+            "MD-14",
+            "MD-15",
+            "MD-18",
+            "U2-78",
+            "MN-03",
+            "MN-04",
+            "MN-06",
+            "MN-07",
+            "LG-04",
+            "LG-19",
+            "LG-27",
+            "LG-14",
+            "MN-14",
+            "MN-16",
+            "MN-17",
+            "MN-21"
+          ],
+          "heads": {
+            "MD-11": "Who can act for you",
+            "MD-12": "Bills and backups",
+            "MN-14": "Fraud and credit"
+          }
+        },
+        {
+          "id": "family",
+          "title": "People who rely on you, near and far",
+          "why": "Planning also covers the people who rely on you elsewhere: an older parent, a relative in another city, a pet that may need boarding. It is also the moment to decide who would speak for you if you could not.",
+          "actions": [
+            "FN-19",
+            "FN-26",
+            "U2-131",
+            "U2-132",
+            "LG-05",
+            "LG-20",
+            "LG-28",
+            "LG-06",
+            "LG-21",
+            "LG-07",
+            "LG-22",
+            "LG-29",
+            "LG-15",
+            "LG-24",
+            "LG-31",
+            "ME-12",
+            "ME-13",
+            "ME-14",
+            "ME-15",
+            "ME-16",
+            "ME-17",
+            "ME-18",
+            "ME-19",
+            "ME-20"
+          ],
+          "heads": {
+            "FN-19": "People and pets who rely on you",
+            "LG-05": "If you could not decide for yourself"
+          }
+        },
+        {
+          "id": "power14",
+          "title": "Power for a longer outage",
+          "why": "Two weeks without the grid is where a power station or solar panel can earn its cost, or not. Size it from your own numbers before you buy.",
+          "actions": [
+            "PL-01",
+            "PL-03",
+            "PL-15",
+            "U2-53",
+            "PL-23",
+            "PL-10",
+            "PL-19",
+            "PL-21",
+            "PL-22"
+          ]
+        },
+        {
+          "id": "will",
+          "title": "A will and your legal papers",
+          "why": "A will and the papers that go with it decide who looks after your children and your affairs. They take time and sometimes a lawyer, so give them a week of their own.",
+          "actions": [
+            "U2-74",
+            "MD-16",
+            "LG-01",
+            "LG-25",
+            "LG-35",
+            "LG-02",
+            "LG-11",
+            "LG-12",
+            "LG-30",
+            "LG-13"
+          ]
+        },
+        {
+          "id": "bleed",
+          "title": "A Stop the Bleed course",
+          "why": "Severe bleeding has to be stopped at once, and a short course teaches the pressure and the tourniquet. It is optional, and worth it if one runs near you.",
+          "actions": [
+            "U7-12"
+          ]
+        },
+        {
+          "id": "class",
+          "title": "A class with your neighbors",
+          "why": "Taking a class with neighbors builds the skills and the trust a building needs. Pick one together. It is optional.",
+          "actions": [
+            "NB-11"
+          ]
+        },
+        {
+          "id": "rehearse",
+          "title": "A lights-out evening at home",
+          "why": "An evening with the power off at the main shows what you missed, while the shops are still open. Turn the lights off, live with what you have stored, and write down what to fix.",
+          "actions": [
+            "X1-04",
+            "X1-01",
+            "U1-47",
+            "U1-48",
+            "U1-49",
+            "U1-50",
+            "U1-51",
+            "U1-52",
+            "U1-53"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "name": "Keep it going",
+      "intro": "Finish this layer and the plan looks after itself. Each recurring job is set up once, and the Keep it up calendar carries it from then on. The last few legal and money items are the ones you return to when life changes.",
+      "weeks": [
+        {
+          "id": "fresh",
+          "title": "Reminders that keep your supplies fresh",
+          "why": "Water, food, batteries and bags go stale if nobody looks at them. Set the reminders once, and the Keep it up calendar tells you when each job comes round.",
+          "actions": [
+            "U4-17",
+            "U3-11",
+            "X3-07",
+            "PL-20",
+            "BG-16",
+            "U6-44",
+            "U4-32"
+          ]
+        },
+        {
+          "id": "yearly",
+          "title": "The drills and the review that come round each year",
+          "why": "A drill done once is soon forgotten. Put the yearly ones on your calendar, do the review that ties the plan together, and know when to revisit your legal and money papers.",
+          "actions": [
+            "U2-15",
+            "U2-27",
+            "U2-160",
+            "HR-30",
+            "NB-10",
+            "U2-163",
+            "U2-18",
+            "MD-19",
+            "LG-16",
+            "LG-36",
+            "LG-17",
+            "MN-08",
+            "MN-26"
+          ],
+          "heads": {
+            "U2-15": "Drills",
+            "MD-19": "The yearly review and your papers"
+          }
+        }
+      ]
+    }
+  ]
+}
