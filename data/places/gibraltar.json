@@ -588,7 +588,8 @@
       ],
       "cites": [
         "lead",
-        "gib-ccr"
+        "gib-ccr",
+        "egle-lead"
       ]
     }
   ],
@@ -1248,6 +1249,14 @@
       "title": "Wayne County alert sign up",
       "date": "",
       "url": "https://www.rockwoodmi.org/fire-department/wayne-county-alert-sign-up",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "egle-lead",
+      "publisher": "Michigan Department of Environment, Great Lakes, and Energy",
+      "title": "Action level exceedance",
+      "date": "",
+      "url": "https://www.michigan.gov/egle/about/organization/drinking-water-and-environmental-health/community-water-supply/lead-and-copper-rule/action-level-exceedance",
       "checked": "2026-12-24"
     }
   ]

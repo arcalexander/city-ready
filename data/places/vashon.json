@@ -89,9 +89,10 @@
         "date": "2026-10-05",
         "when": "October 5, 2026",
         "lead": "No boats: a short crew, not an attack",
-        "text": "Twenty-three engine-room workers called in sick and the north-end route closed until evening. Medical trips, grocery deliveries and staffing at the pharmacy were disrupted, and the fire district had no warning. The south-end boat still ran.",
+        "text": "Twenty-three engine-room workers called in sick, 13 of 18 state ferries were out of service that morning, and the north-end route closed until evening. Medical trips, grocery deliveries and staffing at the pharmacy were disrupted, and the fire district had no warning. The south-end boat still ran.",
         "cites": [
-          "beach-oct5"
+          "beach-oct5",
+          "kuow-oct5"
         ]
       },
       {
@@ -767,6 +768,14 @@
       "date": "2026-10-06",
       "url": "https://www.vashonbeachcomber.com/2026/10/06/triangle-route-back-on-scheduled-two-boat-service/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "kuow-oct5",
+      "publisher": "KUOW",
+      "title": "Puget Sound ferry service returns after Monday shutdown",
+      "date": "2026-10-05",
+      "url": "https://www.kuow.org/governing/2026-10-05/ferry-service-snarled-across-puget-sound-region-amid-worker-sick-out",
+      "checked": "2026-12-24"
     },
     {
       "id": "hilltop-csd",

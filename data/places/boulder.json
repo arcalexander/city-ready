@@ -86,9 +86,10 @@
         "date": "2026-08-31",
         "when": "Late August 2026",
         "lead": "Two very small water systems in Colorado",
-        "text": "The governor said foreign actors were involved. Settings were changed, alarms and remote access were switched off and pump cycles were altered. The state did not say which systems, only that they are private and serve fewer than 200 people, and said it did not believe the water was affected.",
+        "text": "The governor said foreign actors were involved, and the state could not say which. Settings were changed, alarms and remote access were switched off and pump cycles were altered. The state did not say which systems, only that they are private and serve fewer than 200 people, and said it did not believe the water was affected.",
         "cites": [
-          "krdo-water"
+          "krdo-water",
+          "axios-water"
         ]
       },
       {
@@ -165,7 +166,8 @@
           "brl-crowdstrike",
           "krdo-water",
           "odm-psps",
-          "epa-disinfect"
+          "epa-disinfect",
+          "axios-water"
         ]
       },
       {
@@ -728,6 +730,14 @@
       "date": "2026-09-18",
       "url": "https://krdo.com/news/2026/09/18/colorado-water-cyberattack-foreign/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "axios-water",
+      "publisher": "Axios Denver",
+      "title": "Foreign actors breach Colorado water systems",
+      "date": "2026-09-18",
+      "url": "https://www.axios.com/local/denver/2026/09/18/water-utilities-cyberattack-hackers",
+      "checked": "2026-12-24"
     },
     {
       "id": "spfld-boston",
