@@ -97,10 +97,10 @@
       "id": "911",
       "name": "911",
       "expect": "slows",
-      "line": "Calls still get answered, often on paper, sometimes by the next county",
-      "attack": "Dispatchers can lose the screens that show where a caller is and which crew is free, and then they work with paper and radio. In Suisun City, California, an attack on August 7, 2026 hit 911 routing and dispatch. Vermont shut down its own police dispatch software over a security threat on November 17, 2026, and worked with paper and older systems until a stand-in was running a month later. One police chief said help came no slower, but officers knew less about each call.",
-      "backup": "Another center takes the calls. Suisun City's went to its county's center, with no interruption reported, and were still going there when all of City Hall was open again on September 22. In Omaha 911 kept working as intended, while help for nonemergency calls could be slow.",
-      "you": "Call if you can, text if you can't, where texting works. If neither connects, try another phone, a landline or Wi-Fi calling, then your police department's ten-digit number. If nothing answers, go to the nearest fire station.",
+      "line": "Calls nearly always get answered, often on paper, sometimes by the next county",
+      "attack": "Dispatchers can lose the screens that show where a caller is and which crew is free, and then they work with paper and radio. In Suisun City, California, an attack on August 7, 2026 hit 911 routing and dispatch. Vermont shut down its own police dispatch software over a security threat on November 17, 2026, and worked with paper and older systems until a stand-in was running a month later. One police chief said help came no slower, but officers knew less about each call. Sometimes the call itself does not get through. On October 23, 2022 one deactivated cell phone called 911 in Erie County, Pennsylvania every seven seconds, and for nearly two hours no other cell phone could get in. Officials took it for a deliberate attack. In May 2025, while the phone company Cellcom was recovering from what it called a cyber incident, five 911 calls about a fire in Door County, Wisconsin did not connect. Cellcom said it had followed the rules for emergency calls.",
+      "backup": "Another center takes the calls. Suisun City's went to its county's center, with no interruption reported, and were still going there when all of City Hall was open again on September 22. In Omaha 911 kept working as intended, while help for nonemergency calls could be slow. A backup can fill up as well: Erie County's fake calls spilled over into the next center. What still worked there was texts, landlines and the center's ordinary ten-digit number, and in Door County the ordinary number worked too.",
+      "you": "Call if you can, text if you can't, where texting works. If neither connects, try another phone, a landline or Wi-Fi calling, then the ten-digit number of your 911 center or police department. If nothing answers, go to the nearest fire station.",
       "cites": [
         "suisun-kqed",
         "suisun-govtech",
@@ -109,7 +109,9 @@
         "911gov",
         "verify-911",
         "nola-911",
-        "vtdigger-1221"
+        "vtdigger-1221",
+        "erie-911",
+        "cellcom-911"
       ]
     },
     {
@@ -167,14 +169,15 @@
       "id": "alerts",
       "name": "Phones and alerts",
       "expect": "slows",
-      "line": "A town's text alerts can be the thing that is hit. Radio is separate",
-      "attack": "In November 2025 ransomware took down CodeRED, which cities, counties and police in more than a dozen states used to send warnings. The company gave up on the old system and rebuilt from a copy made that March, so later sign-ups were probably lost.",
+      "line": "One phone company or one alert company can go down for days. Radio is separate",
+      "attack": "Cellcom, a cell phone company in Wisconsin, lost calls and texts on May 14, 2025 after what it called a cyber incident. Texts came back five days later, and most customers had the rest by May 27. In November 2025 ransomware took down CodeRED, which cities, counties and police in more than a dozen states used to send warnings. The company gave up on the old system and rebuilt from a copy made that March, so later sign-ups were probably lost.",
       "backup": "The national Emergency Alert System was not affected. Radio and television stations in it can put out a warning when other ways fail.",
-      "you": "Keep a battery radio with your local stations written on it. Once a year, check that you are still signed up for local alerts.",
+      "you": "If calls and texts stop, try an app that uses the internet, as Cellcom's customers were told to: iMessage, WhatsApp or FaceTime. Know who near you uses a different phone company. Keep a battery radio with your local stations written on it. Once a year, check that you are still signed up for local alerts.",
       "cites": [
         "codered-sw",
         "codered-bc",
-        "fema-eas"
+        "fema-eas",
+        "cellcom-fcc"
       ]
     },
     {
@@ -474,7 +477,10 @@
     },
     {
       "lead": "The numbers, on paper.",
-      "text": "Family, doctor, pharmacy, bank, power company and the ten-digit police number.",
+      "text": "Family, doctor, pharmacy, bank, power company, and the ten-digit numbers for 911, police and fire. Erie County, Pennsylvania asked people to save those after its 911 was flooded with fake calls.",
+      "cites": [
+        "erie-911"
+      ],
       "actions": [
         "CM-02",
         "U2-88",
@@ -834,6 +840,18 @@
       ]
     },
     {
+      "date": "2025-05-14",
+      "when": "May 14, 2025",
+      "where": "Cellcom cell phone network, Wisconsin",
+      "stopped": "Calls and texts",
+      "kept": "Messaging apps that use the internet",
+      "lasted": "Five days for texts, 13 for most of the rest",
+      "cites": [
+        "cellcom-fcc",
+        "cellcom-911"
+      ]
+    },
+    {
       "date": "2024-08-24",
       "when": "August 24, 2024",
       "where": "Seattle-Tacoma airport",
@@ -867,6 +885,17 @@
       "cites": [
         "change-uhg",
         "change-axios"
+      ]
+    },
+    {
+      "date": "2022-10-23",
+      "when": "October 23, 2022",
+      "where": "911 in Erie County, Pennsylvania",
+      "stopped": "911 calls from cell phones",
+      "kept": "Texts to 911, landlines and the center's ten-digit number",
+      "lasted": "Nearly two hours",
+      "cites": [
+        "erie-911"
       ]
     },
     {
@@ -1279,6 +1308,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "cellcom-fcc",
+      "publisher": "Federal Communications Commission",
+      "title": "Bureau seeks information on effects of May 2025 Cellcom outage on consumers, public safety entities, and government entities",
+      "date": "2025-07-11",
+      "url": "https://docs.fcc.gov/public/attachments/DA-25-607A1_Rcd.pdf",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "unfi-gd",
       "publisher": "Grocery Dive",
       "title": "UNFI says cyberattack 'contained'",
@@ -1309,6 +1346,14 @@
       "date": "2025-06-11",
       "url": "https://www.insurancejournal.com/news/national/2025/06/11/827183.htm",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "cellcom-911",
+      "publisher": "FOX 11 News, Green Bay",
+      "title": "Fire chief, owner of burning camper unable to reach 911; Cellcom says system was intact",
+      "date": "2025-05-27",
+      "url": "https://fox11online.com/news/local/clay-banks-burning-camper-fire-cellcom-outage-9-1-1-calls-door-county-dispatch-center-cyber-incident",
+      "checked": "2026-12-24"
     },
     {
       "id": "highline-govtech",
@@ -1429,6 +1474,14 @@
       "date": "",
       "url": "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/broadcasters-wireless",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "erie-911",
+      "publisher": "Erie News Now",
+      "title": "Cyber attack suspected in Erie County 911 failure Sunday night",
+      "date": "",
+      "url": "https://www.erienewsnow.com/story/47547602/cyber-attack-suspected-in-erie-county-911-failure-sunday-night",
+      "checked": "2026-12-24"
     }
   ]
 }

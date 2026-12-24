@@ -136,7 +136,7 @@
         "expect": "slows",
         "line": "Kept working in July 2024. In the mountains, a power cut can end it",
         "runs": "Four 911 centers cover Boulder County. The City of Boulder and the sheriff each run one, and all four use dispatch software from the same company.",
-        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper or sent calls to another center. If the shared software failed, all four centers could have the same problem on the same day.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. If the shared software failed, all four centers could have the same problem on the same day.",
         "backup": "All four centers take texts to 911, and a text can get through where a call will not. You still need a cell signal, and Gold Hill has almost none. West of town the phone company's backup batteries are old: in Gold Hill they last seconds once the power is off, and Jamestown and Allenspark report the same kind of trouble. In a power cut those towns can lose 911 entirely. In December 2025 some mountain residents went days without power or reliable phones.",
         "you": "Call. If that fails, text 911 with your exact address first, since it is not sent for you. Then try 303-441-3333 in the city or 303-441-4444 for the sheriff. In the mountains, know which neighbor has a generator or a satellite phone.",
         "cites": [
@@ -146,7 +146,8 @@
           "city-dispatch",
           "brl-psps",
           "vtdigger",
-          "suisun-kqed"
+          "suisun-kqed",
+          "erie-911"
         ]
       },
       {
@@ -1071,6 +1072,14 @@
       "date": "",
       "url": "https://bouldercolorado.gov/guide/boulder-guide-flooding",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "erie-911",
+      "publisher": "Erie News Now",
+      "title": "Cyber attack suspected in Erie County 911 failure Sunday night",
+      "date": "",
+      "url": "https://www.erienewsnow.com/story/47547602/cyber-attack-suspected-in-erie-county-911-failure-sunday-night",
+      "checked": "2026-12-24"
     }
   ]
 }

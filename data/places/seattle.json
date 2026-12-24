@@ -178,7 +178,7 @@
         "expect": "slows",
         "line": "If the call fails, you can text 911 or dial ten digits",
         "runs": "Seattle's own dispatchers take calls in the city. The sheriff's center takes them for unincorporated King County, Metro buses and Sound Transit.",
-        "attack": "The city's analysis says most hospitals, fire stations, ambulance services and 911 centers have generators or batteries, which help in a power cut but not against every kind of attack. It says ambulance services have radio networks of their own. Elsewhere, attacks and threats have put dispatchers on pen and paper or sent calls to another center.",
+        "attack": "The city's analysis says most hospitals, fire stations, ambulance services and 911 centers have generators or batteries, which help in a power cut but not against every kind of attack. It says ambulance services have radio networks of their own. Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through.",
         "backup": "Text to 911 works across King County. It takes text only, in English, with no pictures.",
         "you": "Call 911. If it will not connect, text 911 with your address, the city and what you need. Then try 206-583-2111. A cell phone with no plan can still call 911 while it has a charge. If nothing works, go to the nearest fire station.",
         "cites": [
@@ -187,7 +187,8 @@
           "shiva-cyber",
           "nola-911",
           "vtdigger",
-          "suisun-kqed"
+          "suisun-kqed",
+          "erie-911"
         ]
       },
       {
@@ -1215,6 +1216,14 @@
       "date": "",
       "url": "https://pscleanair.gov/681/2022-Data-Summary",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "erie-911",
+      "publisher": "Erie News Now",
+      "title": "Cyber attack suspected in Erie County 911 failure Sunday night",
+      "date": "",
+      "url": "https://www.erienewsnow.com/story/47547602/cyber-attack-suspected-in-erie-county-911-failure-sunday-night",
+      "checked": "2026-12-24"
     }
   ]
 }

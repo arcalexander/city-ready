@@ -4,7 +4,7 @@
   "region": "Wayne County, Michigan",
   "checked": "2026-12-23",
   "summary": "A small city with its own 911 desk, on a lake that can flood its roads. What a cyberattack would change here, and what is likelier to cut you off.",
-  "lead": "Gibraltar answers its own 911 calls. When 911 failed across the area in January 2024, the city told people to dial its dispatcher directly on 734-676-1022. Later that year an attack took Wayne County's computers down for nearly two weeks. What is likelier to cut you off is the lake: in a flood, water backs up into the roads and the city lets in residents only.",
+  "lead": "Gibraltar answers its own 911 calls. When 911 failed across the area in January 2024, the city told people to dial its dispatcher directly on 734-676-1022. Later that year an attack took many of Wayne County's computers down for nearly two weeks. What is likelier to cut you off is the lake: in a flood, water backs up into the roads and the city lets in residents only.",
   "first": [
     {
       "lead": "Write down 734-676-1022.",
@@ -178,7 +178,7 @@
         "expect": "slows",
         "line": "The city runs its own desk, and you can dial it directly",
         "runs": "The Gibraltar Police Department, at 29450 Munro. When Brownstown, Trenton and Woodhaven moved to a shared center on April 20, 2026, Gibraltar was not part of it.",
-        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper or sent calls to another center. Here the phone network has failed twice since 2023 with no attack reported.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. Here the phone network has failed twice since 2023 with no attack reported.",
         "backup": "The desk's ordinary line, and text to 911.",
         "you": "Call 911. If nobody answers, text it, then dial 734-676-1022. If no phone works, go to the police station at 29450 Munro.",
         "cites": [
@@ -189,7 +189,8 @@
           "mlive-911",
           "911gov",
           "vtdigger",
-          "suisun-kqed"
+          "suisun-kqed",
+          "erie-911"
         ]
       },
       {
@@ -450,9 +451,11 @@
         ]
       },
       {
-        "text": "Whether Wayne County has a working alert sign-up. Its emergency management page did not offer one on December 24, 2026, and still listed classes from 2019.",
+        "text": "Whether an older Wayne County sign-up still sends anything. Rockwood's fire department links to it, but the county's own emergency page did not on December 24, 2026, and the state's list says the county has none.",
         "cites": [
-          "wayne-em"
+          "wayne-em",
+          "rockwood-alert",
+          "mi-alerts"
         ]
       }
     ]
@@ -596,9 +599,10 @@
       "lines": [
         {
           "lead": "Police alerts.",
-          "text": "Text 48173 to 888777.",
+          "text": "Text 48173 to 888777. By the state's list, Wayne County has no alerts of its own to sign up for.",
           "cites": [
-            "gib-flood"
+            "gib-flood",
+            "mi-alerts"
           ],
           "actions": [
             "U2-09"
@@ -1220,6 +1224,30 @@
       "title": "Emergency Management",
       "date": "",
       "url": "https://www.waynecountymi.gov/Services/Public-Safety/Emergency-Management",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "erie-911",
+      "publisher": "Erie News Now",
+      "title": "Cyber attack suspected in Erie County 911 failure Sunday night",
+      "date": "",
+      "url": "https://www.erienewsnow.com/story/47547602/cyber-attack-suspected-in-erie-county-911-failure-sunday-night",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "mi-alerts",
+      "publisher": "Michigan State Police, MIREADY",
+      "title": "Local alerts",
+      "date": "",
+      "url": "https://www.michigan.gov/miready/local-alerts",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "rockwood-alert",
+      "publisher": "City of Rockwood",
+      "title": "Wayne County alert sign up",
+      "date": "",
+      "url": "https://www.rockwoodmi.org/fire-department/wayne-county-alert-sign-up",
       "checked": "2026-12-24"
     }
   ]

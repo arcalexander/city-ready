@@ -130,7 +130,7 @@
         "expect": "slows",
         "line": "Your call is answered off the island. The crew that comes is here",
         "runs": "The county sheriff's center takes the call. Vashon Island Fire & Rescue sends help from Station 55 in town.",
-        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper or sent calls to another center. If the phone lines or cell towers go too, the call may not leave the island.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. If the phone lines or cell towers go too, the call may not leave the island.",
         "backup": "The fire district's emergency center has a ham radio station. In a major cell outage it is staffed around the clock and passes urgent messages to the fire crews.",
         "you": "Call 911, then text it, then dial 206-296-3311. If no phone works, go to Station 55 at 10020 SW Bank Road, or to a neighbor with a ham radio.",
         "cites": [
@@ -139,7 +139,8 @@
           "vifr",
           "loop-ham",
           "vtdigger",
-          "suisun-kqed"
+          "suisun-kqed",
+          "erie-911"
         ]
       },
       {
@@ -1062,6 +1063,14 @@
       "date": "",
       "url": "https://vashon-maury.com/local/water-district-19/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "erie-911",
+      "publisher": "Erie News Now",
+      "title": "Cyber attack suspected in Erie County 911 failure Sunday night",
+      "date": "",
+      "url": "https://www.erienewsnow.com/story/47547602/cyber-attack-suspected-in-erie-county-911-failure-sunday-night",
+      "checked": "2026-12-24"
     }
   ]
 }

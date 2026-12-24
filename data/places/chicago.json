@@ -4,7 +4,7 @@
   "region": "Cook County, Illinois",
   "checked": "2026-12-23",
   "summary": "Courts on paper, 911 phones out for 90 minutes, a children's hospital offline for weeks: what the city has already been through, and what to do next time.",
-  "lead": "Chicago has already had the small versions of this. In late 2026 an attack put the county's courts on paper for three weeks, and a phone fault, not an attack, knocked out 911's phones for about 90 minutes. Here is who runs what, what the backup is, and what to do.",
+  "lead": "Chicago has already had the small versions of this. In late 2026 an attack put the county's court filings on paper for about three weeks, and a phone fault, not an attack, knocked out 911's phones for about 90 minutes. Here is who runs what, what the backup is, and what to do.",
   "first": [
     {
       "lead": "Learn the walk to your nearest firehouse and police district station.",
@@ -170,7 +170,7 @@
         "expect": "slows",
         "line": "On November 24, 2026 its phones were down for about 90 minutes",
         "runs": "The city's Office of Emergency Management and Communications (OEMC) answers every 911 call in Chicago. It moved to new dispatch software on December 8, 2026 and kept the old system plugged in as a backup.",
-        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper or sent calls to another center. Chicago's new software had trouble in its first days with no attack reported. Dispatchers told reporters that it froze and crashed and that a step of two seconds now took ten or more, and one passed on a caller's report of 20 or 30 rings. The city says dispatch has not been interrupted.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. Chicago's new software had trouble in its first days with no attack reported. Dispatchers told reporters that it froze and crashed and that a step of two seconds now took ten or more, and one passed on a caller's report of 20 or 30 rings. The city says dispatch has not been interrupted.",
         "you": "Call 911 and stay on the line, even if it rings for a long time. If it will not connect, try another phone, then go to the nearest firehouse or police district station. We found no sign that Chicago's 911 takes texts, so do not count on one.",
         "cites": [
           "nbc-911",
@@ -181,7 +181,8 @@
           "nbc-30",
           "911gov",
           "vtdigger",
-          "suisun-kqed"
+          "suisun-kqed",
+          "erie-911"
         ]
       },
       {
@@ -1193,6 +1194,14 @@
       "date": "",
       "url": "https://dph.illinois.gov/topics-services/emergency-preparedness-response/ems/trauma-program/trauma-centers-by-region.html",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "erie-911",
+      "publisher": "Erie News Now",
+      "title": "Cyber attack suspected in Erie County 911 failure Sunday night",
+      "date": "",
+      "url": "https://www.erienewsnow.com/story/47547602/cyber-attack-suspected-in-erie-county-911-failure-sunday-night",
+      "checked": "2026-12-24"
     }
   ]
 }
