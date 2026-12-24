@@ -116,9 +116,10 @@
         "date": "2026-06-15",
         "when": "June 15, 2026",
         "lead": "911: technical trouble, cause not given",
-        "text": "On a Monday afternoon 911 calls were delayed or arrived without a location in nearly a dozen Washington counties. Reports ran from about 4:30 to 6:30. Seattle and King County appeared to be fine, and texts to 911 still went through.",
+        "text": "On a Monday afternoon 911 calls were delayed or arrived without a location in nearly a dozen Washington counties. It began soon after 2:30, and the lines were back by about 6:30. Arizona, Iowa and Texas had trouble the same day. Whatcom County sent phones an alert with a direct number for its dispatchers. Seattle and King County appeared to be fine, and texts to 911 still went through.",
         "cites": [
-          "911-june"
+          "911-june",
+          "911-june-whatcom"
         ]
       },
       {
@@ -877,6 +878,14 @@
       "date": "2026-06-16",
       "url": "https://www.yahoo.com/news/us/articles/911-restored-washington-experiences-statewide-180646325.html",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "911-june-whatcom",
+      "publisher": "Whatcom News",
+      "title": "UPDATED: Multistate 911 service outage impacts Whatcom County",
+      "date": "2026-06-15",
+      "url": "https://whatcom-news.com/multistate-911-service-outage-impacts-whatcom-county_236918/",
+      "checked": "2026-12-24"
     },
     {
       "id": "wa-trauma",

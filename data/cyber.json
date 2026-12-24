@@ -57,7 +57,8 @@
           "jennings-wlky",
           "orlando-hipaa",
           "ap-ui",
-          "kr-ui"
+          "kr-ui",
+          "cua-wndu"
         ]
       },
       {
@@ -127,7 +128,8 @@
         "record-water",
         "cisa-water",
         "minot",
-        "cdc-water-advisories"
+        "cdc-water-advisories",
+        "minot-mdn"
       ]
     },
     {
@@ -135,7 +137,7 @@
       "name": "Power",
       "expect": "runs",
       "line": "We found no US power cut caused by a cyberattack",
-      "attack": "The clearest case is abroad. On December 23, 2015 attackers opened the breakers at more than 50 substations in Ukraine, and about 225,000 customers lost power for about six hours. Two newer attacks put nobody in the dark. One broke the remote controls of more than 30 wind and solar farms in Poland on December 29, 2025. The other, by one newspaper's account, shut a small British power plant for four days in July 2026. In the United States we looked for a power cut caused by a cyberattack and found none, up to December 23, 2026.",
+      "attack": "The clearest case is abroad. On December 23, 2015 attackers opened the breakers at more than 50 substations in Ukraine, and about 225,000 customers lost power for about six hours. Two newer attacks put nobody in the dark. One broke the remote controls of more than 30 wind and solar farms in Poland on December 29, 2025. The other shut a small British power plant for four days in July 2026, and the government said the wider grid was never at risk. In the United States we looked for a power cut caused by a cyberattack and found none, up to December 23, 2026.",
       "backup": "In Ukraine, engineers drove to the substations and worked the breakers by hand, and were still doing it two months later. Here, about 200 power and gas companies have agreed to help each other rebuild their computers after an attack.",
       "you": "Get ready for a storm outage and you are ready for this one. Nothing on the list changes.",
       "cites": [
@@ -144,7 +146,8 @@
         "uk-bis",
         "uk-hns",
         "dragos",
-        "appa"
+        "appa",
+        "uk-dive"
       ]
     },
     {
@@ -776,21 +779,23 @@
       "where": "A small power plant, Britain",
       "stopped": "The plant",
       "kept": "Everyone's power",
-      "lasted": "Four days, by one newspaper's account",
+      "lasted": "Four days",
       "cites": [
         "uk-bis",
-        "uk-hns"
+        "uk-hns",
+        "uk-dive"
       ]
     },
     {
       "date": "2026-03-14",
       "when": "March 14, 2026",
       "where": "Water plant, Minot, North Dakota",
-      "stopped": "The control computer",
+      "stopped": "The computer that monitors the plant",
       "kept": "Water, safe and at pressure",
       "lasted": "16 hours by hand",
       "cites": [
-        "minot"
+        "minot",
+        "minot-mdn"
       ]
     },
     {
@@ -977,6 +982,14 @@
       "date": "2026-12-23",
       "url": "https://dysruptionhub.com/cu-answers-credit-union-cyberattack/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "cua-wndu",
+      "publisher": "WNDU",
+      "title": "Notre Dame Federal Credit Union says no member impact identified so far in security investigation",
+      "date": "2026-12-23",
+      "url": "https://www.wndu.com/2026/12/23/notre-dame-federal-credit-union-says-no-member-impact-identified-so-far-security-investigation/",
+      "checked": "2026-12-24"
     },
     {
       "id": "omaha-1011",
@@ -1235,6 +1248,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "uk-dive",
+      "publisher": "Cybersecurity Dive",
+      "title": "UK power facility disabled for days after suspected state-linked cyberattack",
+      "date": "2026-08-24",
+      "url": "https://www.cybersecuritydive.com/news/uk-power-facility-disabled-Iran-cyberattack/828599/",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "suisun-kqed",
       "publisher": "KQED",
       "title": "Suisun City declares state of emergency after cyberattack",
@@ -1289,6 +1310,14 @@
       "date": "2026-04-02",
       "url": "https://www.kfyrtv.com/2026/04/02/minot-city-manager-addresses-ransomware-attack-water-treatment-plant/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "minot-mdn",
+      "publisher": "Minot Daily News",
+      "title": "City water treatment plant targeted by ransomware",
+      "date": "2026-04",
+      "url": "https://www.minotdailynews.com/news/local-news/2026/04/city-water-treatment-plant-targeted-by-ransomware/",
+      "checked": "2026-12-24"
     },
     {
       "id": "ummc",

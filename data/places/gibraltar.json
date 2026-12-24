@@ -88,9 +88,10 @@
         "date": "2026-12-18",
         "when": "December 18, 2026",
         "lead": "Online banking at credit unions",
-        "text": "CU*Answers, in Grand Rapids, runs online banking for 222 credit unions and shut some of it off after a security incident. One in the Upper Peninsula, which a local news site tied to the company, had no online banking for about three days and went longer without bill pay and its app. It said cards and branches kept working. We do not know which credit unions near Gibraltar use the company.",
+        "text": "CU*Answers, in Grand Rapids, runs online banking for 222 credit unions and shut some of it off after a security incident. At one in South Bend, Indiana online banking was off for about a day, the app and online bill pay for longer, and some scheduled payments went out late. At one in the Upper Peninsula, tied to the company by a local news site, it was off for about three days. That one said cards and branches kept working. We do not know which credit unions near Gibraltar use the company.",
         "cites": [
-          "cua-dh"
+          "cua-dh",
+          "cua-wndu"
         ]
       },
       {
@@ -842,6 +843,14 @@
       "date": "2026-12-23",
       "url": "https://dysruptionhub.com/cu-answers-credit-union-cyberattack/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "cua-wndu",
+      "publisher": "WNDU",
+      "title": "Notre Dame Federal Credit Union says no member impact identified so far in security investigation",
+      "date": "2026-12-23",
+      "url": "https://www.wndu.com/2026/12/23/notre-dame-federal-credit-union-says-no-member-impact-identified-so-far-security-investigation/",
+      "checked": "2026-12-24"
     },
     {
       "id": "wdiv-uia",
