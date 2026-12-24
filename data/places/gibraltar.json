@@ -93,13 +93,22 @@
         ]
       },
       {
+        "date": "2026-12-18",
+        "when": "December 2026",
+        "lead": "The state's unemployment website",
+        "text": "Unemployment websites were attacked in at least 17 states, and Michigan is on that list. Its agency says it saw some suspicious activity and added a second sign-in step, and that it was not among the states that had to close for days. People around Detroit still told a TV station that they could not get in or reach anyone by phone.",
+        "cites": [
+          "stateline-16",
+          "wdiv-uia"
+        ]
+      },
+      {
         "date": "2026-12-13",
         "when": "December 8 to 13, 2026",
         "lead": "The state's payment system",
-        "text": "Its contractor, CGI, took it offline after noticing suspicious activity. Some state payments were late. Paychecks were not. Unemployment websites were attacked in at least 17 states in the same weeks, and Michigan is on that list.",
+        "text": "Its contractor, CGI, took it offline after noticing suspicious activity. Some state payments were late. Paychecks were not.",
         "cites": [
-          "sigma",
-          "stateline-16"
+          "sigma"
         ]
       },
       {
@@ -178,7 +187,7 @@
         "expect": "slows",
         "line": "The city runs its own desk, and you can dial it directly",
         "runs": "The Gibraltar Police Department, at 29450 Munro. When Brownstown, Trenton and Woodhaven moved to a shared center on April 20, 2026, Gibraltar was not part of it.",
-        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. Here the phone network has failed twice since 2023 with no attack reported.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. Here the phone network has failed at least twice since 2023 with no attack reported.",
         "backup": "The desk's ordinary line, and text to 911.",
         "you": "Call 911. If nobody answers, text it, then dial 734-676-1022. If no phone works, go to the police station at 29450 Munro.",
         "cites": [
@@ -810,6 +819,14 @@
       "date": "2026-12-23",
       "url": "https://dysruptionhub.com/cu-answers-credit-union-cyberattack/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "wdiv-uia",
+      "publisher": "ClickOnDetroit (WDIV)",
+      "title": "Why Metro Detroit residents are having trouble accessing Michigan unemployment benefits",
+      "date": "2026-12-18",
+      "url": "https://www.clickondetroit.com/news/local/2026/12/18/why-metro-detroit-residents-are-having-trouble-accessing-michigan-unemployment-benefits/",
+      "checked": "2026-12-24"
     },
     {
       "id": "stateline-16",

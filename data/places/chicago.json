@@ -170,7 +170,7 @@
         "expect": "slows",
         "line": "On November 24, 2026 its phones were down for about 90 minutes",
         "runs": "The city's Office of Emergency Management and Communications (OEMC) answers every 911 call in Chicago. It moved to new dispatch software on December 8, 2026 and kept the old system plugged in as a backup.",
-        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. Chicago's new software had trouble in its first days with no attack reported. Dispatchers told reporters that it froze and crashed and that a step of two seconds now took ten or more, and one passed on a caller's report of 20 or 30 rings. The city says dispatch has not been interrupted.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. Chicago's new software had trouble in its first days with no attack reported. Dispatchers told reporters that it froze and crashed and that a step of two seconds now took ten or more, and one passed on a caller's report of 20 or 30 rings. On the first day an ambulance took 30 to 40 minutes, by one station's sources, to reach a man with chest pain, who died. The city says its first review found no link to the software, and that dispatch has not been interrupted.",
         "you": "Call 911 and stay on the line, even if it rings for a long time. If it will not connect, try another phone, then go to the nearest firehouse or police district station. We found no sign that Chicago's 911 takes texts, so do not count on one.",
         "cites": [
           "nbc-911",

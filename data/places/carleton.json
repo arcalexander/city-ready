@@ -105,13 +105,22 @@
         ]
       },
       {
+        "date": "2026-12-18",
+        "when": "December 2026",
+        "lead": "The state's unemployment website",
+        "text": "Unemployment websites were attacked in at least 17 states, and Michigan is on that list. Its agency says it saw some suspicious activity and added a second sign-in step, and that it was not among the states that had to close for days. People around Detroit still told a TV station that they could not get in or reach anyone by phone.",
+        "cites": [
+          "stateline-16",
+          "wdiv-uia"
+        ]
+      },
+      {
         "date": "2026-12-13",
         "when": "December 8 to 13, 2026",
         "lead": "The state's payment system",
-        "text": "Its contractor, CGI, took it offline after noticing suspicious activity. Some state payments were late. Paychecks were not. Unemployment websites were attacked in at least 17 states in the same weeks, and Michigan is on that list.",
+        "text": "Its contractor, CGI, took it offline after noticing suspicious activity. Some state payments were late. Paychecks were not.",
         "cites": [
-          "sigma",
-          "stateline-16"
+          "sigma"
         ]
       },
       {
@@ -172,7 +181,7 @@
         "expect": "slows",
         "line": "The county answers it in Monroe, and it has other numbers",
         "runs": "Monroe County Central Dispatch, which also handles calls for the village police. The township has a volunteer fire department, and outside the village the police are the sheriff and the State Police.",
-        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. Here the phones have failed with no attack reported: across the state in January 2023, and on the ordinary line twice since.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. Here the phones have failed with no attack reported: across the state in January 2023, and on the ordinary line at least twice since.",
         "backup": "Text to 911, and the numbers the county has given out before: 734-457-6795 in 2026 and 734-241-2727 in 2024.",
         "you": "Call 911. If nobody answers, text it, then dial 734-243-7070, then 734-457-6795. If no phone works, go to the village police at 1143 Monroe Street. The office is open weekdays from 7 a.m. to 3:30 p.m., and closes for lunch from noon to 12:30.",
         "cites": [
@@ -817,6 +826,14 @@
       "date": "2026-12-22",
       "url": "https://www.yahoo.com/news/articles/monroe-co-central-dispatch-having-161036851.html",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "wdiv-uia",
+      "publisher": "ClickOnDetroit (WDIV)",
+      "title": "Why Metro Detroit residents are having trouble accessing Michigan unemployment benefits",
+      "date": "2026-12-18",
+      "url": "https://www.clickondetroit.com/news/local/2026/12/18/why-metro-detroit-residents-are-having-trouble-accessing-michigan-unemployment-benefits/",
+      "checked": "2026-12-24"
     },
     {
       "id": "stateline-16",
