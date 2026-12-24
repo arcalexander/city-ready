@@ -443,9 +443,10 @@
         ]
       },
       {
-        "text": "When the city's portal for records requests came back. It was still down on December 1, 2026.",
+        "text": "When the city's portal for records requests came back. It was still down on December 2, 2026.",
         "cites": [
-          "kcscript-publicola"
+          "kcscript-publicola",
+          "seattlepolitics"
         ]
       },
       {
@@ -501,7 +502,7 @@
     {
       "id": "storms",
       "name": "Snow, wind and long outages",
-      "text": "The December 20, 2026 snow cut power to nearly 500,000 customers in the region at one point. PSE called the repair a multi-day effort. On December 23, the fourth day, more than 50,000 customers in the state were still out, most of them in King County.",
+      "text": "The December 20, 2026 snow cut power to nearly 500,000 customers in the region at one point. PSE called the repair a multi-day effort. On December 23, the fourth day, more than 50,000 customers in the state were still out, most of them in King County, and that evening still more than 24,000.",
       "do": [
         {
           "text": "Treat every downed wire as live: stay 35 feet away and call 911. Never heat a home with a gas oven, a grill or a camp stove. Run a generator outside only, at least 20 feet from the house, with the exhaust pointed away.",
@@ -520,7 +521,94 @@
       "cites": [
         "snow-komo",
         "snow-nacionale",
-        "snow-kiro"
+        "snow-kiro",
+        "tv-snow24"
+      ]
+    },
+    {
+      "id": "tides",
+      "name": "King tides in South Park",
+      "text": "These are the highest tides of the year, and with heavy rain they flood streets in South Park, beside the Duwamish River. It happened at the end of November 2026, in the industrial part, while the city ran pumps and closed sections of its flood wall. The next ones run from December 24 to 30, then January 22 to 27 and February 21 to 24. For December 24 the city expected water on some streets for about an hour on either side of the peak, around 6 a.m.",
+      "do": [
+        {
+          "text": "Do not walk or drive through floodwater, and do not wade where it covers an outlet. If water is coming into your home and it is no longer safe, leave.",
+          "cites": [
+            "spu-southpark",
+            "ready-floods"
+          ]
+        },
+        {
+          "text": "Before a high tide, park on higher ground away from the river, lift what you value off the floor, and set out sandbags. In November 2026 the city had some to pick up at 731 South Sullivan Street, 758 South Chicago Street and 1225 South Rose Street.",
+          "cites": [
+            "spu-southpark",
+            "kiro-southpark"
+          ]
+        },
+        {
+          "text": "When it floods, use as little water as you can, so the sewer does not back up. For urgent flooding or a sewer that backs up call 206-386-1800, day or night. The city also has a text list for South Park.",
+          "cites": [
+            "spu-southpark",
+            "spu-tides"
+          ]
+        }
+      ],
+      "cites": [
+        "spu-tides",
+        "spu-southpark",
+        "kiro-southpark"
+      ]
+    },
+    {
+      "id": "slides",
+      "name": "Landslides",
+      "text": "The city names them, with floods, winter storms and earthquakes, among the hazards here. In January 2022 a landslide pushed a Seattle house as much as 20 feet off its foundation and trapped a man on the bottom floor. Firefighters got him out.",
+      "do": [
+        {
+          "text": "If you hear wood crack, boulders knock or a rumble that grows, leave at once if it is safe to. If the slide is already hitting the house, do not run out: go to the highest floor or climb on a counter until it passes. More than one can come.",
+          "cites": [
+            "usgs-slides"
+          ]
+        },
+        {
+          "text": "If you live on or below a steep slope, know the signs: cracks in the ground or the road, trees or poles that lean, new springs, soil pulling away from the foundation, a broken pipe. Heavy rain and earthquakes set slides off. If anyone is in danger, call 911.",
+          "cites": [
+            "vbp-slides"
+          ]
+        }
+      ],
+      "cites": [
+        "seattle-hazards",
+        "tv-slide-abc",
+        "tv-slide-cnn"
+      ]
+    },
+    {
+      "id": "heat",
+      "name": "Extreme heat",
+      "text": "On June 28, 2021 Seattle reached 108 degrees, a record. In that heat wave three hospitals in the area together saw about 22 more emergency patients a day than before it, and the crowding was at its worst by the third day.",
+      "do": [
+        {
+          "text": "A fan is not enough: above 90 degrees indoors it can make you hotter. Go somewhere with air conditioning, such as a library or a mall.",
+          "cites": [
+            "cdc-heat",
+            "redcross-heat"
+          ]
+        },
+        {
+          "text": "Call 911 for anyone who is confused, slurs their words or passes out in the heat, and cool them fast with cold water while you wait. Check on people who live alone.",
+          "cites": [
+            "cdc-heat-signs",
+            "nws-heat"
+          ]
+        }
+      ],
+      "actions": [
+        "HC-02",
+        "HC-07"
+      ],
+      "cites": [
+        "tv-heat21",
+        "heat21-ed"
       ]
     },
     {
@@ -748,6 +836,14 @@
       "checked": "2026-12-24"
     },
     {
+      "id": "tv-snow24",
+      "publisher": "KTVU, in the TV News Archive",
+      "title": "West Coast News Wrap: more than 24,000 in western Washington still without power",
+      "date": "2026-12-23",
+      "url": "https://archive.org/details/KTVU_20261224_020000_West_Coast_News_Wrap/start/35/end/95",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "snow-komo",
       "publisher": "KOMO News",
       "title": "Power crews race to reconnect customers after snowstorm",
@@ -762,6 +858,14 @@
       "date": "2026-12-22",
       "url": "https://www.nacionale.com/en/articles/seattle-power-outage-snow-sunday-december-20-pse-city-light-when-restored",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "kiro-southpark",
+      "publisher": "KIRO 7",
+      "title": "Certain streets expected to flood in Seattle's South Park neighborhood on Christmas Eve",
+      "date": "2026-12-22",
+      "url": "https://www.kiro7.com/news/local/certain-streets-expected-flood-seattles-south-park-neighborhood-christmas-eve/Y4I2AHUMNRB6JGOCQTTNSRUA7E/",
+      "checked": "2026-12-24"
     },
     {
       "id": "stateline-16",
@@ -820,6 +924,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "seattlepolitics",
+      "publisher": "Seattle Politics",
+      "title": "Seattle's public records portal is down, and King County's Superior Court records portal stays offline through at least Dec. 6",
+      "date": "2026-12-02",
+      "url": "https://www.seattlepolitics.org/on-my-block/seattle-public-records-portal-down-king-county-court-records-portal-dec-6",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "kcscript-publicola",
       "publisher": "PubliCola",
       "title": "County and city records systems remain down",
@@ -860,6 +972,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "spu-southpark",
+      "publisher": "Seattle Public Utilities",
+      "title": "Increased risk of flooding in South Park for Nov. 25-30",
+      "date": "2026-11-24",
+      "url": "https://atyourservice.seattle.gov/2026/11/24/increased-risk-of-flooding-in-south-park-for-nov-25-29/",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "harborview",
       "publisher": "UW Medicine",
       "title": "Harborview Medical Center",
@@ -873,6 +993,14 @@
       "title": "Is Seattle prepared for a cyberattack?",
       "date": "2026-11-20",
       "url": "https://www.kuow.org/topics/soundside/2026-11-20/is-seattle-prepared-for-a-cyberattack",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "spu-tides",
+      "publisher": "Seattle Public Utilities",
+      "title": "2026-27 highest predicted winter tides",
+      "date": "2026-11-09",
+      "url": "https://atyourservice.seattle.gov/2026/11/09/2026-27-highest-predicted-winter-tides/",
       "checked": "2026-12-24"
     },
     {
@@ -1052,6 +1180,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "heat21-ed",
+      "publisher": "J Am Coll Emerg Physicians Open, summary on PubMed",
+      "title": "Impacts of the 2021 heat dome on emergency department visits, hospitalizations, and health system operations in three hospitals in Seattle, Washington",
+      "date": "2024-01-20",
+      "url": "https://doi.org/10.1002/emp2.13098",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "spu-orc",
       "publisher": "Seattle Public Utilities",
       "title": "SPU provides round-the-clock freeze response",
@@ -1116,6 +1252,22 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "tv-slide-abc",
+      "publisher": "ABC, in the TV News Archive",
+      "title": "Good Morning America: a Seattle home slides off its foundation",
+      "date": "2022-01-08",
+      "url": "https://archive.org/details/KGO_20220108_150000_Good_Morning_America/start/907/end/967",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-slide-cnn",
+      "publisher": "CNN, in the TV News Archive",
+      "title": "Newsroom: a landslide traps a man on the bottom floor",
+      "date": "2022-01-08",
+      "url": "https://archive.org/details/CNNW_20220109_000000_CNN_Newsroom_With_Pamela_Brown/start/2997/end/3057",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "fema-kiro",
       "publisher": "FEMA",
       "title": "FEMA and KIRO modernize the emergency broadcast station",
@@ -1138,6 +1290,14 @@
       "date": "2021-08-30",
       "url": "https://ready.nola.gov/incident/hurricane-ida/911-service-outage/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "tv-heat21",
+      "publisher": "CNN, in the TV News Archive",
+      "title": "New Day: a record high of 108 degrees in Seattle",
+      "date": "2021-06-30",
+      "url": "https://archive.org/details/CNNW_20210630_120000_New_Day_With_John_Berman_and_Brianna_Keilar/start/579/end/639",
+      "checked": "2026-12-24"
     },
     {
       "id": "cl-wire",
@@ -1297,6 +1457,22 @@
       "title": "Cyber attack suspected in Erie County 911 failure Sunday night",
       "date": "",
       "url": "https://www.erienewsnow.com/story/47547602/cyber-attack-suspected-in-erie-county-911-failure-sunday-night",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "vbp-slides",
+      "publisher": "VashonBePrepared",
+      "title": "Landslides",
+      "date": "",
+      "url": "https://vashonbeprepared.org/hazard/landslides/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "usgs-slides",
+      "publisher": "USGS",
+      "title": "What are the signs of landslide development? What do I do if a landslide occurs?",
+      "date": "",
+      "url": "https://usgs.gov/programs/landslide-hazards/what-are-signs-landslide-development-what-do-i-do-if-a-landslide-occurs",
       "checked": "2026-12-24"
     }
   ]

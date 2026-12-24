@@ -36,9 +36,10 @@
     },
     {
       "lead": "What to do about it.",
-      "text": "The same short list covers every case below: some cash, a list on paper, stored water, a battery radio and a spare week of medicine.",
+      "text": "The same short list covers every case below: some cash, a second way to pay, a list on paper, stored water, a battery radio and a spare week of medicine.",
       "cites": [
-        "ready-kit"
+        "ready-kit",
+        "ca-checklist"
       ]
     }
   ],
@@ -48,7 +49,7 @@
     "lines": [
       {
         "lead": "Who was hit.",
-        "text": "State computers in at least 25 states: unemployment websites in at least 17, health insurance sign-ups in nine and payment systems in six. A later count put the unemployment attacks nearer 40 states, though not all of them worked. In the same weeks Omaha, a national billing company, a company that runs online banking for credit unions, a school district in Indiana and a hospital group in Florida went down too. Nobody has shown that it was all one attack.",
+        "text": "State computers in at least 25 states: unemployment websites in at least 17, health insurance sign-ups in nine and payment systems in six. A later count put the unemployment attacks nearer 40 states, though not all of them worked. In the same weeks Omaha went down too, and so did a school district in Indiana and a hospital group in Florida. Four companies that others rely on were out as well: one for bills, one for retirement accounts, one for credit unions' online banking and one for doctors' offices. Nobody has shown that it was all one attack.",
         "cites": [
           "stateline-16",
           "omaha-record",
@@ -58,7 +59,9 @@
           "orlando-hipaa",
           "ap-ui",
           "kr-ui",
-          "cua-wndu"
+          "cua-wndu",
+          "gazette-advancedmd",
+          "principal-ij"
         ]
       },
       {
@@ -67,6 +70,17 @@
         "cites": [
           "kr-ui",
           "sigma-care"
+        ]
+      },
+      {
+        "lead": "Abroad too.",
+        "text": "Australia's biggest supermarket chain ran short of fresh food after an attack on December 8. Portugal's biggest bank lost its app and online banking on December 18. They came back on December 24, still with errors for some customers.",
+        "cites": [
+          "tv-woolworths",
+          "nz-woolworths",
+          "cgd-observador",
+          "cgd-euronews",
+          "tv-caixa-21"
         ]
       },
       {
@@ -101,7 +115,7 @@
       "expect": "slows",
       "line": "Calls nearly always get answered, often on paper, sometimes by the next county",
       "attack": "Dispatchers can lose the screens that show where a caller is and which crew is free, and then they work with paper and radio. In Suisun City, California, an attack on August 7, 2026 hit 911 routing and dispatch. Vermont shut down its own police dispatch software over a security threat on November 17, 2026, and worked with paper and older systems until a stand-in was running a month later. One police chief said help came no slower, but officers knew less about each call. Sometimes the call itself does not get through. On October 23, 2022 one deactivated cell phone called 911 in Erie County, Pennsylvania every seven seconds, and for nearly two hours no other cell phone could get in. Officials took it for a deliberate attack. In May 2025, while the phone company Cellcom was recovering from what it called a cyber incident, five 911 calls about a fire in Door County, Wisconsin did not connect. Cellcom said it had followed the rules for emergency calls.",
-      "backup": "Another center takes the calls. Suisun City's went to its county's center, with no interruption reported, and were still going there when all of City Hall was open again on September 22. In Omaha 911 kept working as intended, while help for nonemergency calls could be slow. A backup can fill up as well: Erie County's fake calls spilled over into the next center. What still worked there was texts, landlines and the center's ordinary ten-digit number, and in Door County the ordinary number worked too.",
+      "backup": "Another center takes the calls. Suisun City's went to its county's center, with no interruption reported. More than three months later, on November 25, its dispatchers were still working from the sheriff's office. In Omaha 911 kept working as intended, while help for nonemergency calls could be slow. A backup can fill up as well: Erie County's fake calls spilled over into the next center. What still worked there was texts, landlines and the center's ordinary ten-digit number, and in Door County the ordinary number worked too.",
       "you": "Call if you can, text if you can't, where texting works. If neither connects, try another phone, a landline or Wi-Fi calling, then the ten-digit number of your 911 center or police department. If nothing answers, go to the nearest fire station.",
       "cites": [
         "suisun-kqed",
@@ -113,7 +127,8 @@
         "nola-911",
         "vtdigger-1221",
         "erie-911",
-        "cellcom-911"
+        "cellcom-911",
+        "tv-suisun"
       ]
     },
     {
@@ -197,9 +212,9 @@
       "name": "Banks, cards and pay",
       "expect": "slows",
       "line": "One bank or card company can be dark for two weeks. Cash still works",
-      "attack": "Hilltop Bank in Wyoming had trouble on September 8, 2026 and unplugged itself that night over what it called a cybersecurity incident. Its app and website were out for about two weeks and scheduled payments did not go out. Card companies fail the same way: BridgePay went down on February 5, 2026 and was still being rebuilt on February 24. When the billing company CSG was hit that December, the water utility in Washington, DC could not print or show bills. Its water was fine.",
-      "backup": "Hilltop's debit cards and cash machines kept working, up to $1,000 a day, and a town that banked there paid its staff with paper checks. Elsewhere it was cash and checks. Hilltop promised to repay late fees, and the DC utility stopped late fees and shutoffs.",
-      "you": "Keep small bills at home and a card from a second bank. While a bank is out, write down what you spend: Hilltop's balances came back before the missing charges did. If a website will not take a payment, mail a check, keep proof, and ask for any late fee to be dropped.",
+      "attack": "Hilltop Bank in Wyoming had trouble on September 8, 2026 and unplugged itself that night over what it called a cybersecurity incident. Its app and website were out for about two weeks and scheduled payments did not go out. A giant can fail too: Portugal's biggest bank lost its app and online banking on December 18, 2026, which cut off more than 2.5 million customers. They came back on December 24, still with errors for some people. Card companies fail the same way: BridgePay went down on February 5, 2026 and was still being rebuilt on February 24. Principal, which runs retirement accounts for employers, shut its systems down on December 3, 2026 over suspicious activity, and savers could not log in for 11 days. When the billing company CSG was hit two weeks later, the water utility in Washington, DC could not print or show bills. Its water was fine.",
+      "backup": "Hilltop's debit cards and cash machines kept working, up to $1,000 a day, and a town that banked there paid its staff with paper checks. In Portugal the branches stayed open, though at first not everything could be done there, and some people could not get money from the cash machines. Elsewhere it was cash and checks. Hilltop promised to repay late fees, and the DC utility stopped late fees and shutoffs.",
+      "you": "Keep small bills at home and a card from a second bank. While a bank is out, write down what you spend: Hilltop's balances came back before the missing charges did. If a payment seems to fail, do not send it again until you have checked that the first one did not go through. If a website will not take one at all, mail a check, keep proof, and ask for any late fee to be dropped.",
       "cites": [
         "hilltop-csd",
         "hilltop-0909",
@@ -208,7 +223,15 @@
         "csg",
         "dcwater",
         "ready-financial",
-        "hilltop-oil"
+        "hilltop-oil",
+        "principal-ij",
+        "principal-sa",
+        "tv-caixa-22",
+        "tv-caixa-21",
+        "tv-caixa-branch",
+        "ca-checklist",
+        "cgd-observador",
+        "cgd-euronews"
       ]
     },
     {
@@ -216,24 +239,25 @@
       "name": "Getting around",
       "expect": "slows",
       "line": "Planes, boats and trains move. Screens, bags and tickets may not",
-      "attack": "Seattle-Tacoma airport was hit on August 24, 2024. Flights kept going, but more than 7,000 bags were moved by hand, kiosks and Wi-Fi were out for 11 days and some screens for 18. Air traffic control can stop too, with no attack behind it. On November 13, 2026 a fault in the FAA's own network held planes on the ground across the country for more than four hours. The FAA said it had no sign of an attack.",
+      "attack": "Seattle-Tacoma airport was hit on August 24, 2024. Flights kept going, but more than 7,000 bags were moved by hand, kiosks and Wi-Fi were out for 11 days and some screens for 18. Air traffic control can stop too, with no attack behind it. On November 13, 2026 a fault in the FAA's own network held planes on the ground across the country for more than four hours. The FAA said it had no sign of an attack, and its head and the contractor that runs the network both later blamed a router.",
       "backup": "Handwritten bag tags and boarding passes. The airlines and air traffic control run on their own systems.",
       "you": "Check your flight before you leave home. The FAA posts airport delays at nasstatus.faa.gov. Get your boarding pass in the airline's own app and print it too. Carry your bag on. Arrive early.",
       "cites": [
         "sea-archive",
         "sea-lyttle",
         "sea-ai",
-        "faa-1113"
+        "faa-1113",
+        "faa-fox"
       ]
     },
     {
       "id": "food",
       "name": "Food and fuel",
       "expect": "slows",
-      "line": "Thin shelves or dry pumps for a week or two, made worse by a rush",
-      "attack": "Colonial Pipeline shut down on May 7, 2021 and was back to normal on May 15. In between, drivers filled up all at once, and about 7 in 10 gas stations in North Carolina ran out. When the grocery supplier UNFI was hit on June 5, 2025, some stores ran short, and its main systems took three weeks to come back. In Europe attackers have gone for the freezers. On October 12, 2026 they heated the refrigerators in about 700 French supermarkets for about six hours, and the fresh and frozen food was thrown out. Stores in at least five more countries had trouble like it by early November, and US agencies warned grocers here. We found no report of it happening in an American store.",
-      "backup": "Trucks, other suppliers and pen and paper.",
-      "you": "Keep the tank half full and three days of food at home as a habit, and stay home on the night everyone else goes.",
+      "line": "Thin shelves or dry pumps for one to three weeks, made worse by a rush",
+      "attack": "Colonial Pipeline shut down on May 7, 2021 and was back to normal on May 15. In between, drivers filled up all at once, and about 7 in 10 gas stations in North Carolina ran out. When the grocery supplier UNFI was hit on June 5, 2025, some stores ran short, and its main systems took three weeks to come back. On December 8, 2026 an attack on Australia's biggest supermarket chain knocked out the system that reorders stock. Every store stayed open, but meat, fruit, vegetables and milk ran short. In Europe attackers have gone for the freezers. On October 12, 2026 they heated the refrigerators in about 700 French supermarkets for about six hours, and the fresh and frozen food was thrown out. France blames Iran's Revolutionary Guard. By one count stores in 11 European countries had been hit by November 8, and US agencies warned grocers here. In August the freezers had failed at six or more grocery stores on US military bases. The Pentagon is investigating that as a possible attack and has not confirmed one. We found no report of it at an ordinary American supermarket.",
+      "backup": "Trucks, other suppliers and pen and paper. In Australia the warehouses went over to working by hand.",
+      "you": "Keep the tank half full as a habit. Keep three days of food at home, then work up to two weeks. Stay home on the night everyone else goes.",
       "cites": [
         "eia-restart",
         "colonial-wfae",
@@ -242,7 +266,13 @@
         "unfi-ir",
         "unfi-gd",
         "ap-freezers",
-        "hns-freezers"
+        "hns-freezers",
+        "tv-freezers",
+        "tp-commissary",
+        "tv-woolworths",
+        "tv-woolworths-online",
+        "nz-woolworths",
+        "redcross-kit"
       ]
     },
     {
@@ -250,7 +280,7 @@
       "name": "City hall and the courts",
       "expect": "stops",
       "line": "Down for days to weeks. Urgent work goes on by hand",
-      "attack": "Omaha and Douglas County, Nebraska were hit with ransomware on December 13, 2026. Offices closed for about a week, police booked people on paper, and data was stolen. Cook County, Illinois took court filings only on paper for about three weeks from late November. On December 18, unemployment websites were down in at least seven states.",
+      "attack": "Omaha and Douglas County, Nebraska were hit with ransomware on December 13, 2026. Offices closed for about a week, police booked people on paper, and data was stolen. Ten days in, both were still bringing systems back. Cook County, Illinois took court filings only on paper for about three weeks from late November. On December 18, unemployment websites were down in at least seven states, and on December 23 in six by one count.",
       "backup": "Paper, counters and the mail. In Omaha urgent hearings went first, and the snow plows and garbage trucks were not affected.",
       "you": "Treat every deadline as real until the office says otherwise. Go in person or mail a check, and keep every receipt.",
       "cites": [
@@ -259,7 +289,9 @@
         "omaha-1011",
         "clerk-restored",
         "wttw-courts",
-        "ap-ui"
+        "ap-ui",
+        "omaha-ketv",
+        "tv-ui"
       ]
     },
     {
@@ -365,9 +397,10 @@
         },
         {
           "lead": "Do not join the rush.",
-          "text": "When a pipeline was hit in 2021, an industry spokesperson said the biggest factor in the supply was whether people panic-bought.",
+          "text": "When a pipeline was hit in 2021, panic buying made the shortage worse. An industry spokesperson called it the biggest factor in the supply.",
           "cites": [
-            "colonial-wfae"
+            "colonial-wfae",
+            "tv-panic"
           ]
         },
         {
@@ -415,9 +448,17 @@
         },
         {
           "lead": "Expect callers pretending to help.",
-          "text": "They may say they are from the city, the bank or the hospital. Hang up and call the number on your card or bill.",
+          "text": "They may say they are from the city, the bank or the hospital. Hang up and call the number on your card or bill. After the attack on it, Portugal's biggest bank reminded people that it never asks for codes, passwords or card numbers by text, email or phone.",
           "cites": [
-            "ftc-disaster-scams"
+            "ftc-disaster-scams",
+            "cgd-observador"
+          ]
+        },
+        {
+          "lead": "Keep checking your accounts",
+          "text": "for several weeks after things come back, and make sure each payment got where it was going.",
+          "cites": [
+            "ca-checklist"
           ]
         },
         {
@@ -471,14 +512,26 @@
       "cites": [
         "fema-cyber"
       ]
+    },
+    {
+      "lead": "Some now tell you what to keep.",
+      "text": "In December 2026 Canada published a household checklist for a long computer outage, and New Zealand gave its first advice of the kind, as Britain had in October. All three say to keep three days of supplies and some cash. Canada adds a second way to pay, paper copies of your records and a family password. The European Central Bank says to keep some cash at home too. In the United States much the same advice is spread over several agencies: supplies and cash from FEMA, a family password from the FBI, another way to pay from the Consumer Financial Protection Bureau.",
+      "cites": [
+        "ca-checklist",
+        "tv-households",
+        "tv-beready",
+        "tv-ecb",
+        "newsweek-checklist"
+      ]
     }
   ],
   "ready": [
     {
       "lead": "Cash in small bills.",
-      "text": "Enough for several days of food and gas.",
+      "text": "Enough for several days of food and gas. Sweden's central bank suggests about $94 an adult, to last a week. The Netherlands suggests about $75 an adult and less for a child, for three days.",
       "cites": [
-        "ready-financial"
+        "ready-financial",
+        "newsweek-checklist"
       ],
       "actions": [
         "MD-01"
@@ -488,7 +541,8 @@
       "lead": "A second way to pay.",
       "text": "A card from another bank, kept apart from your wallet.",
       "cites": [
-        "hilltop-0909"
+        "hilltop-0909",
+        "ca-checklist"
       ],
       "actions": [
         "MD-13"
@@ -504,6 +558,16 @@
         "CM-02",
         "U2-88",
         "MD-04"
+      ]
+    },
+    {
+      "lead": "A recent statement for each account.",
+      "text": "Print it and lock it away with your insurance details and the card companies' phone numbers. It shows what you had if a bank's screens go dark.",
+      "cites": [
+        "ca-checklist"
+      ],
+      "actions": [
+        "U2-88"
       ]
     },
     {
@@ -596,6 +660,13 @@
       "cites": [
         "cisa-secure"
       ]
+    },
+    {
+      "lead": "Don't pay twice.",
+      "text": "If a payment seems to fail, write down the details and check with the bank or the company before you send it again.",
+      "cites": [
+        "ca-checklist"
+      ]
     }
   ],
   "accounts": [
@@ -638,9 +709,11 @@
     },
     {
       "lead": "Slow down on messages that hurry you.",
-      "text": "",
+      "text": "Agree on a password with your family, and ask for it when a call or message wants money or information fast. Canada's checklist and the FBI both suggest one, now that a computer can copy a voice.",
       "cites": [
-        "cisa-secure"
+        "cisa-secure",
+        "ca-checklist",
+        "newsweek-checklist"
       ]
     }
   ],
@@ -656,6 +729,21 @@
         "orlando-md",
         "orlando-hipaa",
         "orlando-hsc"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "when": "December 18, 2026",
+      "where": "Caixa Geral de Depósitos, Portugal's biggest bank",
+      "stopped": "The app and online banking for more than 2.5 million customers. Some said the cash machines failed them too",
+      "kept": "The branches stayed open, though at first not everything could be done there. The bank promised that salaries would still be paid in",
+      "lasted": "Six days. Both were back on December 24, still with errors for some customers. The bank first called it instability, and an attack only on the fourth day",
+      "cites": [
+        "tv-caixa-21",
+        "tv-caixa-branch",
+        "tv-caixa-22",
+        "cgd-observador",
+        "cgd-euronews"
       ]
     },
     {
@@ -688,11 +776,12 @@
       "where": "Omaha and Douglas County, Nebraska",
       "stopped": "Phones, offices, court and tax computers",
       "kept": "911, snow plows, garbage trucks",
-      "lasted": "Offices reopened December 21 with limited service",
+      "lasted": "Offices reopened December 21 with limited service. On December 23 the county's services for new vehicles were still out",
       "cites": [
         "omaha-record",
         "omaha-wowt",
-        "omaha-1011"
+        "omaha-1011",
+        "omaha-ketv"
       ]
     },
     {
@@ -710,16 +799,42 @@
       ]
     },
     {
+      "date": "2026-12-08",
+      "when": "December 8, 2026",
+      "where": "Woolworths, Australia's biggest supermarket chain, and its stores in New Zealand",
+      "stopped": "Online shopping and the system that reorders stock. Food piled up in the warehouses while meat, fruit, vegetables and milk ran short in the stores",
+      "kept": "Every store stayed open. The warehouses went over to working by hand",
+      "lasted": "Some shelves were still empty two weeks later, though the company said supplies were moving again. Online shopping is not due back until 2027",
+      "cites": [
+        "tv-woolworths",
+        "tv-woolworths-online",
+        "nz-woolworths"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "when": "December 4, 2026",
-      "where": "State unemployment websites, at least 17 states",
+      "where": "State unemployment websites, in 17 states by the first count and nearer 40 by a later one",
       "stopped": "Online claims, in at least seven states",
       "kept": "Stopgap ways to file weekly claims, in Kansas and Maryland",
-      "lasted": "At least Kansas, Maryland and Texas were still affected on December 23",
+      "lasted": "On December 23 six states were still offline by one count. Kansas, Maryland and Texas were still affected",
       "cites": [
         "stateline-16",
         "ap-ui",
-        "kr-ui"
+        "kr-ui",
+        "tv-ui"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "when": "December 3, 2026",
+      "where": "Principal, which runs retirement accounts for employers",
+      "stopped": "Logins, changes to accounts, paper checks",
+      "kept": "The savings themselves, the company says",
+      "lasted": "11 days for logins and 12 for changes. The unsent checks took longer",
+      "cites": [
+        "principal-ij",
+        "principal-sa"
       ]
     },
     {
@@ -800,10 +915,11 @@
       "where": "Suisun City, California",
       "stopped": "911 routing, dispatch, records, payments",
       "kept": "911 calls, through the county's center",
-      "lasted": "All of City Hall was open again on September 22",
+      "lasted": "All of City Hall was open again on September 22. Its 911 dispatchers were still at the sheriff's office on November 25",
       "cites": [
         "suisun-kqed",
-        "suisun-govtech"
+        "suisun-govtech",
+        "tv-suisun"
       ]
     },
     {
@@ -812,12 +928,14 @@
       "where": "More than 100 water systems in 12 states",
       "stopped": "Remote control of pumps and valves; some pressure",
       "kept": "Water, with some plants run by hand and some boil notices",
-      "lasted": "No overall figure. A Georgia county's boil notice was over by August 5",
+      "lasted": "No overall figure. In part of Clayton County, Georgia service was back within hours and the boil notice ended the next day",
       "cites": [
         "nbc-water",
         "record-water",
         "cisa-water",
-        "bc-turntag"
+        "bc-turntag",
+        "cbs-water12",
+        "ccwa"
       ]
     },
     {
@@ -1007,6 +1125,22 @@
       "checked": "2026-12-24"
     },
     {
+      "id": "cgd-observador",
+      "publisher": "Observador, Portugal (in Portuguese)",
+      "title": "Caixa Geral de Depósitos's digital services are available again after the cyberattack",
+      "date": "2026-12-24",
+      "url": "https://observador.pt/2026/12/24/servicos-digitais-da-caixa-geral-de-depositos-ja-estao-novamente-disponiveis-depois-do-ciberataque/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "cgd-euronews",
+      "publisher": "Euronews (in Portuguese)",
+      "title": "CGD recovers its services in a month marked by cyberattacks in Portugal",
+      "date": "2026-12-24",
+      "url": "https://pt.euronews.com/2026/12/24/cgd-recupera-servicos-em-mes-marcado-por-ciberataques-em-portugal",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "kr-ui",
       "publisher": "Kansas Reflector",
       "title": "Some Kansans go without unemployment payments ahead of holidays as state recovers from data breach",
@@ -1055,6 +1189,22 @@
       "checked": "2026-12-24"
     },
     {
+      "id": "omaha-ketv",
+      "publisher": "KETV",
+      "title": "Omaha, Douglas County race to restore systems after ransomware attack and stolen data",
+      "date": "2026-12-23",
+      "url": "https://www.ketv.com/article/omaha-douglas-county-ransomware-attack-data-stolen/74786769",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-ui",
+      "publisher": "Bloomberg Television, in the TV News Archive",
+      "title": "Surveillance: six states still offline in the jobless claims count",
+      "date": "2026-12-23",
+      "url": "https://archive.org/details/BLOOMBERG_20261223_110000_Bloomberg_Surveillance/start/9147/end/9207",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "omaha-1011",
       "publisher": "10/11 NOW (WOWT)",
       "title": "Cyberattack on Omaha, Douglas County was ransomware, officials say",
@@ -1077,6 +1227,38 @@
       "date": "2026-12-22",
       "url": "https://status.advancedmd.com/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "tv-ecb",
+      "publisher": "France 24, in the TV News Archive",
+      "title": "The European Central Bank advises keeping cash at home",
+      "date": "2026-12-22",
+      "url": "https://archive.org/details/FRANCE24_20261222_110000/start/49/end/109",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "nz-woolworths",
+      "publisher": "1News, New Zealand",
+      "title": "Empty shelves linger at Woolworths as Christmas shopping rush begins",
+      "date": "2026-12-22",
+      "url": "https://www.1news.co.nz/2026/12/22/empty-shelves-linger-at-woolworths-as-christmas-shopping-rush-begins/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-caixa-22",
+      "publisher": "RTP, Portugal, in the TV News Archive",
+      "title": "Telejornal: the fifth day, and 2.5 million customers cut off",
+      "date": "2026-12-22",
+      "url": "https://archive.org/details/RTPI_20261222_195800_Telejornal/start/278/end/338",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-caixa-branch",
+      "publisher": "RTP, Portugal, in the TV News Archive",
+      "title": "Jornal da Tarde: the bank points customers to its branches",
+      "date": "2026-12-22",
+      "url": "https://archive.org/details/RTPI_20261222_125800_Jornal_da_Tarde/start/94/end/170",
+      "checked": "2026-12-24"
     },
     {
       "id": "omaha-wowt",
@@ -1116,6 +1298,14 @@
       "title": "New Hampshire hospital ends ambulance diversion 40 days into cyber outage",
       "date": "2026-12-21",
       "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/new-hampshire-hospital-ends-ambulance-diversion-40-days-into-cyber-outage/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-caixa-21",
+      "publisher": "RTP, Portugal, in the TV News Archive",
+      "title": "Portugal em Rede: first instability, then an attack, and trouble at the cash machines",
+      "date": "2026-12-21",
+      "url": "https://archive.org/details/RTPI_20261221_173000_Portugal_em_Rede/start/312/end/400",
       "checked": "2026-12-24"
     },
     {
@@ -1167,6 +1357,22 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "tv-households",
+      "publisher": "CNA, Singapore, in the TV News Archive",
+      "title": "New Zealand joins Britain and Canada in telling households to prepare",
+      "date": "2026-12-17",
+      "url": "https://archive.org/details/CNA_20261217_203000/start/1486/end/1560",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-beready",
+      "publisher": "CNA, Singapore, in the TV News Archive",
+      "title": "Britain's Be Ready campaign: three days of essentials, with cash",
+      "date": "2026-12-17",
+      "url": "https://archive.org/details/CNA_20261217_010000/start/708/end/768",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "omaha-record",
       "publisher": "The Record",
       "title": "Omaha and county offices closed after cyberattack",
@@ -1196,6 +1402,54 @@
       "title": "Michigan caregiver pay disrupted after accounting system goes offline",
       "date": "2026-12-16",
       "url": "https://www.yahoo.com/news/us/articles/michigan-caregiver-pay-disrupted-accounting-000359431.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "newsweek-checklist",
+      "publisher": "Newsweek, on Yahoo News",
+      "title": "Canada issues digital disruption checklist. Should Americans prepare?",
+      "date": "2026-12-16",
+      "url": "https://www.yahoo.com/news/world/articles/canada-issues-digital-disruption-checklist-151423200.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-woolworths",
+      "publisher": "CNA, Singapore, in the TV News Archive",
+      "title": "Every Woolworths store open, and short of stock",
+      "date": "2026-12-16",
+      "url": "https://archive.org/details/CNA_20261216_040000/start/1105/end/1200",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-woolworths-online",
+      "publisher": "CNA, Singapore, in the TV News Archive",
+      "title": "No online shopping at Woolworths until next year",
+      "date": "2026-12-16",
+      "url": "https://archive.org/details/CNA_20261216_120000/start/1331/end/1391",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "principal-ij",
+      "publisher": "Reuters, in Insurance Journal",
+      "title": "Principal Financial restores systems after nearly two-week cyber disruption",
+      "date": "2026-12-15",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/15/895965.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "principal-sa",
+      "publisher": "Stock Analysis",
+      "title": "Principal restores full 401(k) access after 12-day outage but warns of service delays",
+      "date": "2026-12-15",
+      "url": "https://stockanalysis.com/news/principal-restores-401k-access-after-outage/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "ca-checklist",
+      "publisher": "Canadian Centre for Cyber Security",
+      "title": "Digital disruption checklist",
+      "date": "2026-12-15",
+      "url": "https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist",
       "checked": "2026-12-24"
     },
     {
@@ -1287,6 +1541,22 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "faa-fox",
+      "publisher": "Fox Business",
+      "title": "FAA contractor confirms cause of nationwide ground stop",
+      "date": "2026-12-01",
+      "url": "https://www.foxbusiness.com/technology/faa-contractor-confirms-cause-nationwide-ground-stop",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-suisun",
+      "publisher": "NBC Bay Area, in the TV News Archive",
+      "title": "News at 5:30: Bay Area cities held to ransom",
+      "date": "2026-11-25",
+      "url": "https://archive.org/details/KNTV_20261126_013000_NBC_Bay_Area_News_at_530/start/721/end/781",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "faa-1113",
       "publisher": "Federal Aviation Administration",
       "title": "Nationwide ground stop: questions and answers",
@@ -1300,6 +1570,14 @@
       "title": "France blames Iran for a cyberattack that heated supermarket refrigerators",
       "date": "2026-11-09",
       "url": "https://www.opb.org/article/2026/11/09/france-blames-iran-for-a-cyberattack-that-heated-supermarket-refrigerators/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-freezers",
+      "publisher": "CBS Evening News, in the TV News Archive",
+      "title": "Supermarket freezers in 11 European countries turned up to 122 degrees",
+      "date": "2026-11-08",
+      "url": "https://archive.org/details/KPIX_20261109_013000_CBS_Evening_News/start/1091/end/1151",
       "checked": "2026-12-24"
     },
     {
@@ -1317,6 +1595,14 @@
       "date": "2026-10-30",
       "url": "https://www.kmvt.com/2026/10/30/jerome-school-district-reopens-after-cyberattack-closed-schools-two-days/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "tp-commissary",
+      "publisher": "Task & Purpose",
+      "title": "Pentagon investigates series of commissary freezer failures as possible cyberattack",
+      "date": "2026-10-29",
+      "url": "https://taskandpurpose.com/news/military-commissary-cyberattack-pentagon-investigation/",
+      "checked": "2026-12-24"
     },
     {
       "id": "hilltop-csd",
@@ -1399,6 +1685,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "cbs-water12",
+      "publisher": "CBS News",
+      "title": "At least 12 states report cyberattacks on water systems possibly linked to Iran-backed hackers, sources say",
+      "date": "2026-08-06",
+      "url": "https://www.cbsnews.com/news/more-states-water-systems-cyberattacks-iran-backed-hackers/",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "record-water",
       "publisher": "The Record",
       "title": "Cyberattacks on US water treatment",
@@ -1413,6 +1707,14 @@
       "date": "2026-07-30",
       "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/422e63c",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "ccwa",
+      "publisher": "Clayton County Water Authority",
+      "title": "Precautionary boil water advisory lifted for north end of Clayton County",
+      "date": "2026-07-28",
+      "url": "https://www.ccwa.us/Blog.aspx?IID=34",
+      "checked": "2026-12-24"
     },
     {
       "id": "eths-fox",
@@ -1652,6 +1954,14 @@
       "title": "Average U.S. retail gasoline price exceeds $3.00 for the first time since late 2014",
       "date": "2021-05-18",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=47996",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-panic",
+      "publisher": "CNN, in the TV News Archive",
+      "title": "New Day: panic buying makes the gas shortage worse",
+      "date": "2021-05-13",
+      "url": "https://archive.org/details/CNNW_20210513_095900_New_Day_With_John_Berman_and_Brianna_Keilar/start/687/end/747",
       "checked": "2026-12-24"
     },
     {

@@ -36,7 +36,7 @@ export function makeLocal({ esc, ext, longDate, monthYear }) {
     const list = sourceList(page), no = new Map(list.map((s, i) => [s.id, i + 1]));
     const ref = ids => {
       const l = [...new Set(ids || [])].filter(id => no.has(id)).sort((a, b) => no.get(a) - no.get(b));
-      return l.length ? `&#160;<span class="refs">${l.map(id => { const s = list[no.get(id) - 1]; return `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" title="${esc(s.publisher)}: ${esc(s.title)}" aria-label="Source ${no.get(id)}: ${esc(s.publisher)}">${no.get(id)}</a>`; }).join('<span aria-hidden="true">, </span>')}</span>` : '';
+      return l.length ? `&#160;<span class="refs${l.length > 6 ? ' many' : ''}">${l.map(id => { const s = list[no.get(id) - 1]; return `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" title="${esc(s.publisher)}: ${esc(s.title)}" aria-label="Source ${no.get(id)}: ${esc(s.publisher)}">${no.get(id)}</a>`; }).join('<span aria-hidden="true">, </span>')}</span>` : '';
     };
     const how = ids => {
       const l = (ids || []).map(id => D.actionById[id]).filter(Boolean);

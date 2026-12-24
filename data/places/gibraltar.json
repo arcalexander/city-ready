@@ -99,10 +99,11 @@
         "date": "2026-12-18",
         "when": "December 2026",
         "lead": "The state's unemployment website",
-        "text": "Unemployment websites were attacked in at least 17 states, and Michigan is on that list. Its agency says it saw some suspicious activity and added a second sign-in step, and that it was not among the states that had to close for days. People around Detroit still told a TV station that they could not get in or reach anyone by phone.",
+        "text": "Unemployment websites were attacked in 17 states by the first count and nearer 40 by a later one. Michigan is on the first list. Its agency says it saw some suspicious activity and added a second sign-in step, and that it was not among the states that had to close for days. People around Detroit still told a TV station that they could not get in or reach anyone by phone.",
         "cites": [
           "stateline-16",
-          "wdiv-uia"
+          "wdiv-uia",
+          "kr-ui"
         ]
       },
       {
@@ -490,6 +491,13 @@
           ]
         },
         {
+          "text": "Never walk or drive through water on a road: a foot of moving water can carry off a car. Stay out of a basement where water covers the outlets.",
+          "cites": [
+            "ready-floods",
+            "nws-flood-during"
+          ]
+        },
+        {
           "text": "Most homeowners insurance does not cover a flood. Flood insurance costs 10 percent less here because of the city's flood program.",
           "cites": [
             "gib-flood",
@@ -568,12 +576,20 @@
     {
       "id": "outage",
       "name": "Long outages in heat or cold",
-      "text": "In July 2026 some people around Detroit were without power for close to five days in the heat.",
+      "text": "In July 2026 some people around Detroit were without power for close to five days in the heat. The ice storm of February 2023 cut off more than 800,000 customers across Michigan, some for up to six days, and a fallen wire killed a volunteer firefighter. The county's 2026 hazard plan names winter storms among its new top concerns.",
       "do": [
         {
-          "text": "Decide where you would go to cool down or warm up, and leave before the house is unsafe. Never run a generator indoors or in a garage.",
+          "text": "Decide where you would go to cool down or warm up, and leave before the house is unsafe. Never run a generator indoors or in a garage, and never heat the house with a gas oven or a grill.",
           "cites": [
-            "cpsc-generator"
+            "cpsc-generator",
+            "nfpa-cooking-outage"
+          ]
+        },
+        {
+          "text": "Stay at least 35 feet from a fallen wire, and report it to DTE at 800-477-4747.",
+          "cites": [
+            "redcross-outage",
+            "dte"
           ]
         }
       ],
@@ -584,7 +600,62 @@
       ],
       "cites": [
         "mpsc-july",
-        "wdiv-seniors"
+        "wdiv-seniors",
+        "wayne-hmp",
+        "tv-ice-abc",
+        "tv-ice-cbs"
+      ]
+    },
+    {
+      "id": "smoke",
+      "name": "Wildfire smoke",
+      "text": "On July 17, 2026 smoke from far-off wildfires put Detroit's air in the hazardous range, the worst on the scale. That day it ranked worst of any city in the world.",
+      "do": [
+        {
+          "text": "Shut the windows, set the air conditioning to recirculate, and stay in one room with a filter that fits it. If you cannot keep the home cool that way, go somewhere that is.",
+          "cites": [
+            "epa-smoke-indoor"
+          ]
+        }
+      ],
+      "actions": [
+        "AR-01",
+        "AR-03"
+      ],
+      "cites": [
+        "tv-smoke-nbc",
+        "tv-smoke-cbs",
+        "airnow"
+      ]
+    },
+    {
+      "id": "leak",
+      "name": "Chemical leaks",
+      "text": "In September 2021 about 1,400 gallons of gasoline leaked into the sewers near a Ford plant in Flat Rock, a few miles away. The state and the county urged hundreds of families to leave because of the fumes. The county plan still counts hazardous materials as a steady concern.",
+      "do": [
+        {
+          "text": "If officials say leave, go at once. If they say stay in, shut and lock the windows and doors, turn off fans, air conditioning and the furnace, and wait in an inside room until they say it is over.",
+          "cites": [
+            "cdc-chemical",
+            "ready-chemical",
+            "osha-shelter-in-place"
+          ]
+        },
+        {
+          "text": "If you are outside, get away from it and move upwind.",
+          "cites": [
+            "cdc-chemical",
+            "ready-chemical"
+          ]
+        }
+      ],
+      "actions": [
+        "AR-08"
+      ],
+      "cites": [
+        "mdhhs-flatrock",
+        "tv-flatrock",
+        "wayne-hmp"
       ]
     },
     {
@@ -858,6 +929,14 @@
       "checked": "2026-12-24"
     },
     {
+      "id": "kr-ui",
+      "publisher": "Kansas Reflector",
+      "title": "Some Kansans go without unemployment payments ahead of holidays as state recovers from data breach",
+      "date": "2026-12-23",
+      "url": "https://kansasreflector.com/2026/12/23/some-kansans-go-without-unemployment-payments-ahead-of-holidays-as-state-recovers-from-data-breach/",
+      "checked": "2026-12-23"
+    },
+    {
       "id": "wdiv-uia",
       "publisher": "ClickOnDetroit (WDIV)",
       "title": "Why Metro Detroit residents are having trouble accessing Michigan unemployment benefits",
@@ -1008,6 +1087,22 @@
       "date": "2026-07-30",
       "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/422e63c",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "tv-smoke-cbs",
+      "publisher": "CBS Evening News, in the TV News Archive",
+      "title": "Detroit, the city with the worst air in the world that day",
+      "date": "2026-07-18",
+      "url": "https://archive.org/details/KPIX_20260718_093400_CBS_Evening_News/start/145/end/205",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-smoke-nbc",
+      "publisher": "NBC Nightly News, in the TV News Archive",
+      "title": "Chicago and Detroit in smoke, with readings in the hazardous range",
+      "date": "2026-07-17",
+      "url": "https://archive.org/details/KNTV_20260718_013000_NBC_Nightly_News_With_Tom_Llamas/start/223/end/283",
+      "checked": "2026-12-24"
     },
     {
       "id": "mpsc-july",
@@ -1186,6 +1281,22 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "tv-ice-cbs",
+      "publisher": "CBS Evening News, in the TV News Archive",
+      "title": "Michigan ice storm: up to six days without power",
+      "date": "2023-02-28",
+      "url": "https://archive.org/details/KPIX_20230301_023000_CBS_Evening_News_With_Norah_ODonnell/start/228/end/288",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-ice-abc",
+      "publisher": "ABC World News Tonight, in the TV News Archive",
+      "title": "More than 800,000 without power across Michigan",
+      "date": "2023-02-23",
+      "url": "https://archive.org/details/KGO_20230224_013000_ABC_World_News_Tonight_With_David_Muir/start/514/end/574",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "downriver-2023",
       "publisher": "Fox 2 Detroit",
       "title": "Metro Detroit police departments targeted in ransomware attacks",
@@ -1224,6 +1335,22 @@
       "date": "2022-09-21",
       "url": "https://www.cbsnews.com/detroit/news/officials-provide-update-on-cyberattack-that-shut-down-south-redford-schools",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "tv-flatrock",
+      "publisher": "Democracy Now!, on Link TV, in the TV News Archive",
+      "title": "Families urged to leave after gasoline leaks into sewers near a Detroit-area Ford plant",
+      "date": "2021-09-07",
+      "url": "https://archive.org/details/LINKTV_20210907_230000_Democracy_Now/start/756/end/820",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "mdhhs-flatrock",
+      "publisher": "Michigan Department of Health and Human Services",
+      "title": "MDHHS, Wayne County recommend evacuation for areas of Flat Rock due to hazardous fumes from gas leak",
+      "date": "2021-09-05",
+      "url": "https://www.michigan.gov/mdhhs/inside-mdhhs/newsroom/2021/09/05/mdhhs-wayne-county-recommend-evacuation-for-areas-of-flat-rock-due-to-hazardous-fumes-from-gas-leak",
+      "checked": "2026-12-24"
     },
     {
       "id": "eia-restart",

@@ -119,7 +119,8 @@
         "lead": "University of Colorado classes",
         "text": "A national attack took down Canvas, the class website, on all four campuses in the week of final exams. It was back by May 8.",
         "cites": [
-          "cpr-canvas"
+          "cpr-canvas",
+          "tv-canvas"
         ]
       },
       {
@@ -455,6 +456,12 @@
           "cites": [
             "bmfpd"
           ]
+        },
+        {
+          "text": "When the smoke comes from a fire far away, stay in. Shut the windows, set the air conditioning to recirculate, and use one room with a filter that fits it.",
+          "cites": [
+            "epa-smoke-indoor"
+          ]
         }
       ],
       "actions": [
@@ -500,6 +507,12 @@
           "cites": [
             "odm-psps"
           ]
+        },
+        {
+          "text": "Never run a generator indoors or in a garage, and never heat the house with a gas oven or a grill.",
+          "cites": [
+            "nfpa-cooking-outage"
+          ]
         }
       ],
       "actions": [
@@ -510,6 +523,28 @@
       "cites": [
         "gazette-wind",
         "odm-psps"
+      ]
+    },
+    {
+      "id": "winter",
+      "name": "Blizzards",
+      "text": "The city's own guide names them with fire and flood. On March 14, 2024 dozens of cars and trucks were stuck in the snow on Interstate 70 near Denver, some of them for 17 hours, and the mountains got up to three feet.",
+      "do": [
+        {
+          "text": "When heavy snow is coming, stay off the road. If the car gets stuck, stay in it, clear the snow from the exhaust pipe, and run the motor about 10 minutes an hour with a window open a little.",
+          "cites": [
+            "ready-winter",
+            "nws-winter-during"
+          ]
+        }
+      ],
+      "actions": [
+        "HC-26",
+        "PL-02"
+      ],
+      "cites": [
+        "city-guide",
+        "tv-i70"
       ]
     }
   ],
@@ -863,6 +898,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "tv-canvas",
+      "publisher": "CNN, in the TV News Archive",
+      "title": "Newsroom: a cyberattack on Canvas throws final exams into chaos",
+      "date": "2026-05-09",
+      "url": "https://archive.org/details/CNNW_20260509_180000_CNN_Newsroom_With_Fredricka_Whitfield/start/589/end/649",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "cpr-canvas",
       "publisher": "Colorado Public Radio",
       "title": "Canvas cyber outage hits Colorado universities in finals week",
@@ -965,6 +1008,14 @@
       "date": "2024-07-19",
       "url": "https://boulderreportinglab.org/2024/07/19/how-the-global-it-outage-is-impacting-boulder-city-services-and-hospitals/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "tv-i70",
+      "publisher": "ABC World News Tonight, in the TV News Archive",
+      "title": "Drivers stranded for 17 hours on Interstate 70 near Denver",
+      "date": "2024-03-14",
+      "url": "https://archive.org/details/KGO_20240314_223000_ABC_World_News_Tonight_With_David_Muir/start/140/end/200",
+      "checked": "2026-12-24"
     },
     {
       "id": "brl-evac",

@@ -50,9 +50,10 @@
     },
     {
       "lead": "Store tap water now.",
-      "text": "When the pressure falls, the city tells people to boil.",
+      "text": "When a main breaks or the pressure falls, the city tells people to boil.",
       "cites": [
-        "cbs-boil"
+        "cbs-boil",
+        "abc7-boil"
       ],
       "actions": [
         "U4-11",
@@ -86,11 +87,21 @@
         "date": "2026-12-18",
         "when": "November 26 to December 18, 2026",
         "lead": "The county courts",
-        "text": "Ransomware, by the clerk's account, took down e-filing, the public records portal and the staff's case system. The courts went to paper, and the clerk said hearings would go on as scheduled. The staff's case system came back first, on December 5 by the clerk's schedule. E-filing and the portal followed on December 18, and the clerk warned of delays of up to a week.",
+        "text": "Ransomware, by the clerk's account, took down e-filing, the public records portal and the staff's case system. The courts went to paper, and the clerk said hearings would go on as scheduled. The staff's case system came back first, on December 5 by the clerk's schedule. E-filing and the portal followed on December 18, though a search from outside still brought up an error for the Sun-Times. The clerk warned of delays of up to a week.",
         "cites": [
           "wttw-courts",
           "suntimes-courts",
-          "clerk-pdf"
+          "clerk-pdf",
+          "suntimes-watch"
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "when": "November and December 2026",
+        "lead": "Claims of stolen files",
+        "text": "One gang says it took records of medical research at the University of Chicago, and another says it got into Walgreens in November. UChicago Medicine says its systems were not disrupted and care went on. Walgreens did not answer the Sun-Times. We found no report that its pharmacies stopped.",
+        "cites": [
+          "suntimes-watch"
         ]
       },
       {
@@ -131,6 +142,15 @@
         "text": "It lasted about 90 minutes. For a time no calls were answered, then the center moved to a backup system. Some people were reported walking into police and fire stations for help. The city called it a telephone fault in its Motorola system and said it was not an attack.",
         "cites": [
           "nbc-911"
+        ]
+      },
+      {
+        "date": "2026-10-02",
+        "when": "Reported October 2, 2026",
+        "lead": "UIC's medical school",
+        "text": "Ransomware took some computers at the University of Illinois Chicago's College of Medicine offline for a time. All of them are back. The university says care at its hospital, UI Health, was not affected. The attackers got some data, and UIC says it will tell everyone affected.",
+        "cites": [
+          "uic-com"
         ]
       },
       {
@@ -269,12 +289,14 @@
         "name": "CTA, Metra and the airports",
         "expect": "slows",
         "line": "Vehicles move. Fare machines, screens and bags may not",
-        "attack": "We found no attack that stopped a CTA train or bus. When the Ventra fare system was due to be down for 12 hours of planned work on October 17 and 18, 2025, riders were told to ride free. At Seattle's airport in 2024 flights kept going while bags and screens failed for up to 18 days. In 2022 hackers took the O'Hare and Midway websites down for a few hours; flights were not affected.",
+        "attack": "We found no attack that stopped a CTA train or bus. When the Ventra fare system was due to be down for 12 hours of planned work on October 17 and 18, 2025, riders were told to ride free. At Seattle's airport in 2024 flights kept going while bags and screens failed for up to 18 days. In 2022 hackers took the O'Hare and Midway websites down for a few hours; flights were not affected. Flights can stop with no attack: on November 24, 2026 the radar that watches O'Hare's runways failed, flights bound there were held for about 25 minutes, and more than 350 ran late that day.",
         "you": "Carry a little cash and an offline map. When flying, use the airline's own app, print the boarding pass and carry your bag on.",
         "cites": [
           "cbs-ventra",
           "sea-archive",
-          "cbs-ohare"
+          "cbs-ohare",
+          "tv-ohare",
+          "tv-ohare-cnn"
         ]
       },
       {
@@ -361,7 +383,8 @@
             "lead": "Listen for a boil order.",
             "text": "They are often for one neighborhood, so listen for the street names.",
             "cites": [
-              "abc7-boil"
+              "abc7-boil",
+              "cbs-boil"
             ],
             "actions": [
               "U4-01"
@@ -436,10 +459,11 @@
       },
       {
         "lead": "The law.",
-        "text": "As of August 2026 Illinois had no rule that a water system must tell police or the public about a hack. A bill to add one was still being negotiated at the end of September.",
+        "text": "As of August 2026 Illinois had no rule that a water system must tell police or the public about a hack. A bill that would make water systems report one to the state, HB 3576, was still being negotiated at the end of September.",
         "cites": [
           "nbc-water-worse",
-          "bondbuyer"
+          "bondbuyer",
+          "hb3576"
         ]
       }
     ],
@@ -466,6 +490,12 @@
           "cites": [
             "sirens"
           ]
+        },
+        {
+          "text": "In a house or an apartment, go to the lowest floor, in a small inside room, under a stairwell or in a hallway with no windows. In a tall building use an inside stairwell, not the elevator.",
+          "cites": [
+            "spc-tornado-safety"
+          ]
         }
       ],
       "actions": [
@@ -482,9 +512,10 @@
       "text": "On July 27, 2026 up to three inches of rain fell, and by 4 p.m. the city had taken more than 500 calls about water in basements and streets.",
       "do": [
         {
-          "text": "Never step into a flooded basement while the power is on. Report it to 311.",
+          "text": "Never step into a flooded basement while the power is on, and never walk or drive through water on a street. Report it to 311.",
           "cites": [
-            "bc-storm"
+            "bc-storm",
+            "ready-floods"
           ]
         }
       ],
@@ -493,14 +524,50 @@
       ]
     },
     {
+      "id": "blizzard",
+      "name": "Blizzards",
+      "text": "The county's hazard plan gives blizzards its second-highest risk score, just behind flash floods. On the night of February 1, 2011 nearly a thousand cars were trapped by snow on Lake Shore Drive. Some people sat there for as long as 12 hours, until firefighters came on snowmobiles.",
+      "do": [
+        {
+          "text": "When heavy snow is coming, stay off the road. If the car gets stuck, stay in it, clear the snow from the exhaust pipe, and run the motor about 10 minutes an hour with a window open a little.",
+          "cites": [
+            "ready-winter",
+            "nws-winter-during"
+          ]
+        }
+      ],
+      "actions": [
+        "HC-26",
+        "PL-02"
+      ],
+      "cites": [
+        "cook-hmp",
+        "tv-blizzard",
+        "tv-blizzard-wbal"
+      ]
+    },
+    {
       "id": "heatcold",
       "name": "Heat and cold",
-      "text": "Both become dangerous in an apartment when the power or the boiler stops.",
+      "text": "In July 1995 a heat wave led to about 700 more deaths in the city than usual. Since 2006 the county plan counts 36 deaths from heat and 34 from cold. An apartment turns dangerous when the power or the boiler stops.",
       "do": [
         {
           "text": "Know one place you could go: a warming or cooling area, or a friend with power. 311 has the list for the day.",
           "cites": [
             "severe"
+          ]
+        },
+        {
+          "text": "In the heat, check on anyone who lives alone, cannot leave bed or lives on the top floor, and help them get to air conditioning. In 1995 they were among those most at risk. Call 911 for anyone who is confused or passes out, and cool them fast with cold water while you wait.",
+          "cites": [
+            "heat95-nejm",
+            "cdc-heat-signs"
+          ]
+        },
+        {
+          "text": "In the cold, never heat the home with a gas oven or a grill.",
+          "cites": [
+            "nfpa-cooking-outage"
           ]
         }
       ],
@@ -509,7 +576,32 @@
         "HC-02"
       ],
       "cites": [
-        "severe"
+        "severe",
+        "heat95-ajph",
+        "heat95-nejm",
+        "cook-hmp"
+      ]
+    },
+    {
+      "id": "smoke",
+      "name": "Wildfire smoke",
+      "text": "On July 17, 2026 smoke from far-off wildfires put the air here in the hazardous range, the worst on the scale. The mayor called it the worst air in the city's history.",
+      "do": [
+        {
+          "text": "Shut the windows, set the air conditioning to recirculate, and stay in one room with a filter that fits it. If you cannot keep the home cool that way, go somewhere that is.",
+          "cites": [
+            "epa-smoke-indoor"
+          ]
+        }
+      ],
+      "actions": [
+        "AR-01",
+        "AR-03"
+      ],
+      "cites": [
+        "tv-smoke-nbc",
+        "tv-smoke-cnn",
+        "airnow"
       ]
     },
     {
@@ -728,6 +820,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "suntimes-watch",
+      "publisher": "Chicago Sun-Times",
+      "title": "Hackers are holding Illinois institutions hostage. Here's why you should be worried.",
+      "date": "2026-12-18",
+      "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/17/ransomware-hackers-ari-redbord-allstate-walgreens-peter-stokes-bouquet-scattered-spider-university-chicago",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "npr-getcovered",
       "publisher": "Chicago Sun-Times, on NPR Illinois",
       "title": "More than 63,000 Get Covered Illinois customers affected in security breach",
@@ -749,6 +849,14 @@
       "title": "The untold story of Chicago's 911 system, and the funds spent to maintain it",
       "date": "2026-12-16",
       "url": "https://www.nbcchicago.com/news/local/the-untold-story-of-chicagos-9-1-1-dispatch-system/4030234/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "uic-com",
+      "publisher": "University of Illinois Chicago",
+      "title": "College of Medicine systems compromised (letter of October 2, 2026, updated)",
+      "date": "2026-12-16",
+      "url": "https://today.uic.edu/college-of-medicine-systems-compromised/",
       "checked": "2026-12-24"
     },
     {
@@ -848,6 +956,22 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "tv-ohare-cnn",
+      "publisher": "CNN, in the TV News Archive",
+      "title": "Headline Express: how long the O'Hare ground stop lasted",
+      "date": "2026-11-25",
+      "url": "https://archive.org/details/CNNW_20261125_100000_CNN_Headline_Express/start/135/end/195",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-ohare",
+      "publisher": "NBC Nightly News, in the TV News Archive",
+      "title": "Ground stop at O'Hare after a surface radar outage",
+      "date": "2026-11-24",
+      "url": "https://archive.org/details/KNTV_20261125_023000_NBC_Nightly_News_With_Tom_Llamas/start/192/end/252",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "abc7-boil",
       "publisher": "ABC7 Chicago",
       "title": "Water main break floods Newland Avenue, prompts boil advisory",
@@ -910,6 +1034,22 @@
       "date": "2026-07-27",
       "url": "https://blockclubchicago.org/2026/07/27/flooded-basements-downed-trees-again-plague-chicago-after-heavy-storms-monday/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "tv-smoke-cnn",
+      "publisher": "CNN, in the TV News Archive",
+      "title": "The mayor calls it the worst air in the city's history",
+      "date": "2026-07-18",
+      "url": "https://archive.org/details/CNNW_20260718_100000_CNN_This_Morning_Weekend/start/367/end/427",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-smoke-nbc",
+      "publisher": "NBC Nightly News, in the TV News Archive",
+      "title": "Chicago and Detroit in smoke, with readings in the hazardous range",
+      "date": "2026-07-17",
+      "url": "https://archive.org/details/KNTV_20260718_013000_NBC_Nightly_News_With_Tom_Llamas/start/223/end/283",
+      "checked": "2026-12-24"
     },
     {
       "id": "eths-fox",
@@ -1144,11 +1284,43 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "tv-blizzard-wbal",
+      "publisher": "WBAL, Baltimore, in the TV News Archive",
+      "title": "11 News at 11: trapped for as many as 12 hours, until firefighters came on snowmobiles",
+      "date": "2011-02-02",
+      "url": "https://archive.org/details/WBAL_20110203_040000_11_News_at_11/start/939/end/999",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "tv-blizzard",
+      "publisher": "ABC World News, on WMAR, in the TV News Archive",
+      "title": "Nearly a thousand cars stuck on Lake Shore Drive",
+      "date": "2011-02-02",
+      "url": "https://archive.org/details/WMAR_20110202_233000_ABC_World_News_With_Diane_Sawyer/start/140/end/200",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "cbd-plan",
       "publisher": "City of Chicago",
       "title": "Central Business District Evacuation Plan",
       "date": "2007-05",
       "url": "https://webapps1.chicago.gov/ChicagoAlertWeb/resources/pdf/CBD_Evac_Plan_final_30-5-07.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "heat95-ajph",
+      "publisher": "American Journal of Public Health, summary on PubMed",
+      "title": "Mortality in Chicago attributed to the July 1995 heat wave",
+      "date": "1997-09",
+      "url": "https://doi.org/10.2105/ajph.87.9.1515",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "heat95-nejm",
+      "publisher": "New England Journal of Medicine, summary on PubMed",
+      "title": "Heat-related deaths during the July 1995 heat wave in Chicago",
+      "date": "1996-07-11",
+      "url": "https://doi.org/10.1056/NEJM199607113350203",
       "checked": "2026-12-24"
     },
     {
@@ -1237,6 +1409,14 @@
       "title": "Cyber attack suspected in Erie County 911 failure Sunday night",
       "date": "",
       "url": "https://www.erienewsnow.com/story/47547602/cyber-attack-suspected-in-erie-county-911-failure-sunday-night",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "hb3576",
+      "publisher": "BillTrack50",
+      "title": "Illinois HB 3576, water utility cybersecurity",
+      "date": "",
+      "url": "https://www.billtrack50.com/billdetail/1824946",
       "checked": "2026-12-24"
     }
   ]

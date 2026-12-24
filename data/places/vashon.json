@@ -443,7 +443,7 @@
       "text": "VashonBePrepared says a big quake on any of three faults could send one here. From the Seattle and Tacoma faults the waves would come almost at once. From the one off the coast they would take a few hours and could be 9 to 16 feet high.",
       "do": [
         {
-          "text": "Near the water, the shaking is your warning, so do not wait for an alert. If it is strong and lasts 20 seconds or more, hold on until it stops, then walk uphill and inland at once. Leave the car.",
+          "text": "Near the water, the shaking is your warning, so do not wait for an alert. If it is strong and lasts 20 seconds or more, hold on until it stops, then walk uphill and inland at once. Leave the car. If you cannot get uphill in time, climb as high as you can in a building.",
           "cites": [
             "vbp-tsunami",
             "dnr-tsunami"
@@ -492,18 +492,51 @@
     },
     {
       "id": "tides",
-      "name": "High tides and slides",
-      "text": "King tides, which run higher than normal, are expected through January 2027. The fire district also rates landslides among its highest risks.",
+      "name": "King tides",
+      "text": "These are the highest tides of the year. On November 28, 2026 water covered both lanes of Quartermaster Drive near Portage, and the county closed the road for days. The next ones run from December 24 to 30, a little higher than November's, with a peak of about 13 feet at 7:22 a.m. on December 26. More come January 22 to 27 and February 21 to 24. Expect more than the tables say: in November the water at Seattle's gauge ran as much as 2.5 feet above the predictions, and a storm can push it higher still. Among the most exposed spots are Dolphin Point, Portage, Luana Beach, Shores Acres, Piner Point, Manzanita, Magnolia Beach and Paradise Cove.",
       "do": [
         {
-          "text": "Free sand and bags are at 10019 SW Bank Road, day and night. You fill your own, so bring a shovel.",
+          "text": "Do not walk or drive through water on the road, and stay off seawalls while the tide is high. If you live by the shore, move what you value up high and know your way out. To report a flooded road call 206-477-8100, day or night.",
           "cites": [
+            "beach-tides",
+            "ready-floods"
+          ]
+        },
+        {
+          "text": "Free sand and bags are at 10019 SW Bank Road, day and night, up to 25 bags a vehicle. You fill your own, so bring a shovel.",
+          "cites": [
+            "vov",
+            "beach-tides"
+          ]
+        }
+      ],
+      "cites": [
+        "beach-tides",
+        "spu-tides"
+      ]
+    },
+    {
+      "id": "slides",
+      "name": "Landslides",
+      "text": "VashonBePrepared says the island has more slide-prone ground than any other community in King County. The fire district rates the risk high: parts of the shore slide every year, and on some slopes 10 to 45 homes could be damaged or destroyed. In January 2021, after heavy rain, one slide blocked Vashon Highway at the north end and another damaged five homes in the Bunker Trail neighborhood. An earthquake can start them too.",
+      "do": [
+        {
+          "text": "If you hear wood crack, boulders knock or a rumble that grows, leave at once if it is safe to. If the slide is already hitting the house, do not run out: go to the highest floor or climb on a counter until it passes. More than one can come.",
+          "cites": [
+            "usgs-slides"
+          ]
+        },
+        {
+          "text": "Know the signs: cracks in the ground or the road, trees or poles that lean, new springs, soil pulling away from the foundation, a broken pipe. If you see one, call the fire district at 206-463-2405 or the sheriff's office at 206-463-3618. If anyone is in danger, call 911.",
+          "cites": [
+            "vbp-slides",
+            "vifr",
             "vov"
           ]
         }
       ],
       "cites": [
-        "vov",
+        "vbp-slides",
         "annex"
       ]
     },
@@ -526,6 +559,57 @@
       ],
       "cites": [
         "annex"
+      ]
+    },
+    {
+      "id": "smoke",
+      "name": "Wildfire smoke",
+      "text": "VashonBePrepared lists it among the island's hazards. In October 2022 smoke reached every air monitor in King, Kitsap and Pierce counties, the three around the island, on 19 days.",
+      "do": [
+        {
+          "text": "Shut the windows, set the air conditioning to recirculate, and stay in one room with a filter that fits it. If you cannot keep the home cool that way, go somewhere that is.",
+          "cites": [
+            "epa-smoke-indoor"
+          ]
+        }
+      ],
+      "actions": [
+        "AR-01",
+        "AR-03"
+      ],
+      "cites": [
+        "vbp-winter",
+        "smoke-pscaa"
+      ]
+    },
+    {
+      "id": "heat",
+      "name": "Extreme heat",
+      "text": "In June 2021 a heat dome brought three days well over 100 degrees, and VashonBePrepared says most houses have no air conditioning. A study of King County found that ambulance crews get 8 percent more basic calls and 14 percent more of the most serious ones on a day of extreme heat.",
+      "do": [
+        {
+          "text": "A fan is not enough: above 90 degrees indoors it can make you hotter. Find out now which buildings on the island have air conditioning, and go to one.",
+          "cites": [
+            "cdc-heat",
+            "redcross-heat",
+            "vbp-heat"
+          ]
+        },
+        {
+          "text": "Call 911 for anyone who is confused, slurs their words or passes out in the heat, and cool them fast with cold water while you wait. Check on people who live alone.",
+          "cites": [
+            "cdc-heat-signs",
+            "nws-heat"
+          ]
+        }
+      ],
+      "actions": [
+        "HC-02",
+        "HC-07"
+      ],
+      "cites": [
+        "vbp-heat",
+        "heat-ems"
       ]
     }
   ],
@@ -592,6 +676,13 @@
           "cites": [
             "wsf-plan",
             "vov"
+          ]
+        },
+        {
+          "lead": "At very low tides:",
+          "text": "the ramps are steep. The state tells trucks with less than 14 inches of clearance to stay off the car ferries at listed hours, which fall between 9 p.m. and 2 a.m. from December 24 to 28, 2026. Low motor homes and anything towing a trailer should wait for a higher tide too.",
+          "cites": [
+            "wsf-tides"
           ]
         },
         {
@@ -798,6 +889,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "beach-tides",
+      "publisher": "Vashon-Maury Island Beachcomber",
+      "title": "This problem is not going to go away: king tides flood Vashon",
+      "date": "2026-11-30",
+      "url": "https://www.vashonbeachcomber.com/2026/11/30/this-problem-is-not-going-to-go-away-king-tides-flood-vashon/",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "kcscript-kiro",
       "publisher": "KIRO 7",
       "title": "King County eyes Monday reopening of court filing portal after cyberthreat warning",
@@ -812,6 +911,14 @@
       "date": "2026-11-20",
       "url": "https://www.uwmedicine.org/locations/harborview-medical-center",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "spu-tides",
+      "publisher": "Seattle Public Utilities",
+      "title": "2026-27 highest predicted winter tides",
+      "date": "2026-11-09",
+      "url": "https://atyourservice.seattle.gov/2026/11/09/2026-27-highest-predicted-winter-tides/",
+      "checked": "2026-12-24"
     },
     {
       "id": "beach-oct5",
@@ -1046,6 +1153,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "heat-ems",
+      "publisher": "Environmental Health, summary on PubMed",
+      "title": "Impacts of extreme heat on emergency medical service calls in King County, Washington, 2007-2012: relative risk and time series analyses of basic and advanced life support",
+      "date": "2016-01-28",
+      "url": "https://doi.org/10.1186/s12940-016-0109-0",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "vbp-home",
       "publisher": "VashonBePrepared",
       "title": "Home page and partner list",
@@ -1171,6 +1286,46 @@
       "title": "Tsunamis",
       "date": "",
       "url": "https://vashonbeprepared.org/hazard/tsunamis/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "smoke-pscaa",
+      "publisher": "Puget Sound Clean Air Agency",
+      "title": "2022 data summary",
+      "date": "",
+      "url": "https://pscleanair.gov/681/2022-Data-Summary",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vbp-slides",
+      "publisher": "VashonBePrepared",
+      "title": "Landslides",
+      "date": "",
+      "url": "https://vashonbeprepared.org/hazard/landslides/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "vbp-heat",
+      "publisher": "VashonBePrepared",
+      "title": "Heat",
+      "date": "",
+      "url": "https://vashonbeprepared.org/hazard/heat/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "wsf-tides",
+      "publisher": "Washington State Ferries",
+      "title": "Tidal cancellations and travel restrictions",
+      "date": "",
+      "url": "https://wsdot.wa.gov/travel/washington-state-ferries/schedules/tidal-cancellations-and-travel-restrictions",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "usgs-slides",
+      "publisher": "USGS",
+      "title": "What are the signs of landslide development? What do I do if a landslide occurs?",
+      "date": "",
+      "url": "https://usgs.gov/programs/landslide-hazards/what-are-signs-landslide-development-what-do-i-do-if-a-landslide-occurs",
       "checked": "2026-12-24"
     }
   ]
