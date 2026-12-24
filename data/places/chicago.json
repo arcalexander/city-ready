@@ -170,7 +170,7 @@
         "expect": "slows",
         "line": "On November 24, 2026 its phones were down for about 90 minutes",
         "runs": "The city's Office of Emergency Management and Communications (OEMC) answers every 911 call in Chicago. It moved to new dispatch software on December 8, 2026 and kept the old system plugged in as a backup.",
-        "attack": "Elsewhere, attacks have pushed dispatchers onto pen and paper or sent calls to a neighboring center. Chicago's new software had trouble in its first days with no attack reported. Dispatchers told reporters that it froze and crashed and that a step of two seconds now took ten or more, and one passed on a caller's report of 20 or 30 rings. The city says dispatch has not been interrupted.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper or sent calls to another center. Chicago's new software had trouble in its first days with no attack reported. Dispatchers told reporters that it froze and crashed and that a step of two seconds now took ten or more, and one passed on a caller's report of 20 or 30 rings. The city says dispatch has not been interrupted.",
         "you": "Call 911 and stay on the line, even if it rings for a long time. If it will not connect, try another phone, then go to the nearest firehouse or police district station. We found no sign that Chicago's 911 takes texts, so do not count on one.",
         "cites": [
           "nbc-911",
@@ -179,7 +179,9 @@
           "fox-cad",
           "abc7-cad",
           "nbc-30",
-          "911gov"
+          "911gov",
+          "vtdigger",
+          "suisun-kqed"
         ]
       },
       {
@@ -275,7 +277,7 @@
         "id": "offices",
         "name": "City, county and courts",
         "expect": "stops",
-        "line": "The county courts ran on paper for about three weeks",
+        "line": "The county courts took filings only on paper for about three weeks",
         "attack": "Online filing, records and payments stop. Counters stay open, with longer lines.",
         "you": "Go to your hearing. File in person or by certified mail. Keep stamped copies.",
         "cites": [
@@ -409,7 +411,7 @@
       },
       {
         "lead": "The county.",
-        "text": "Cook County's 2024 hazard plan gives cyberattack about a page and a half. It says the chance of another is high and describes no response. In the plan's own survey, 52 percent of residents named cyberattack among the hazards they were least confident their local government could handle, second only to terrorism.",
+        "text": "Cook County's 2024 hazard plan gives cyberattack about two pages, and one line in them still says Idaho. It calls the chance of another high and does not say what the county would do. In the plan's own survey, 52 percent of the people who answered named cyberattack among the hazards they were least confident their local government could handle, second only to terrorism.",
         "cites": [
           "cook-hmp"
         ]
@@ -785,6 +787,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "vtdigger",
+      "publisher": "VTDigger",
+      "title": "Emergency responders turn to pen and paper during cyberthreat-related outage of key software",
+      "date": "2026-12-04",
+      "url": "https://vtdigger.org/2026/12/04/emergency-responders-turn-to-pen-and-paper-during-cyberthreat-related-outage-of-key-software/",
+      "checked": "2026-12-23"
+    },
+    {
       "id": "wttw-courts",
       "publisher": "WTTW",
       "title": "Cyberattack impacting Cook County court system was 'ransomware issue,' clerk says",
@@ -862,6 +872,14 @@
       "title": "Government admits water system cyberattacks were worse than first reported",
       "date": "2026-08-26",
       "url": "https://www.nbcchicago.com/investigations/government-admits-water-system-cyberattacks-were-worse-than-first-reported/3980961/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "suisun-kqed",
+      "publisher": "KQED",
+      "title": "Suisun City declares state of emergency after cyberattack",
+      "date": "2026-08-10",
+      "url": "https://www.kqed.org/news/12094482/suisun-city-declares-state-of-emergency-after-cyberattack",
       "checked": "2026-12-23"
     },
     {

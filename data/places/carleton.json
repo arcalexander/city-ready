@@ -148,7 +148,7 @@
         "date": "2024-08-27",
         "when": "May and August 2024",
         "lead": "Two Michigan hospital groups",
-        "text": "Ascension lost records, its patient portal and some phones from May 8. By the third day ambulances were mostly avoiding its emergency rooms around Detroit. In August McLaren, which runs 13 hospitals, went to paper charts, and its systems were back about three weeks later.",
+        "text": "Ascension lost records, its patient portal and some phones from May 8. By the third day, an ambulance worker said, crews were mostly avoiding its emergency rooms around Detroit. In August McLaren, which runs 13 hospitals, went to paper charts, and its systems were back about three weeks later.",
         "cites": [
           "ascension-mp",
           "mclaren"
@@ -172,7 +172,7 @@
         "expect": "slows",
         "line": "The county answers it in Monroe, and it has other numbers",
         "runs": "Monroe County Central Dispatch, which also handles calls for the village police. The township has a volunteer fire department, and outside the village the police are the sheriff and the State Police.",
-        "attack": "Elsewhere, attacks have put dispatchers on pen and paper or sent calls to another center. Here the phones have failed with no attack reported: across the state in January 2023, and on the ordinary line twice since.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper or sent calls to another center. Here the phones have failed with no attack reported: across the state in January 2023, and on the ordinary line twice since.",
         "backup": "Text to 911, and the numbers the county has given out before: 734-457-6795 in 2026 and 734-241-2727 in 2024.",
         "you": "Call 911. If nobody answers, text it, then dial 734-243-7070, then 734-457-6795. If no phone works, go to the village police at 1143 Monroe Street. The office is open weekdays from 7 a.m. to 3:30 p.m., and closes for lunch from noon to 12:30.",
         "cites": [
@@ -181,7 +181,9 @@
           "monroe-line-2026",
           "monroe-line-2024",
           "mlive-911",
-          "911gov"
+          "911gov",
+          "vtdigger",
+          "suisun-kqed"
         ]
       },
       {
@@ -832,6 +834,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "vtdigger",
+      "publisher": "VTDigger",
+      "title": "Emergency responders turn to pen and paper during cyberthreat-related outage of key software",
+      "date": "2026-12-04",
+      "url": "https://vtdigger.org/2026/12/04/emergency-responders-turn-to-pen-and-paper-during-cyberthreat-related-outage-of-key-software/",
+      "checked": "2026-12-23"
+    },
+    {
       "id": "fermi-false",
       "publisher": "CBS Detroit",
       "title": "Accidental Fermi 2 alert in Monroe County",
@@ -885,6 +895,14 @@
       "title": "Designated trauma facilities",
       "date": "2026-09-01",
       "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Trauma/Designation/Designation-List/List-of-Designated-Trauma-Facilities-9126.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "suisun-kqed",
+      "publisher": "KQED",
+      "title": "Suisun City declares state of emergency after cyberattack",
+      "date": "2026-08-10",
+      "url": "https://www.kqed.org/news/12094482/suisun-city-declares-state-of-emergency-after-cyberattack",
       "checked": "2026-12-23"
     },
     {

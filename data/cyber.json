@@ -231,7 +231,7 @@
       "name": "City hall and the courts",
       "expect": "stops",
       "line": "Down for days to weeks. Urgent work goes on by hand",
-      "attack": "Omaha and Douglas County, Nebraska were hit with ransomware on December 13, 2026. Offices closed for about a week, police booked people on paper, and data was stolen. Cook County, Illinois ran its courts on paper for about three weeks from late November. On December 18, unemployment websites were down in at least seven states.",
+      "attack": "Omaha and Douglas County, Nebraska were hit with ransomware on December 13, 2026. Offices closed for about a week, police booked people on paper, and data was stolen. Cook County, Illinois took court filings only on paper for about three weeks from late November. On December 18, unemployment websites were down in at least seven states.",
       "backup": "Paper, counters and the mail. In Omaha urgent hearings went first, and the snow plows and garbage trucks were not affected.",
       "you": "Treat every deadline as real until the office says otherwise. Go in person or mail a check, and keep every receipt.",
       "cites": [
@@ -437,7 +437,7 @@
     },
     {
       "lead": "They may not tell you.",
-      "text": "Minot's city manager chose not to at the time, and people there heard more than two weeks later. Illinois has no rule that a water system must report a hack to police or the public.",
+      "text": "Minot's city manager chose not to at the time, and people there heard more than two weeks later. As of August 2026 Illinois had no rule that a water system must report a hack to police or the public.",
       "cites": [
         "minot",
         "nbc-water"
@@ -810,7 +810,7 @@
     {
       "date": "2025-11-10",
       "when": "November 2025",
-      "where": "CodeRED emergency alerts, a dozen or more states",
+      "where": "CodeRED emergency alerts, more than a dozen states",
       "stopped": "Towns' own text and phone warnings",
       "kept": "National alerts on phones, radio and TV",
       "lasted": "The old system never came back",

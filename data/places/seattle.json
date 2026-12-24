@@ -178,14 +178,16 @@
         "expect": "slows",
         "line": "If the call fails, you can text 911 or dial ten digits",
         "runs": "Seattle's own dispatchers take calls in the city. The sheriff's center takes them for unincorporated King County, Metro buses and Sound Transit.",
-        "attack": "The city's analysis says most hospitals, fire stations, ambulance services and 911 centers have generators or batteries, which help in a power cut but not against every kind of attack. It says ambulance services have radio networks of their own. Elsewhere, attacks have put dispatchers on pen and paper or sent calls to a neighboring center.",
+        "attack": "The city's analysis says most hospitals, fire stations, ambulance services and 911 centers have generators or batteries, which help in a power cut but not against every kind of attack. It says ambulance services have radio networks of their own. Elsewhere, attacks and threats have put dispatchers on pen and paper or sent calls to another center.",
         "backup": "Text to 911 works across King County. It takes text only, in English, with no pictures.",
         "you": "Call 911. If it will not connect, text 911 with your address, the city and what you need. Then try 206-583-2111. A cell phone with no plan can still call 911 while it has a charge. If nothing works, go to the nearest fire station.",
         "cites": [
           "kc911-local",
           "kc911-modern",
           "shiva-cyber",
-          "nola-911"
+          "nola-911",
+          "vtdigger",
+          "suisun-kqed"
         ]
       },
       {
@@ -759,6 +761,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "vtdigger",
+      "publisher": "VTDigger",
+      "title": "Emergency responders turn to pen and paper during cyberthreat-related outage of key software",
+      "date": "2026-12-04",
+      "url": "https://vtdigger.org/2026/12/04/emergency-responders-turn-to-pen-and-paper-during-cyberthreat-related-outage-of-key-software/",
+      "checked": "2026-12-23"
+    },
+    {
       "id": "gtg-dysr",
       "publisher": "DysruptionHub",
       "title": "Washington State Department of Transportation, November 2026",
@@ -828,6 +838,14 @@
       "title": "Hilltop Bank customers report unexpected charges after cyber breach",
       "date": "2026-09-30",
       "url": "https://cowboystatedaily.com/2026/09/30/hilltop-bank-customers-report-unexpected-charges-after-cyber-breach/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "suisun-kqed",
+      "publisher": "KQED",
+      "title": "Suisun City declares state of emergency after cyberattack",
+      "date": "2026-08-10",
+      "url": "https://www.kqed.org/news/12094482/suisun-city-declares-state-of-emergency-after-cyberattack",
       "checked": "2026-12-23"
     },
     {

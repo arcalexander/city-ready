@@ -136,7 +136,7 @@
         "date": "2024-08-27",
         "when": "May and August 2024",
         "lead": "Two Michigan hospital groups",
-        "text": "Ascension lost records, its patient portal and some phones from May 8. By the third day ambulances were mostly avoiding its emergency rooms around Detroit. In August McLaren, which runs 13 hospitals, went to paper charts, and its systems were back about three weeks later.",
+        "text": "Ascension lost records, its patient portal and some phones from May 8. By the third day, an ambulance worker said, crews were mostly avoiding its emergency rooms around Detroit. In August McLaren, which runs 13 hospitals, went to paper charts, and its systems were back about three weeks later.",
         "cites": [
           "ascension-mp",
           "mclaren"
@@ -178,7 +178,7 @@
         "expect": "slows",
         "line": "The city runs its own desk, and you can dial it directly",
         "runs": "The Gibraltar Police Department, at 29450 Munro. When Brownstown, Trenton and Woodhaven moved to a shared center on April 20, 2026, Gibraltar was not part of it.",
-        "attack": "Elsewhere, attacks have put dispatchers on pen and paper or sent calls to another center. Here the phone network has failed twice since 2023 with no attack reported.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper or sent calls to another center. Here the phone network has failed twice since 2023 with no attack reported.",
         "backup": "The desk's ordinary line, and text to 911.",
         "you": "Call 911. If nobody answers, text it, then dial 734-676-1022. If no phone works, go to the police station at 29450 Munro.",
         "cites": [
@@ -187,7 +187,9 @@
           "dma",
           "cbs-911",
           "mlive-911",
-          "911gov"
+          "911gov",
+          "vtdigger",
+          "suisun-kqed"
         ]
       },
       {
@@ -419,7 +421,7 @@
       },
       {
         "lead": "The county.",
-        "text": "Wayne County's 2026 hazard plan puts cyberattack in its top group, level with winter storms. Its one action is to assess the risk, and it says nothing about what residents would be told. It also pays an outside firm to watch its network around the clock.",
+        "text": "Wayne County's 2026 hazard plan calls cyberattack a critical risk, but its planners ranked it 7th of 10 hazards. The one action aimed at it is an assessment, with nothing on what residents would be told. It also pays an outside firm to watch its network around the clock.",
         "cites": [
           "wayne-hmp",
           "wayne-packet"
@@ -821,6 +823,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "vtdigger",
+      "publisher": "VTDigger",
+      "title": "Emergency responders turn to pen and paper during cyberthreat-related outage of key software",
+      "date": "2026-12-04",
+      "url": "https://vtdigger.org/2026/12/04/emergency-responders-turn-to-pen-and-paper-during-cyberthreat-related-outage-of-key-software/",
+      "checked": "2026-12-23"
+    },
+    {
       "id": "lead",
       "publisher": "Michigan Public",
       "title": "Another SE Michigan community has elevated lead levels in water samples",
@@ -882,6 +892,14 @@
       "title": "Designated trauma facilities",
       "date": "2026-09-01",
       "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Trauma/Designation/Designation-List/List-of-Designated-Trauma-Facilities-9126.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "suisun-kqed",
+      "publisher": "KQED",
+      "title": "Suisun City declares state of emergency after cyberattack",
+      "date": "2026-08-10",
+      "url": "https://www.kqed.org/news/12094482/suisun-city-declares-state-of-emergency-after-cyberattack",
       "checked": "2026-12-23"
     },
     {

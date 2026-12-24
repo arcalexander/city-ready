@@ -130,14 +130,16 @@
         "expect": "slows",
         "line": "Your call is answered off the island. The crew that comes is here",
         "runs": "The county sheriff's center takes the call. Vashon Island Fire & Rescue sends help from Station 55 in town.",
-        "attack": "Elsewhere, attacks have put dispatchers on pen and paper or sent calls to another center. If the phone lines or cell towers go too, the call may not leave the island.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper or sent calls to another center. If the phone lines or cell towers go too, the call may not leave the island.",
         "backup": "The fire district's emergency center has a ham radio station. In a major cell outage it is staffed around the clock and passes urgent messages to the fire crews.",
         "you": "Call 911, then text it, then dial 206-296-3311. If no phone works, go to Station 55 at 10020 SW Bank Road, or to a neighbor with a ham radio.",
         "cites": [
           "kc911-local",
           "kc911-modern",
           "vifr",
-          "loop-ham"
+          "loop-ham",
+          "vtdigger",
+          "suisun-kqed"
         ]
       },
       {
@@ -726,6 +728,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "vtdigger",
+      "publisher": "VTDigger",
+      "title": "Emergency responders turn to pen and paper during cyberthreat-related outage of key software",
+      "date": "2026-12-04",
+      "url": "https://vtdigger.org/2026/12/04/emergency-responders-turn-to-pen-and-paper-during-cyberthreat-related-outage-of-key-software/",
+      "checked": "2026-12-23"
+    },
+    {
       "id": "kcscript-publicola",
       "publisher": "PubliCola",
       "title": "County and city records systems remain down",
@@ -779,6 +789,14 @@
       "title": "Government admits water system cyberattacks were worse than first reported",
       "date": "2026-08-26",
       "url": "https://www.nbcchicago.com/investigations/government-admits-water-system-cyberattacks-were-worse-than-first-reported/3980961/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "suisun-kqed",
+      "publisher": "KQED",
+      "title": "Suisun City declares state of emergency after cyberattack",
+      "date": "2026-08-10",
+      "url": "https://www.kqed.org/news/12094482/suisun-city-declares-state-of-emergency-after-cyberattack",
       "checked": "2026-12-23"
     },
     {

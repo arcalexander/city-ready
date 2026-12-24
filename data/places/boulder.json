@@ -136,7 +136,7 @@
         "expect": "slows",
         "line": "Kept working in July 2024. In the mountains, a power cut can end it",
         "runs": "Four 911 centers cover Boulder County. The City of Boulder and the sheriff each run one, and all four use dispatch software from the same company.",
-        "attack": "Dispatchers would fall back to paper and radio, as other centers have. If the shared software failed, all four centers could have the same problem on the same day.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper or sent calls to another center. If the shared software failed, all four centers could have the same problem on the same day.",
         "backup": "All four centers take texts to 911, and a text can get through where a call will not. You still need a cell signal, and Gold Hill has almost none. West of town the phone company's backup batteries are old: in Gold Hill they last seconds once the power is off, and Jamestown and Allenspark report the same kind of trouble. In a power cut those towns can lose 911 entirely. In December 2025 some mountain residents went days without power or reliable phones.",
         "you": "Call. If that fails, text 911 with your exact address first, since it is not sent for you. Then try 303-441-3333 in the city or 303-441-4444 for the sheriff. In the mountains, know which neighbor has a generator or a satellite phone.",
         "cites": [
@@ -144,7 +144,9 @@
           "county-text911",
           "sun-911",
           "city-dispatch",
-          "brl-psps"
+          "brl-psps",
+          "vtdigger",
+          "suisun-kqed"
         ]
       },
       {
@@ -153,7 +155,7 @@
         "expect": "runs",
         "line": "Two plants, two sources. Neither was affected in July 2024",
         "runs": "The city. The Betasso plant treats mountain water, about two-thirds of the supply. The Boulder Reservoir plant treats the rest.",
-        "attack": "An attacker inside the controls could change settings or stop pumps, as happened at two tiny Colorado systems in August 2026.",
+        "attack": "Attackers got into the controls of two tiny Colorado systems in August 2026. They changed settings and pump cycles and switched off alarms. The governor's office said that, as far as it knew, the treatment and the water were not affected.",
         "backup": "Two plants with two sources, so trouble at one need not stop both. The city has not said in public how long it can run by hand.",
         "you": "Store water. If a boil notice comes, boil for three minutes here, not one: water boils cooler at this height. If you are on a private well, your pump stops when the power does.",
         "cites": [
@@ -368,7 +370,8 @@
         "lead": "Local first.",
         "text": "Colorado is a local control state: the city and county run the response, through the Boulder Office of Disaster Management, and the state helps when they are overwhelmed.",
         "cites": [
-          "co-seop"
+          "co-seop",
+          "odm-hmp-county"
         ]
       },
       {
@@ -547,11 +550,15 @@
           ]
         },
         {
-          "lead": "Leave early on a red flag day",
-          "text": "if you have children, animals or anyone who moves slowly.",
+          "lead": "If you need more time, go at the warning.",
+          "text": "The county says so for anyone with a disability, pets, livestock or no easy ride. Small children slow you down too. Do not wait for the order.",
           "actions": [
             "U2-89",
             "BG-22"
+          ],
+          "cites": [
+            "hilo-county",
+            "hilo-city"
           ]
         }
       ]
@@ -706,6 +713,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "vtdigger",
+      "publisher": "VTDigger",
+      "title": "Emergency responders turn to pen and paper during cyberthreat-related outage of key software",
+      "date": "2026-12-04",
+      "url": "https://vtdigger.org/2026/12/04/emergency-responders-turn-to-pen-and-paper-during-cyberthreat-related-outage-of-key-software/",
+      "checked": "2026-12-23"
+    },
+    {
       "id": "krdo-water",
       "publisher": "KRDO",
       "title": "Foreign cyberattack on Colorado water systems",
@@ -735,6 +750,14 @@
       "title": "Emergency alerts",
       "date": "2026-08-24",
       "url": "https://boulderodm.gov/preparedness/emergency-alerts/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "suisun-kqed",
+      "publisher": "KQED",
+      "title": "Suisun City declares state of emergency after cyberattack",
+      "date": "2026-08-10",
+      "url": "https://www.kqed.org/news/12094482/suisun-city-declares-state-of-emergency-after-cyberattack",
       "checked": "2026-12-23"
     },
     {
