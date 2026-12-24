@@ -639,3 +639,109 @@ ul.sky.dont li::before { content: "\00d7"; position: absolute; left: .35rem; top
 .rdtable { overflow-x: auto; }
 .rdtable th[scope="row"] { font-weight: 600; text-align: left; }
 @media print { .rdentry, .rdalso li { break-inside: avoid; } }
+
+/* ---------- the local pages and the page on cyberattacks ---------- */
+/* The board takes the place of the opener's picture: what keeps running, what slows down, what can stop.
+   The three marks differ in shape, so nothing on it depends on color. */
+.plopen .in { align-items: stretch; }
+/* The shadow carries the navy to the right edge of a window wider than the page. */
+.board { background: var(--inverse); color: var(--inverse-ink); padding: 1.4rem var(--gap) 1.2rem; box-shadow: 0 0 0 100vmax var(--inverse); clip-path: inset(0 -100vmax 0 0); }
+.board h2 { font-size: clamp(1.3rem, 2.4vw, 1.6rem); margin: 0 0 .8rem; }
+.board :focus-visible { outline-color: var(--inverse-ink); }
+.bgroup { border-top: 1px solid color-mix(in srgb, var(--inverse-ink) 28%, transparent); padding: .65rem 0 .6rem; }
+.bgroup h3 { display: flex; align-items: center; gap: .6rem; font-family: var(--sans); font-size: 1rem; font-weight: 700; letter-spacing: 0; line-height: 1.3; margin: 0 0 .2rem; }
+.bgroup ul { list-style: none; margin: 0; padding: 0 0 0 1.75rem; }
+.bgroup li { display: grid; padding: .3rem 0; line-height: 1.35; font-size: .95rem; }
+.bgroup li a { color: inherit; font-weight: 600; justify-self: start; text-decoration-color: color-mix(in srgb, var(--inverse-ink) 45%, transparent); }
+.bgroup li a:hover { text-decoration-color: currentColor; }
+.bgroup li span { color: var(--inverse-muted); }
+.bnote { color: var(--inverse-muted); font-size: .85rem; margin: .5rem 0 0; }
+.vmark { width: 1.15rem; height: 1.15rem; flex: none; fill: none; stroke: currentColor; stroke-width: 2.2; }
+.vmark .vf { fill: currentColor; }
+@media (min-width: 640px) { .bgroup li { grid-template-columns: 11rem minmax(0, 1fr); gap: 0 1rem; } }
+@media (min-width: 900px) { .board { padding: 2rem var(--gap) 1.6rem 2rem; align-content: center; display: grid; } }
+/* Links down the page: a strip under the opener on a phone; from 1040px the side rail has them. */
+.jumpline { display: flex; gap: 1.3rem; overflow-x: auto; scrollbar-width: none; margin: 0; padding: .7rem var(--gap); border-bottom: 1px solid var(--line); font-size: .93rem; white-space: nowrap; }
+.jumpline::-webkit-scrollbar { display: none; }
+.jumpline a { flex: none; font-weight: 600; text-decoration: none; }
+@media (min-width: 1040px) { .jumpline { display: none; } }
+/* The numbers of the sources behind a line. */
+.refs { font-size: .74rem; line-height: 1; vertical-align: .32em; color: var(--muted); white-space: nowrap; }
+.refs a { color: inherit; text-decoration: none; padding: .12rem .1rem; }
+.refs a:hover { color: var(--ink); text-decoration: underline; }
+:is(.plain, .firsts, .risk) .how { display: block; font-size: .88rem; color: var(--muted); margin-top: .15rem; }
+:is(.plain, .firsts, .risk) .how a { color: inherit; }
+.placepage .tel { white-space: nowrap; }
+.placepage .col > section { scroll-margin-top: 6rem; }
+.placepage .col > section > h2:first-child { margin-top: 2.2rem; }
+.placepage .col > section:first-child > h2:first-child { margin-top: .4rem; }
+.placepage p { max-width: var(--read); }
+.plain { list-style: none; padding: 0; margin: .3rem 0 1rem; max-width: var(--read); }
+.plain > li { padding: .5rem 0; border-top: 1px solid var(--line); }
+.plain > li:first-child { border-top: 0; }
+.plain.bullets { list-style: disc; padding-left: 1.2rem; }
+.plain.bullets > li { border: 0; padding: .2rem 0; }
+.firsts { list-style: none; padding: 0; margin: .8rem 0 1rem; display: grid; gap: 0 2rem; }
+.firsts > li { border-top: 2px solid var(--ink); padding: .7rem 0 1.1rem; }
+.firsts > li > b { display: block; font-size: 1.08rem; line-height: 1.3; margin-bottom: .15rem; }
+@media (min-width: 640px) { .firsts { grid-template-columns: 1fr 1fr; } }
+.events, .cases { list-style: none; padding: 0; margin: .4rem 0 1rem; }
+.events > li { padding: .7rem 0; border-top: 1px solid var(--line); }
+.events > li:first-child { border-top: 0; }
+.events p { margin: 0; }
+.when { color: var(--muted); font-size: .92rem; }
+@media (min-width: 640px) { .events > li { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0 1.4rem; } }
+.svc { border-top: 1px solid var(--line); padding: 1.2rem 0 .8rem; scroll-margin-top: 6rem; }
+.svchead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .1rem 1.2rem; max-width: var(--read); }
+.svchead h3, .svchead h4 { font-family: var(--serif); font-weight: var(--hw); font-size: 1.3rem; line-height: 1.25; letter-spacing: var(--track); margin: 0; }
+.verdict { display: flex; align-items: center; gap: .45rem; font-weight: 600; font-size: .95rem; margin: 0; }
+.you { background: var(--tint); border-radius: var(--r); padding: .7rem .95rem; margin: .6rem 0; }
+.svc dl { margin: .5rem 0 0; max-width: var(--read); }
+.svc dl > div { padding: .3rem 0; }
+.svc dt, .cases dt { font-weight: 600; font-size: .92rem; color: var(--muted); }
+.svc dd, .cases dd { margin: 0; }
+.svcsrc { font-size: .8rem; color: var(--muted); margin: .3rem 0 0; } .svcsrc .refs { font-size: .8rem; vertical-align: 0; }
+@media (min-width: 640px) { .svc dl > div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 0 1rem; } }
+.hours { display: grid; gap: 1.4rem 1.8rem; margin: .8rem 0 1rem; }
+.hours > section { border-top: 3px solid var(--ink); padding-top: .55rem; }
+.hours h3, .hours h4 { font-family: var(--serif); font-weight: var(--hw); font-size: 1.12rem; margin: 0; }
+@media (min-width: 760px) { .hours { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.cases > li { padding: .8rem 0 .9rem; border-top: 1px solid var(--line); }
+.cases p { margin: 0; } .cases h3 { font-size: 1.12rem; margin: 0 0 .3rem; }
+.cases dl { margin: 0; display: grid; gap: .35rem 1.4rem; }
+@media (min-width: 640px) { .cases dl { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.risk { scroll-margin-top: 6rem; }
+.srcs { border-top: 1px solid var(--line); margin-top: 2.4rem; } .srcs .cites { padding-left: 2.1rem; } .srcs .cites li::marker { color: var(--muted); }
+/* The card to print and carry. */
+.numcard { border: 1.5px dashed var(--muted); padding: .9rem 1.1rem 1.2rem; max-width: 27rem; background: var(--surface); margin: .8rem 0; }
+.nchead { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin: 0; } .nchead span { font-size: .8rem; color: var(--muted); }
+.numcard table { margin: .3rem 0 0; font-size: .95rem; }
+.numcard th { text-align: left; font-weight: 400; background: none; padding: .35rem .8rem .35rem 0; border: 0; border-top: 1px solid var(--line); vertical-align: top; }
+.numcard th small { display: block; font-size: .8rem; line-height: 1.3; }
+.numcard td { text-align: right; font-weight: 700; white-space: nowrap; padding: .35rem 0; border: 0; border-top: 1px solid var(--line); vertical-align: top; font-variant-numeric: tabular-nums; }
+.blanks { list-style: none; padding: 0; margin: .2rem 0 0; font-size: .88rem; color: var(--muted); }
+.blanks li { border-bottom: 1px solid var(--muted); padding: .95rem 0 .1rem; }
+/* The doors on the home page, the cards for each place, and the list of places. */
+.doors { display: grid; gap: 1rem; }
+@media (min-width: 900px) { .doors { grid-template-columns: 1fr 1fr; } .doors > :only-child { grid-column: 1 / -1; } }
+@media (min-width: 1040px) { .band .placecards, .placecards.big { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.placecards h2, .placecards h3 { font-size: 1.4rem; } .placecards .small { margin: 0 0 .5rem; }
+.placesindex { padding-top: 1.4rem; padding-bottom: 3rem; } .placesindex > .skydoor { margin: 1.6rem 0 0; }
+.elsewhere { margin-top: 2.6rem; }
+@media print {
+  .board { padding: 6pt 0 0; box-shadow: none; clip-path: none; } .board h2 { font-size: 12.5pt; margin: 0 0 3pt; }
+  .bgroup { border-top: .75pt solid #999; padding: 3pt 0; } .bgroup li { padding: 1pt 0; grid-template-columns: 1.7in 1fr; font-size: 9.5pt; }
+  .plopen h1 { margin: 0 0 3pt; } .plopen .kicker { display: none; }
+  .placepage { font-size: 9.5pt; line-height: 1.35; } .placepage h2 { margin: 11pt 0 2pt; } .placepage h3 { margin: 7pt 0 1pt; font-size: 11pt; }
+  .you { border: 0; border-left: 2pt solid #000; border-radius: 0; padding: 0 0 0 6pt; margin: 3pt 0; }
+  .plain > li, .firsts > li, .events > li { padding: 2pt 0; } .firsts, .hours { grid-template-columns: 1fr 1fr 1fr; gap: 0 12pt; } .firsts { grid-template-columns: 1fr 1fr; }
+  .svc, .risk, .events > li, .cases > li, .firsts > li, .plain > li, .hours > section, .numsec { break-inside: avoid; } .svc { padding: 5pt 0 3pt; }
+  .placepage :is(h2, h3, h4, .svchead) { break-after: avoid; }
+  .srcs .cites { font-size: 7.5pt; line-height: 1.3; columns: 2; column-gap: 18pt; } .srcs .cites li { break-inside: avoid; margin: 0 0 1.5pt; } .srcs .cites .small { font-size: inherit; } .numcard { max-width: 4.2in; }
+  /* "Print the card": the card, with the first hour, day and week beside it, on one sheet to fold. */
+  [data-print="card"] :is(.opener, .jumpline, .srcs, .placepage .col > section:not(.numsec, #steps), .numsec > h2, .numsec > p, .refs) { display: none !important; }
+  [data-print="card"] .placepage .col { display: grid; grid-template-columns: 4.2in minmax(0, 1fr); gap: 0 .3in; align-items: start; }
+  [data-print="card"] .numsec { order: -1; } [data-print="card"] .hours { display: block; } [data-print="card"] #steps { font-size: 10.5pt; }
+  [data-print="card"] #steps > h3 { margin: 0; font-size: 12.5pt; } [data-print="card"] #steps > h3::before { content: "If a cyberattack hits"; display: block; }
+  .nchead b { font-size: 13pt; }
+}

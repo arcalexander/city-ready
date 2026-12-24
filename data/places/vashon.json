@@ -1,0 +1,1049 @@
+{
+  "id": "vashon",
+  "name": "Vashon Island",
+  "region": "King County, Washington",
+  "checked": "2026-12-23",
+  "summary": "No bridge, no hospital, and one ferry route that matters most. What a cyberattack would change here, what it would not, and how to last three weeks.",
+  "lead": "In 2023 an attack took down the state ferries' website and app, and the boats kept sailing. A short crew did more: on October 5, 2026 the north end lost its boats for most of a day. So plan for screens going dark and for boats not coming, and treat the second as the bigger risk.",
+  "first": [
+    {
+      "lead": "Stock three weeks of food, water and other essentials.",
+      "text": "VashonBePrepared, the island's own emergency group, says to prepare for three weeks with no services. Check your medicines at the same time.",
+      "cites": [
+        "vbp-winter"
+      ],
+      "actions": [
+        "X3-01",
+        "U4-11",
+        "FN-12"
+      ]
+    },
+    {
+      "lead": "Put 1650 AM on a battery radio.",
+      "text": "Voice of Vashon broadcasts there, and says it may be your only source of information in a serious emergency.",
+      "cites": [
+        "vov"
+      ],
+      "actions": [
+        "U2-40",
+        "CM-11"
+      ]
+    },
+    {
+      "lead": "Write down 206-296-3311.",
+      "text": "It reaches the county dispatchers who answer for Vashon, without 911. You can also text 911.",
+      "cites": [
+        "kc911-local",
+        "kc911-modern"
+      ],
+      "actions": [
+        "CM-02"
+      ]
+    },
+    {
+      "lead": "On a well? Store water now.",
+      "text": "When the power goes, so does the pump.",
+      "cites": [
+        "vbp-winter"
+      ],
+      "actions": [
+        "U2-32",
+        "U4-14"
+      ]
+    },
+    {
+      "lead": "Join your neighborhood group.",
+      "text": "More than 270 are already set up, each with about 5 to 15 households that check on each other. Here they are called NEROs.",
+      "cites": [
+        "vbp-nero"
+      ],
+      "actions": [
+        "NB-01"
+      ]
+    },
+    {
+      "lead": "Keep cash at home.",
+      "text": "Card machines may not work.",
+      "cites": [
+        "vbp-winter",
+        "ready-financial"
+      ],
+      "actions": [
+        "MD-01"
+      ]
+    }
+  ],
+  "cyber": {
+    "happened": [
+      {
+        "date": "2026-11-13",
+        "when": "From November 13, 2026",
+        "lead": "The county's court records",
+        "text": "The company behind the online court portal cut off access after attempted attacks. People filed by email, by fax or in person. It was still down on December 1, and we could not confirm the date it returned.",
+        "cites": [
+          "kcscript-kiro",
+          "kcscript-publicola"
+        ]
+      },
+      {
+        "date": "2026-10-05",
+        "when": "October 5, 2026",
+        "lead": "No boats: a short crew, not an attack",
+        "text": "Twenty-three engine-room workers called in sick and the north-end route closed until evening. Medical trips, grocery deliveries and staffing at the pharmacy were disrupted, and the fire district had no warning. The south-end boat still ran.",
+        "cites": [
+          "beach-oct5"
+        ]
+      },
+      {
+        "date": "2026-07-26",
+        "when": "From late July 2026",
+        "lead": "Water systems in 12 states",
+        "text": "Attackers went after more than 100 water providers of every size. Some had to run by hand or tell people to boil. We found no report of one on Vashon.",
+        "cites": [
+          "nbc-water",
+          "cisa-water"
+        ]
+      },
+      {
+        "date": "2026-06-15",
+        "when": "June 15, 2026",
+        "lead": "911: technical trouble, cause not given",
+        "text": "On a Monday afternoon 911 calls were delayed or arrived without a location in nearly a dozen Washington counties. King County appeared to be fine, and texts still went through.",
+        "cites": [
+          "911-june"
+        ]
+      },
+      {
+        "date": "2023-11-07",
+        "when": "November 2023",
+        "lead": "Washington State Ferries",
+        "text": "The website, the app and the vessel map went down for several days. The boats kept sailing.",
+        "cites": [
+          "wsf-marinelog"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "id": "911",
+        "name": "911",
+        "expect": "slows",
+        "line": "Your call is answered off the island. The crew that comes is here",
+        "runs": "The county sheriff's center takes the call. Vashon Island Fire & Rescue sends help from Station 55 in town.",
+        "attack": "Elsewhere, attacks have put dispatchers on pen and paper or sent calls to another center. If the phone lines or cell towers go too, the call may not leave the island.",
+        "backup": "The fire district's emergency center has a ham radio station. In a major cell outage it is staffed around the clock and passes urgent messages to the fire crews.",
+        "you": "Call 911, then text it, then dial 206-296-3311. If no phone works, go to Station 55 at 10020 SW Bank Road, or to a neighbor with a ham radio.",
+        "cites": [
+          "kc911-local",
+          "kc911-modern",
+          "vifr",
+          "loop-ham"
+        ]
+      },
+      {
+        "id": "water",
+        "name": "Water",
+        "expect": "runs",
+        "line": "Small systems and private wells. A power cut stops them sooner than a hacker",
+        "runs": "Several small water districts and many private wells. The largest, Water District 19, uses deep wells, two creeks and a treatment plant.",
+        "attack": "Small systems elsewhere were attacked in 2026. Losing power is the likelier problem here, because the wells need pumps.",
+        "you": "Store water. If you are told to boil, boil for one minute. In January 2026 the notice went out by robocall and email, so make sure your water district has your number.",
+        "cites": [
+          "vm-wd19",
+          "annex",
+          "cisa-water",
+          "beach-boil",
+          "cdc-water-advisories"
+        ]
+      },
+      {
+        "id": "power",
+        "name": "Power",
+        "expect": "runs",
+        "line": "Trees cut it far more often than anything else",
+        "runs": "Puget Sound Energy (PSE). Power reaches the island from both the east and the west.",
+        "attack": "We found no US power cut caused by a cyberattack. Trees and snow did it twice here in December 2026 alone. On November 15, 2021 the whole island went dark for hours.",
+        "backup": "PSE says it can bring crews over without the ferry.",
+        "you": "Plan for several days without it. Report an outage to PSE at 888-225-5773.",
+        "cites": [
+          "beach-pse",
+          "komo-2021",
+          "beach-maury",
+          "vov"
+        ]
+      },
+      {
+        "id": "hospitals",
+        "name": "Medical care",
+        "expect": "slows",
+        "line": "No hospital on the island. Care starts with a boat or a helicopter",
+        "runs": "Island fire crews and county paramedics treat people here, then take them off by ferry or by air.",
+        "attack": "The hospitals are in Seattle and Tacoma. For part of the week of December 7, 2026, the MultiCare hospital group in Tacoma lost MyChart and online visits, and kept its emergency rooms open.",
+        "you": "Carry a written medicine list and refill early. For anything short of an emergency there is a clinic, a pharmacy and a home urgent care service. Their numbers are below.",
+        "cites": [
+          "beach-helipad",
+          "medic-one",
+          "tacoma-mynw",
+          "vhd"
+        ]
+      },
+      {
+        "id": "alerts",
+        "name": "Phones and alerts",
+        "expect": "slows",
+        "line": "If email and texts stop, 1650 AM should still be there",
+        "runs": "Voice of Vashon sends island alerts by email and app. The county sends ALERT King County.",
+        "attack": "If the internet or cell service fails, both go quiet with it.",
+        "backup": "The radio station on 1650 AM and 101.9 FM, and the island's ham radio club. Relay stations like the club's almost always have backup power.",
+        "you": "Radio on first. Then check with your neighborhood group.",
+        "cites": [
+          "vov",
+          "vbp-informed",
+          "alertkc",
+          "loop-ham"
+        ]
+      },
+      {
+        "id": "money",
+        "name": "Cards and cash",
+        "expect": "slows",
+        "line": "No power or no network means no card machine",
+        "attack": "A bank can go dark too. One in Wyoming was out for two weeks in September 2026, with its debit cards still working up to a daily limit.",
+        "you": "Keep small bills at home and a card from a second bank. Save receipts.",
+        "cites": [
+          "hilltop-csd",
+          "vbp-winter"
+        ]
+      },
+      {
+        "id": "food",
+        "name": "Groceries, pharmacy and fuel",
+        "expect": "slows",
+        "line": "It all comes by boat",
+        "attack": "When the grocery supplier UNFI was attacked in June 2025 its main systems took three weeks to come back and some stores ran short. Here a missed boat does the same thing faster. The fire department's hazard plan says island exercises showed the two supermarkets would run out in less than a week if the island were cut off.",
+        "you": "Keep three weeks of what you already eat, and fill the car at half a tank.",
+        "cites": [
+          "unfi-ij",
+          "unfi-strib",
+          "unfi-ir",
+          "unfi-gd",
+          "beach-oct5",
+          "annex"
+        ]
+      },
+      {
+        "id": "travel",
+        "name": "Ferries and the water taxi",
+        "expect": "runs",
+        "line": "Boats sailed through the last attack. The app did not",
+        "runs": "Washington State Ferries runs the north end, to Fauntleroy and Southworth, and the single boat at the south end, to Point Defiance. King County's water taxi carries people on foot to downtown Seattle.",
+        "attack": "The website, the app and the vessel map fail first. The boats need a crew and a dock more than they need the internet.",
+        "backup": "When boats run short, the state's plan first cuts the north-end route from three boats to two. It says every route should keep at least one, and a route with a single boat, like the south end, gets its service back as quickly as possible.",
+        "you": "Call 206-464-6400, listen to 1650 AM, or go to the dock and ask. Have cash for the fare.",
+        "cites": [
+          "wsf-marinelog",
+          "wsf-plan",
+          "watertaxi",
+          "vov"
+        ]
+      },
+      {
+        "id": "offices",
+        "name": "County offices and courts",
+        "expect": "stops",
+        "line": "They are off the island, and mostly online",
+        "attack": "Records, filing and online payments stop. Counters and hearings carry on by paper, email and fax.",
+        "you": "Allow a day for the trip, keep a stamped copy, and ask for late fees to be waived if their system was down.",
+        "cites": [
+          "kcscript-kiro",
+          "kcscript-publicola"
+        ]
+      },
+      {
+        "id": "schools",
+        "name": "Schools",
+        "expect": "stops",
+        "line": "The nearest case is Highline, across the water: three days shut in 2024",
+        "attack": "Highline could not manage its bus routes, take attendance or send emergency messages, so it closed. We found no attack on the island's own schools.",
+        "backup": "Highline opened again with no internet, and told its staff not to use school computers.",
+        "you": "Put two adults who live on the island on the pick-up list, in case you are across the water when the boats or the phones stop. Give the school your child's medicines and allergies on paper.",
+        "cites": [
+          "highline-geekwire",
+          "highline-cascade"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "name": "The first hour",
+        "lines": [
+          {
+            "lead": "Radio on:",
+            "text": "1650 AM or 101.9 FM.",
+            "cites": [
+              "vov"
+            ],
+            "actions": [
+              "U2-40"
+            ]
+          },
+          {
+            "lead": "Fill clean containers",
+            "text": "while the pump or the main still has pressure.",
+            "actions": [
+              "U4-14"
+            ]
+          },
+          {
+            "lead": "Emergency and no phone?",
+            "text": "Go to Station 55 at 10020 SW Bank Road.",
+            "cites": [
+              "vifr",
+              "loop-ham"
+            ]
+          },
+          {
+            "lead": "Text your out-of-area contact.",
+            "text": "",
+            "actions": [
+              "CM-01",
+              "U2-02"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The first day",
+        "lines": [
+          {
+            "lead": "Check in with your neighborhood group.",
+            "text": "",
+            "cites": [
+              "vbp-nero"
+            ],
+            "actions": [
+              "NB-01"
+            ]
+          },
+          {
+            "lead": "Does anyone depend on oxygen, dialysis or regular hospital visits?",
+            "text": "Plan for them to leave on an early boat, while boats are running.",
+            "actions": [
+              "U2-106"
+            ]
+          },
+          {
+            "lead": "Go easy on fuel and food.",
+            "text": "The next delivery may be late.",
+            "cites": [
+              "beach-oct5"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The first week",
+        "lines": [
+          {
+            "lead": "Refill medicine as soon as the pharmacy will do it.",
+            "text": "",
+            "actions": [
+              "FN-12"
+            ]
+          },
+          {
+            "lead": "Off the island?",
+            "text": "Have a place to stay in Seattle or Tacoma in case the boats stop before you are home.",
+            "actions": [
+              "U2-89"
+            ]
+          },
+          {
+            "lead": "Change any password you used twice.",
+            "text": "Start with email and the bank.",
+            "cites": [
+              "cisa-secure"
+            ]
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "lead": "The island.",
+        "text": "The fire district's section of the county hazard plan rates cyberattack low, and earthquake, landslide and severe weather high. VashonBePrepared ties together the fire district, the radio station, the ham operators, medical volunteers and the neighborhood groups.",
+        "cites": [
+          "annex",
+          "vbp-home"
+        ]
+      },
+      {
+        "lead": "The state.",
+        "text": "Washington has had a plan for a major cyberattack since December 16, 2024. The state emergency center runs the response and the state technology agency helps local networks. The plan says how ready local governments are varies.",
+        "cites": [
+          "wa-cyber-plan"
+        ]
+      }
+    ],
+    "unknown": [
+      {
+        "text": "How the island's water systems are controlled, or whether any of them has a plan for an attack."
+      },
+      {
+        "text": "How long the ferries could run with their scheduling and ticket systems down. In 2023 it was the website and the app that failed.",
+        "cites": [
+          "wsf-marinelog"
+        ]
+      },
+      {
+        "text": "Whether the new helicopter pad at the airport is open. It was due by the end of September 2026.",
+        "cites": [
+          "beach-helipad"
+        ]
+      }
+    ]
+  },
+  "risks": [
+    {
+      "id": "quake",
+      "name": "Earthquake",
+      "text": "The fire district says a major one could cut the island off for weeks. VashonBePrepared's plan allows for 3 to 10 days without outside help after a disaster.",
+      "do": [
+        {
+          "text": "Drop, cover and hold on. Then stay put: your neighborhood group is the first help you will get.",
+          "cites": [
+            "usgs-quake",
+            "vbp-nero"
+          ]
+        }
+      ],
+      "actions": [
+        "U2-161",
+        "U2-12",
+        "U6-27"
+      ],
+      "cites": [
+        "annex",
+        "vbp-why"
+      ]
+    },
+    {
+      "id": "storms",
+      "name": "Winter storms and outages",
+      "text": "On December 20, 2026 snow cut power to more than 2,000 customers on Maury Island and the south end. Twelve days earlier one tree had put more than 1,500 in the dark.",
+      "do": [
+        {
+          "text": "Never heat a home with a gas oven, a grill or a camp stove. Run a generator outside only, at least 20 feet from the house, with the exhaust pointed away.",
+          "cites": [
+            "cpsc-generator",
+            "kc-outage"
+          ]
+        }
+      ],
+      "actions": [
+        "PL-02",
+        "HC-22",
+        "U2-106"
+      ],
+      "cites": [
+        "vov",
+        "beach-maury"
+      ]
+    },
+    {
+      "id": "tides",
+      "name": "High tides and slides",
+      "text": "King tides, which run higher than normal, are expected through January 2027. The fire district also rates landslides among its highest risks.",
+      "do": [
+        {
+          "text": "Free sand and bags are at 10019 SW Bank Road, day and night. You fill your own, so bring a shovel.",
+          "cites": [
+            "vov"
+          ]
+        }
+      ],
+      "cites": [
+        "vov",
+        "annex"
+      ]
+    },
+    {
+      "id": "fire",
+      "name": "Wildfire",
+      "text": "The fire district rates it a medium risk. The ways off are the same docks as on any other day.",
+      "do": [
+        {
+          "text": "Know a way to each dock, north and south, and leave early if told to.",
+          "cites": [
+            "wsf-plan"
+          ]
+        }
+      ],
+      "actions": [
+        "BG-14",
+        "BG-21",
+        "AR-01"
+      ],
+      "cites": [
+        "annex"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "alerts",
+      "name": "Alerts and radio",
+      "lines": [
+        {
+          "lead": "Voice of Vashon.",
+          "text": "Sign up for its emergency alerts by email or in its app. Radio on 1650 AM and 101.9 FM.",
+          "cites": [
+            "vov"
+          ],
+          "actions": [
+            "CM-11"
+          ]
+        },
+        {
+          "lead": "ALERT King County.",
+          "text": "A separate sign-up, for countywide warnings.",
+          "cites": [
+            "alertkc",
+            "vbp-informed"
+          ],
+          "actions": [
+            "U2-09"
+          ]
+        },
+        {
+          "lead": "Weather radio.",
+          "text": "Station KHB-60 on 162.55 MHz.",
+          "cites": [
+            "nwr-wa"
+          ]
+        },
+        {
+          "lead": "Ham radio.",
+          "text": "Handheld sets reach a couple of miles, and the club has repeaters to carry them farther.",
+          "cites": [
+            "loop-ham",
+            "beach-ham"
+          ],
+          "actions": [
+            "CM-06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "name": "Ways off",
+      "lines": [
+        {
+          "lead": "North end:",
+          "text": "car ferries to Fauntleroy in West Seattle and to Southworth. Fauntleroy has a single slip for cars.",
+          "cites": [
+            "wsf-plan"
+          ]
+        },
+        {
+          "lead": "South end:",
+          "text": "one car ferry from Tahlequah to Point Defiance in Tacoma. On December 21, 2026 its usual boat was out of service with no return date.",
+          "cites": [
+            "wsf-plan",
+            "vov"
+          ]
+        },
+        {
+          "lead": "On foot:",
+          "text": "the water taxi from the north end to Pier 50 in Seattle takes about 22 minutes. It costs $7 in cash. This schedule runs to April 9, 2027.",
+          "cites": [
+            "watertaxi"
+          ]
+        },
+        {
+          "lead": "By air:",
+          "text": "only for the badly hurt or sick, and only if the weather lets a helicopter land.",
+          "cites": [
+            "beach-helipad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hospitals",
+      "name": "Medical help",
+      "lines": [
+        {
+          "lead": "There is no hospital",
+          "text": "and no critical emergency care on the island. Call 911 early.",
+          "cites": [
+            "beach-helipad",
+            "annex"
+          ]
+        },
+        {
+          "lead": "Sea Mar clinic:",
+          "text": "206-463-3671, weekdays 8 to 5.",
+          "cites": [
+            "vhd"
+          ]
+        },
+        {
+          "lead": "Vashon Pharmacy:",
+          "text": "206-463-9118, open every day.",
+          "cites": [
+            "vhd"
+          ]
+        },
+        {
+          "lead": "Home urgent care (DispatchHealth):",
+          "text": "253-617-4010, 11 a.m. to 7 p.m. every day.",
+          "cites": [
+            "vhd"
+          ]
+        },
+        {
+          "lead": "The nearest Level I trauma center",
+          "text": "is Harborview in Seattle, 206-744-3000.",
+          "cites": [
+            "harborview",
+            "wa-trauma"
+          ]
+        },
+        {
+          "lead": "From the south end,",
+          "text": "Tacoma has two Level II trauma centers, St. Joseph and Tacoma General.",
+          "cites": [
+            "wa-trauma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "lines": [
+        {
+          "lead": "Store a gallon a person a day",
+          "text": "for three weeks. That is 21 gallons each.",
+          "cites": [
+            "vbp-winter",
+            "cdc-water-store"
+          ],
+          "actions": [
+            "U4-11",
+            "U2-32"
+          ]
+        },
+        {
+          "lead": "The groundwater under the island",
+          "text": "is the main supply, and it does not come from the mainland.",
+          "cites": [
+            "annex"
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Emergency",
+      "number": "911",
+      "note": "By voice or by text"
+    },
+    {
+      "label": "Dispatch for Vashon, if 911 fails",
+      "number": "206-296-3311"
+    },
+    {
+      "label": "PSE: outage",
+      "number": "888-225-5773"
+    },
+    {
+      "label": "Fire district office",
+      "number": "206-463-2405"
+    },
+    {
+      "label": "Sheriff on Vashon",
+      "number": "206-463-3618"
+    },
+    {
+      "label": "Vashon Pharmacy",
+      "number": "206-463-9118"
+    },
+    {
+      "label": "Sea Mar clinic",
+      "number": "206-463-3671"
+    },
+    {
+      "label": "Home urgent care",
+      "number": "253-617-4010"
+    },
+    {
+      "label": "State ferries",
+      "number": "206-464-6400"
+    },
+    {
+      "label": "Radio",
+      "number": "1650 AM, 101.9 FM"
+    },
+    {
+      "label": "Weather radio",
+      "number": "162.55 MHz"
+    }
+  ],
+  "blanks": [
+    "Neighborhood group leader",
+    "Nearest ham radio operator",
+    "Water district or well service",
+    "Place to stay off the island",
+    "Out-of-area contact"
+  ],
+  "sources": [
+    {
+      "id": "vov",
+      "publisher": "Voice of Vashon",
+      "title": "Alerts and news",
+      "date": "2026-12-21",
+      "url": "https://voiceofvashon.org/alerts-and-news/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "tacoma-mynw",
+      "publisher": "MyNorthwest",
+      "title": "Tacoma website back online",
+      "date": "2026-12-11",
+      "url": "https://mynorthwest.com/local/tacoma-website-back-online/4311105",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "beach-maury",
+      "publisher": "Vashon-Maury Island Beachcomber",
+      "title": "Power outage hits Maury after a tree takes down power lines",
+      "date": "2026-12-08",
+      "url": "https://www.vashonbeachcomber.com/2026/12/08/power-outage-hits-maury-after-a-tree-takes-down-power-lines/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kcscript-publicola",
+      "publisher": "PubliCola",
+      "title": "County and city records systems remain down",
+      "date": "2026-12-01",
+      "url": "https://publicola.com/2026/12/01/nothing-works-everything-is-broken-county-and-city-records-systems-remain-down/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kcscript-kiro",
+      "publisher": "KIRO 7",
+      "title": "King County eyes Monday reopening of court filing portal after cyberthreat warning",
+      "date": "2026-11-25",
+      "url": "https://www.kiro7.com/news/local/king-county-eyes-monday-reopening-court-filing-portal-after-cyberthreat-warning/KBUQOKOMA5FMNJUFBY6EUUMBUE/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "harborview",
+      "publisher": "UW Medicine",
+      "title": "Harborview Medical Center",
+      "date": "2026-11-20",
+      "url": "https://www.uwmedicine.org/locations/harborview-medical-center",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "beach-oct5",
+      "publisher": "Vashon-Maury Island Beachcomber",
+      "title": "Triangle route back on scheduled two-boat service",
+      "date": "2026-10-06",
+      "url": "https://www.vashonbeachcomber.com/2026/10/06/triangle-route-back-on-scheduled-two-boat-service/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hilltop-csd",
+      "publisher": "Cowboy State Daily",
+      "title": "Hilltop Bank customers report unexpected charges after cyber breach",
+      "date": "2026-09-30",
+      "url": "https://cowboystatedaily.com/2026/09/30/hilltop-bank-customers-report-unexpected-charges-after-cyber-breach/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vhd",
+      "publisher": "Vashon Health Care District",
+      "title": "Medical services",
+      "date": "2026-09-08",
+      "url": "https://vashonhealthcare.org/medical-services/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nbc-water",
+      "publisher": "NBC Chicago",
+      "title": "Government admits water system cyberattacks were worse than first reported",
+      "date": "2026-08-26",
+      "url": "https://www.nbcchicago.com/investigations/government-admits-water-system-cyberattacks-were-worse-than-first-reported/3980961/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cisa-water",
+      "publisher": "Cybersecurity and Infrastructure Security Agency",
+      "title": "Bulletin on attacks against water systems",
+      "date": "2026-07-30",
+      "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/422e63c",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "beach-helipad",
+      "publisher": "Vashon-Maury Island Beachcomber",
+      "title": "Thunderbird gives nearly $350K for Vashon emergency helipad",
+      "date": "2026-07-07",
+      "url": "https://www.vashonbeachcomber.com/2026/07/07/thunderbird-gives-nearly-350k-for-vashon-emergency-helipad/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "911-june",
+      "publisher": "KIRO 7, on Yahoo News",
+      "title": "911 restored after Washington experiences statewide outage",
+      "date": "2026-06-16",
+      "url": "https://www.yahoo.com/news/us/articles/911-restored-washington-experiences-statewide-180646325.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wa-trauma",
+      "publisher": "Washington Department of Health",
+      "title": "Designated trauma services",
+      "date": "2026-05",
+      "url": "https://doh.wa.gov/sites/default/files/2022-02/530101.pdf",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "wsf-plan",
+      "publisher": "Washington State Ferries",
+      "title": "Service Contingency Plan 2026",
+      "date": "2026-04",
+      "url": "https://wsdot.wa.gov/sites/default/files/2026-04/WSF-Service-Contingency-Plan-2026.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "beach-boil",
+      "publisher": "Vashon-Maury Island Beachcomber",
+      "title": "Water District 19 issues boil water notice to some customers",
+      "date": "2026-01-30",
+      "url": "https://www.vashonbeachcomber.com/2026/01/30/water-district-19-issues-boil-water-notice-to-some-customers/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "unfi-gd",
+      "publisher": "Grocery Dive",
+      "title": "UNFI says cyberattack 'contained'",
+      "date": "2025-06-27",
+      "url": "https://www.grocerydive.com/news/unfi-cyberattack-contained-grocery-distribution-supply-chain/751866/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "unfi-ir",
+      "publisher": "United Natural Foods",
+      "title": "UNFI systems update",
+      "date": "2025-06-26",
+      "url": "https://ir.unfi.com/news/press-release-details/2025/statement/default.aspx",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "unfi-strib",
+      "publisher": "Minnesota Star Tribune",
+      "title": "Cyberattack on grocery wholesaler empties shelves at some Twin Cities stores",
+      "date": "2025-06-12",
+      "url": "https://www.startribune.com/unfi-cyberattack-hack-cub-lunds-byerlys-whole-foods-kowalski-seward-coop-stock-empty-shelves-grocery/601371254",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "unfi-ij",
+      "publisher": "Insurance Journal, from Bloomberg",
+      "title": "Whole Foods supplier hack leaves empty shelves, stalls forklifts",
+      "date": "2025-06-11",
+      "url": "https://www.insurancejournal.com/news/national/2025/06/11/827183.htm",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nwr-wa",
+      "publisher": "Washington Emergency Management Division",
+      "title": "State Emergency Alert System plan, weather radio stations",
+      "date": "2024-12-18",
+      "url": "https://mil.wa.gov/asset/6778202ad5ec0/Tab%20B-11_NWS%20Information%2012-18-24.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wa-cyber-plan",
+      "publisher": "Washington Military Department",
+      "title": "Washington State Significant Cyber Incident Response Plan",
+      "date": "2024-12-16",
+      "url": "https://mil.wa.gov/asset/67633db313f94/WA%20State%20Significant%20Cyber%20Incident%20Response%20Plan.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "beach-ham",
+      "publisher": "Vashon-Maury Island Beachcomber",
+      "title": "When all else fails, ham radio is there",
+      "date": "2024-11-02",
+      "url": "https://www.vashonbeachcomber.com/2024/11/02/vashonbeprepared-when-all-else-fails-ham-radio-is-there/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "highline-geekwire",
+      "publisher": "GeekWire",
+      "title": "Highline Public Schools will reopen classes, without internet, amid cyberattack recovery",
+      "date": "2024-09-11",
+      "url": "https://www.geekwire.com/2024/highline-public-schools-will-reopen-classes-without-internet-amid-cyberattack-recovery/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "highline-cascade",
+      "publisher": "Cascade PBS",
+      "title": "Highline Public Schools to reopen Thursday after cyberattack",
+      "date": "2024-09-11",
+      "url": "https://www.cascadepbs.org/briefs/2024/09/highline-public-schools-reopen-thursday-after-cyberattack",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "loop-ham",
+      "publisher": "The Vashon Loop",
+      "title": "Ham radio when the phones fail",
+      "date": "2024-03-07",
+      "url": "https://vashonloop.com/wordpress/?p=6372",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wsf-marinelog",
+      "publisher": "Marine Log",
+      "title": "Cyberattack hits Washington State Ferries",
+      "date": "2023-11-13",
+      "url": "https://www.marinelog.com/passenger/ferries/cyberattack-hits-washington-state-ferries/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "beach-pse",
+      "publisher": "Vashon-Maury Island Beachcomber",
+      "title": "Powerless in winter: how PSE deals with outages on Vashon",
+      "date": "2022-02-02",
+      "url": "https://www.vashonbeachcomber.com/2022/02/02/powerless-in-winter-how-pse-deals-with-outages-on-vashon/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "komo-2021",
+      "publisher": "KOMO News",
+      "title": "Powerful storm leaves all of Vashon Island without power",
+      "date": "2021-11-15",
+      "url": "https://komonews.com/weather/powerful-storm-leaves-all-of-vashon-island-without-power-as-residents-seek-generators",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vbp-home",
+      "publisher": "VashonBePrepared",
+      "title": "Home page and partner list",
+      "date": "",
+      "url": "https://vashonbeprepared.org/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vbp-winter",
+      "publisher": "VashonBePrepared",
+      "title": "Winter weather",
+      "date": "",
+      "url": "https://vashonbeprepared.org/hazard/winter-weather",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vbp-why",
+      "publisher": "VashonBePrepared",
+      "title": "Why prepare",
+      "date": "",
+      "url": "https://vashonbeprepared.org/Are-You-Ready/Why-Prepare",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vbp-nero",
+      "publisher": "VashonBePrepared",
+      "title": "Prepare your neighborhood",
+      "date": "",
+      "url": "https://vashonbeprepared.org/prepare-your-neighborhood/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vbp-informed",
+      "publisher": "VashonBePrepared",
+      "title": "Stay informed",
+      "date": "",
+      "url": "https://vashonbeprepared.org/stay-informed/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vifr",
+      "publisher": "VashonBePrepared",
+      "title": "Vashon Island Fire & Rescue",
+      "date": "",
+      "url": "https://vashonbeprepared.org/partnerorganization/vifr/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "annex",
+      "publisher": "King County",
+      "title": "Hazard mitigation plan: Vashon Island Fire & Rescue annex",
+      "date": "",
+      "url": "https://kingcounty.gov/~/media/depts/emergency-management/documents/plans/hazard-mitigation/city_spd_annexs/Vashon_Island_Fire_Authority_Annex_FINAL.ashx?la=en",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kc911-local",
+      "publisher": "King County 911 Program Office",
+      "title": "Local numbers",
+      "date": "",
+      "url": "https://kingcounty.gov/en/dept/kcit/data-information-services/911-program-office/local-numbers",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kc911-modern",
+      "publisher": "King County 911 Program Office",
+      "title": "How to call 911 using modern devices",
+      "date": "",
+      "url": "https://kingcounty.gov/en/dept/kcit/data-information-services/911-program-office/how-to-call-911-using-modern-devices",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "alertkc",
+      "publisher": "King County",
+      "title": "ALERT King County",
+      "date": "",
+      "url": "https://kingcounty.gov/en/dept/executive-services/health-safety/safety-injury-prevention/emergency-preparedness/alert-king-county",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kc-outage",
+      "publisher": "King County Emergency Management",
+      "title": "Utility outage emergency preparedness",
+      "date": "",
+      "url": "https://kingcounty.gov/depts/emergency-management/hazards/utility-outage.aspx",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "watertaxi",
+      "publisher": "King County Metro",
+      "title": "Vashon Island water taxi",
+      "date": "",
+      "url": "https://kingcounty.gov/en/dept/metro/travel-options/water-taxi/vashon",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "medic-one",
+      "publisher": "King County",
+      "title": "Emergency medical care offered by Vashon Island Fire and Rescue",
+      "date": "",
+      "url": "https://find-human-services.kingcounty.gov/search/e329356c-a68b-5ae5-9717-662e3353df63",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vm-wd19",
+      "publisher": "Vashon-Maury.com",
+      "title": "Water District 19",
+      "date": "",
+      "url": "https://vashon-maury.com/local/water-district-19/",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -133,7 +133,7 @@
       "section": "Car, children, infants and pets",
       "title": "Build the car kit",
       "why": "A car that is stuck, stranded or dead is only a shelter if it has a few things in it.",
-      "how": "Build the car kit from the Car kit list on this site. Keep a seatbelt cutter and window breaker within the driver's reach, not in the trunk. Keep the tank at least half full (BG-22). The list's water, about 2 quarts (2 liters) per seat, is this site's own figure, because the official lists give none. If the car is stuck in snow or cold, stay in it and call for help if you have a signal. To keep warm, run the engine for about 10 minutes each hour with a window open a little for fresh air, and first clear any snow from the exhaust pipe, which is the National Weather Service's advice against carbon monoxide. The car kit adds to the grab bag and does not replace it, because traffic, a closed road or a garage gate with no power can leave you on foot.",
+      "how": "Build the car kit from the Car kit list on this site. Keep a seatbelt cutter and window breaker within the driver's reach, not in the trunk. If the car goes into water you have about a minute: seatbelts off, open or break a side window at once, children out first (oldest to youngest), then you. Don't call 911 or open a door until you are out, and never wait for the car to fill. A window breaker cannot break laminated glass, so read the small label in the corner of each side window now to find out which of yours are tempered. Keep the tank at least half full (BG-22). The list's water, about 2 quarts (2 liters) per seat, is this site's own figure, because the official lists give none. If the car is stuck in snow or cold, stay in it and call for help if you have a signal. To keep warm, run the engine for about 10 minutes each hour with a window open a little for fresh air, and first clear any snow from the exhaust pipe, which is the National Weather Service's advice against carbon monoxide. The car kit adds to the grab bag and does not replace it, because traffic, a closed road or a garage gate with no power can leave you on foot.",
       "done": "Everything on the Car kit list is in the car, with the seatbelt cutter and window breaker within the driver's reach.",
       "cost": "high",
       "time": "hour",
@@ -165,7 +165,9 @@
       "cites": [
         "ready-car",
         "ready-winter",
-        "nws-winter-during"
+        "nws-winter-during",
+        "kidsandcars-submersion",
+        "aaa-sinking-vehicle"
       ]
     },
     {

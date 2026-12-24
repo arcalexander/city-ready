@@ -1,0 +1,1208 @@
+{
+  "id": "gibraltar",
+  "name": "Gibraltar",
+  "region": "Wayne County, Michigan",
+  "checked": "2026-12-23",
+  "summary": "A small city with its own 911 desk, on a lake that can flood its roads. What a cyberattack would change here, and what is likelier to cut you off.",
+  "lead": "Gibraltar answers its own 911 calls. When 911 failed across the area in January 2024, the city told people to dial its dispatcher directly on 734-676-1022. Later that year an attack took Wayne County's computers down for nearly two weeks. What is likelier to cut you off is the lake: in a flood, water backs up into the roads and the city lets in residents only.",
+  "first": [
+    {
+      "lead": "Write down 734-676-1022.",
+      "text": "It reaches the city's own dispatcher, day and night. You can also text 911.",
+      "cites": [
+        "gib-contacts",
+        "gib-police",
+        "cbs-911"
+      ],
+      "actions": [
+        "CM-02"
+      ]
+    },
+    {
+      "lead": "Text 48173 to 888777.",
+      "text": "That signs a phone up for the police department's emergency alerts. On December 23, 2026 the newest one on its public page was from early September, so ask the station whether the service still runs.",
+      "cites": [
+        "gib-flood",
+        "nixle"
+      ],
+      "actions": [
+        "U2-09"
+      ]
+    },
+    {
+      "lead": "Put 760 AM and 950 AM on a battery radio.",
+      "text": "WJR and WWJ carry the instructions if Fermi 2, the nuclear plant down the shore, has an emergency. They cover storms too.",
+      "cites": [
+        "fermi"
+      ],
+      "actions": [
+        "U2-40",
+        "CM-11"
+      ]
+    },
+    {
+      "lead": "Pick up two flood tags at the police station.",
+      "text": "In a flood the city closes to everyone but residents and checks ID on the three roads in. An orange tag in the window, two to a household, is meant to get residents through faster.",
+      "cites": [
+        "gib-flood"
+      ]
+    },
+    {
+      "lead": "Filter the tap water you drink, and store some.",
+      "text": "In July 2026, 5 of 20 homes tested high for lead. Boiling does not take it out.",
+      "cites": [
+        "lead",
+        "epa-lead-basic"
+      ],
+      "actions": [
+        "X4-13",
+        "U4-14"
+      ]
+    },
+    {
+      "lead": "Get potassium iodide before you need it.",
+      "text": "It is free if you live or work within 10 miles of Fermi 2. Print the voucher at michigan.gov/ki and take it to the pharmacy. You cannot get it there once an emergency starts.",
+      "cites": [
+        "fermi"
+      ],
+      "actions": [
+        "AR-18"
+      ]
+    },
+    {
+      "lead": "Carry a list of your medicines.",
+      "text": "Doses and prescription numbers too. Ascension and McLaren both asked patients to bring a list when their computers went down in 2024.",
+      "cites": [
+        "ascension-mp",
+        "mclaren"
+      ],
+      "actions": [
+        "FN-11"
+      ]
+    }
+  ],
+  "cyber": {
+    "happened": [
+      {
+        "date": "2026-12-18",
+        "when": "December 18, 2026",
+        "lead": "Online banking at credit unions",
+        "text": "CU*Answers, in Grand Rapids, runs online banking for 222 credit unions and shut some of it off after a security incident. One in the Upper Peninsula, which a local news site tied to the company, had no online banking for about three days and went longer without bill pay and its app. It said cards and branches kept working. We do not know which credit unions near Gibraltar use the company.",
+        "cites": [
+          "cua-dh"
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "when": "December 8 to 13, 2026",
+        "lead": "The state's payment system",
+        "text": "Its contractor, CGI, took it offline after noticing suspicious activity. Some state payments were late. Paychecks were not. Unemployment websites were attacked in at least 17 states in the same weeks, and Michigan is on that list.",
+        "cites": [
+          "sigma",
+          "stateline-16"
+        ]
+      },
+      {
+        "date": "2026-07-31",
+        "when": "Late July 2026",
+        "lead": "Nine Michigan water systems",
+        "text": "The state said nine had reported an attack and that no drinking water was harmed. We found no public list of them. Algonac, north of Detroit, is one that came out: its links to remote equipment were hit and the water was not affected. We found nothing to say the plant that serves Gibraltar was among the nine.",
+        "cites": [
+          "planet",
+          "algonac"
+        ]
+      },
+      {
+        "date": "2025-07-31",
+        "when": "July 2025",
+        "lead": "The regional water authority",
+        "text": "State Police warned the Great Lakes Water Authority of an attempt on a monitoring system at its Northeast plant in Detroit. It was not connected to water treatment, and the water was not affected. Gibraltar is fed by a different plant, the Southwest.",
+        "cites": [
+          "glwa",
+          "gib-ccr"
+        ]
+      },
+      {
+        "date": "2024-10-15",
+        "when": "October 2024",
+        "lead": "Wayne County",
+        "text": "An attack took the county's websites and many of its systems down for nearly two weeks. Property tax could not be paid online, deeds could not be recorded at first, and jail staff counted heads by hand and could not take people to court. The City of Detroit was not hit. No report we read said 911 was.",
+        "cites": [
+          "wayne-cbs",
+          "wayne-record"
+        ]
+      },
+      {
+        "date": "2024-08-27",
+        "when": "May and August 2024",
+        "lead": "Two Michigan hospital groups",
+        "text": "Ascension lost records, its patient portal and some phones from May 8. By the third day ambulances were mostly avoiding its emergency rooms around Detroit. In August McLaren, which runs 13 hospitals, went to paper charts, and its systems were back about three weeks later.",
+        "cites": [
+          "ascension-mp",
+          "mclaren"
+        ]
+      },
+      {
+        "date": "2024-01-13",
+        "when": "January 13, 2024",
+        "lead": "911 across the area: an outage, not an attack that we know of",
+        "text": "Many 911 centers stopped getting calls. The city gave out 734-676-1022, and texts to 911 still worked.",
+        "cites": [
+          "cbs-911"
+        ]
+      },
+      {
+        "date": "2023-02-03",
+        "when": "February 3, 2023",
+        "lead": "Several Downriver police departments",
+        "text": "Malware got into a records system they share, and its servers were shut down for a short time. Wyandotte police said it was fixed before any data was taken. The report did not name the other departments.",
+        "cites": [
+          "downriver-2023"
+        ]
+      },
+      {
+        "date": "2023-01-10",
+        "when": "January 10, 2023",
+        "lead": "911 across the state: a fault, not an attack",
+        "text": "For more than an hour, and nearly two in some places, calls failed around Michigan. The company whose network carried 911 for every county but Macomb had a corrupted database, and its backup failed too. It said it was not an attack. People were told to use local numbers.",
+        "cites": [
+          "mlive-911",
+          "wcmu-911"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "id": "911",
+        "name": "911",
+        "expect": "slows",
+        "line": "The city runs its own desk, and you can dial it directly",
+        "runs": "The Gibraltar Police Department, at 29450 Munro. When Brownstown, Trenton and Woodhaven moved to a shared center on April 20, 2026, Gibraltar was not part of it.",
+        "attack": "Elsewhere, attacks have put dispatchers on pen and paper or sent calls to another center. Here the phone network has failed twice since 2023 with no attack reported.",
+        "backup": "The desk's ordinary line, and text to 911.",
+        "you": "Call 911. If nobody answers, text it, then dial 734-676-1022. If no phone works, go to the police station at 29450 Munro.",
+        "cites": [
+          "gib-police",
+          "gib-contacts",
+          "dma",
+          "cbs-911",
+          "mlive-911",
+          "911gov"
+        ]
+      },
+      {
+        "id": "water",
+        "name": "Water",
+        "expect": "runs",
+        "line": "It comes from one regional plant on the Detroit River",
+        "runs": "The Great Lakes Water Authority treats it at the Southwest plant. The city owns the pipes.",
+        "attack": "In the summer of 2026 attacks on water systems in other states led to boil water notices, and the FBI said some lost pressure. When pressure falls, ground water can get into the pipes.",
+        "backup": "We found no public statement of how long the Southwest plant can run without its computers.",
+        "you": "Fill containers early. If the pressure falls, treat the tap as unsafe until the city says otherwise. Filter for lead first and then boil: a filter does not make water safe from germs, and boiling does not take lead out.",
+        "cites": [
+          "gib-ccr",
+          "glwa",
+          "cdc-water-advisories",
+          "epa-lead-basic",
+          "record-water",
+          "cisa-water"
+        ]
+      },
+      {
+        "id": "power",
+        "name": "Power and gas",
+        "expect": "runs",
+        "line": "We found no US power cut from an attack. Storms do it here",
+        "runs": "DTE Energy.",
+        "attack": "We found no US power cut caused by a cyberattack. Storms are the ones to plan around: DTE counted about 492,000 outages from the storms of July 3, 2026, in heat near 90 degrees, and one Gibraltar household told a TV station that its power came back on July 6 and failed again on July 7.",
+        "backup": "At Fermi 2, the nuclear plant, the systems that keep it safe are cut off from the internet, the federal regulator says. What to do about the plant is covered below.",
+        "you": "Plan for five days without it. Report an outage or a wire down to DTE at 800-477-4747, and report it again if a text says the power is back and it is not. If you smell gas, leave first, then call 911 and DTE at 800-947-5000.",
+        "cites": [
+          "mpsc-july",
+          "wdiv-july",
+          "wdiv-seniors",
+          "dte",
+          "nrc-cyber"
+        ]
+      },
+      {
+        "id": "hospitals",
+        "name": "Hospitals and pharmacies",
+        "expect": "slows",
+        "line": "The nearest emergency rooms belong to two groups, so one attack should not reach all of them",
+        "runs": "Corewell Health runs the ones in Trenton and Taylor. Henry Ford Health runs the one in Wyandotte.",
+        "attack": "When Ascension was hit in 2024, a doctor in Detroit said tests that take 15 to 20 minutes took 90, and some planned surgeries were called off.",
+        "you": "Go to the emergency room if you need it. Bring your medicine list or the bottles, and your doctors' names. Refill a week early.",
+        "cites": [
+          "mcep",
+          "trauma",
+          "ascension-mp",
+          "mclaren"
+        ]
+      },
+      {
+        "id": "alerts",
+        "name": "Phones and alerts",
+        "expect": "slows",
+        "line": "If texts stop, there are sirens and AM radio",
+        "runs": "The police department's texts go out through a company called Nixle. Government warnings for tornadoes and Fermi 2 reach most phones with no sign-up.",
+        "attack": "The alert company can be the one that is hit. In November 2025 it was CodeRED, which police in Allen Park and Troy used.",
+        "backup": "The sirens, WJR 760 AM and WWJ 950 AM, and a weather radio on 162.550.",
+        "you": "Learn the two sirens. A steady three-minute tone means go inside and turn on the radio: a tornado, severe weather or Fermi 2. A siren once an hour, on the hour, means the water is high.",
+        "cites": [
+          "nixle",
+          "codered-cbs",
+          "fermi",
+          "gib-flood",
+          "nwr-mi"
+        ]
+      },
+      {
+        "id": "money",
+        "name": "Banks, cards and bills",
+        "expect": "slows",
+        "line": "One bank or card company can be dark for two weeks. Cash still works",
+        "attack": "Hilltop Bank in Wyoming lost its app and website for about two weeks in September 2026, while its cards and cash machines kept working. When a card company fails it is the other way round: BridgePay was down for more than two weeks that February, and places that used it could not take cards.",
+        "you": "Keep small bills at home and a card from a second bank. Write down what you spend while a bank is out. If a bill cannot be paid online, mail a check and keep proof of the date.",
+        "cites": [
+          "hilltop-csd",
+          "hilltop-0909",
+          "bridgepay-wglt",
+          "ready-financial"
+        ]
+      },
+      {
+        "id": "travel",
+        "name": "Roads and the airport",
+        "expect": "runs",
+        "line": "The way out is by road, and a road needs no computer",
+        "attack": "Gas pumps, card readers and traffic lights can stop. When Seattle's airport was hit in 2024, flights kept going while bags and screens failed for up to 18 days.",
+        "you": "Keep the tank at least half full and a paper map in the car. If you are flying, print the boarding pass and carry your bag on.",
+        "cites": [
+          "sea-archive",
+          "eia-restart"
+        ]
+      },
+      {
+        "id": "offices",
+        "name": "County offices and courts",
+        "expect": "stops",
+        "line": "Wayne County was down for nearly two weeks in 2024",
+        "attack": "In October 2024 the county's websites, online tax payment and deeds stopped, and the probate court said on the second day that its systems still worked. City Hall is separate from the county.",
+        "you": "Keep every deadline until the office tells you otherwise. Go in person or mail a check, and keep a stamped copy. City Hall is 734-676-3900.",
+        "cites": [
+          "wayne-record",
+          "wayne-cbs",
+          "gib-contacts"
+        ]
+      },
+      {
+        "id": "schools",
+        "name": "Schools",
+        "expect": "stops",
+        "line": "South Redford, in the same county, shut for two days in 2022",
+        "attack": "South Lyon, northwest of Detroit, shut for three days in September 2025. Its phones and security cameras were out, and nobody could call in or out. We found no attack that closed Gibraltar's own schools.",
+        "backup": "South Lyon told parents by email and on Facebook, and opened again with some things still not working.",
+        "you": "Put two adults besides you on the pick-up list, and give the school your child's medicines and allergies on paper. A Fermi 2 emergency has its own rule, further down this page: do not drive to the school.",
+        "cites": [
+          "slyon-wdiv",
+          "slyon-cbs",
+          "sredford-cbs",
+          "mp-schools",
+          "fermi"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "name": "The first hour",
+        "lines": [
+          {
+            "lead": "Radio on:",
+            "text": "WJR 760 AM or WWJ 950 AM.",
+            "cites": [
+              "fermi"
+            ],
+            "actions": [
+              "U2-40"
+            ]
+          },
+          {
+            "lead": "Emergency and no answer at 911?",
+            "text": "Text 911. Then dial 734-676-1022. Then go to 29450 Munro.",
+            "cites": [
+              "cbs-911",
+              "gib-contacts"
+            ]
+          },
+          {
+            "lead": "Fill clean containers from the tap",
+            "text": "while there is pressure.",
+            "actions": [
+              "U4-14"
+            ]
+          },
+          {
+            "lead": "Text your out-of-area contact.",
+            "text": "",
+            "actions": [
+              "CM-01",
+              "U2-02"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The first day",
+        "lines": [
+          {
+            "lead": "Look at the water before you settle in.",
+            "text": "If the lake is high or the wind is from the east, move the car and anything low now. With phones down, the hourly siren may be the only warning.",
+            "cites": [
+              "gib-flood"
+            ]
+          },
+          {
+            "lead": "Listen for a water notice,",
+            "text": "and read whether it says boil, do not drink or do not use.",
+            "cites": [
+              "cdc-water-advisories"
+            ],
+            "actions": [
+              "U4-01"
+            ]
+          },
+          {
+            "lead": "Pay in cash and keep the receipt.",
+            "text": "",
+            "actions": [
+              "MD-01"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The first week",
+        "lines": [
+          {
+            "lead": "Run the sump pump off a battery",
+            "text": "if the power is out as well. A flooded basement is the likelier loss here.",
+            "actions": [
+              "X6-12"
+            ]
+          },
+          {
+            "lead": "Refill medicine early,",
+            "text": "and keep a week in hand.",
+            "actions": [
+              "FN-12"
+            ]
+          },
+          {
+            "lead": "County business can wait for a stamp.",
+            "text": "Go in person, and keep a copy of anything you hand over.",
+            "cites": [
+              "wayne-record"
+            ]
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "lead": "The city.",
+        "text": "It runs its own police, fire and dispatch. We found no public city plan for a cyberattack.",
+        "cites": [
+          "gib-police",
+          "gib-contacts"
+        ]
+      },
+      {
+        "lead": "The county.",
+        "text": "Wayne County's 2026 hazard plan puts cyberattack in its top group, level with winter storms. Its one action is to assess the risk, and it says nothing about what residents would be told. It also pays an outside firm to watch its network around the clock.",
+        "cites": [
+          "wayne-hmp",
+          "wayne-packet"
+        ]
+      },
+      {
+        "lead": "The state.",
+        "text": "Michigan has had a plan for a major cyberattack since 2015, last updated in November 2023. State Police run a cyber command center that helps local governments, with the National Guard and volunteers behind it. The public page does not say how residents would be told.",
+        "cites": [
+          "mi-cdrp",
+          "mi-mc3"
+        ]
+      }
+    ],
+    "unknown": [
+      {
+        "text": "Where Gibraltar's 911 calls would go if the desk at 29450 Munro lost its computers. Ask the police department."
+      },
+      {
+        "text": "How long the Southwest water plant can run by hand."
+      },
+      {
+        "text": "Whether lead has come down since the July 2026 test. The state said it would publish checked results by January. Ask City Hall for the next round.",
+        "cites": [
+          "lead"
+        ]
+      },
+      {
+        "text": "Whether Wayne County has a working alert sign-up. Its emergency management page did not offer one on December 24, 2026, and still listed classes from 2019.",
+        "cites": [
+          "wayne-em"
+        ]
+      }
+    ]
+  },
+  "risks": [
+    {
+      "id": "flood",
+      "name": "Flooding from the lake",
+      "text": "It comes mostly from spring to fall, with high water, heavy rain and easterly winds, and the storm sewers back up into the roads. The city sounds its sirens every hour on the hour when the water reaches its 72-inch mark.",
+      "do": [
+        {
+          "text": "Leave early or be ready to stay: checkpoints go up on the three roads in, and only residents pass. Free sandbags are at City Hall.",
+          "cites": [
+            "gib-flood"
+          ]
+        },
+        {
+          "text": "Homeowners insurance does not cover a flood. Flood insurance costs 10 percent less here because of the city's flood program.",
+          "cites": [
+            "gib-flood",
+            "fema-homeowners-flood-faq"
+          ]
+        }
+      ],
+      "actions": [
+        "MD-17",
+        "X6-07",
+        "X6-12"
+      ],
+      "cites": [
+        "gib-flood"
+      ]
+    },
+    {
+      "id": "fermi",
+      "name": "Fermi 2 nuclear plant",
+      "text": "Gibraltar is inside the 10-mile zone, in Area 4 with Rockwood, Flat Rock, Carleton and part of Brownstown Township. On November 5, 2026 an alert telling people to shelter went out by mistake during a drill. If one comes, act on it and check the radio.",
+      "do": [
+        {
+          "text": "A steady three-minute siren means go inside, shut the windows, turn off fans and air conditioning, and put the radio on. It is tested at 10 a.m. on the last Wednesday of the month.",
+          "cites": [
+            "fermi"
+          ]
+        },
+        {
+          "text": "Do not drive to a school to collect a child. Gibraltar's schools are taken to Taylor High School, 11211 Beech Daly Road, Taylor.",
+          "cites": [
+            "fermi"
+          ]
+        },
+        {
+          "text": "If you are told to leave, follow the route the radio gives for Area 4. The reception center is the community college at 21000 Northline Road, Taylor.",
+          "cites": [
+            "fermi"
+          ]
+        },
+        {
+          "text": "Pharmacies that give out potassium iodide include the Kroger at 20645 Gibraltar Road and the Meijer at 22600 Allen Road in Woodhaven. Take it only when officials say so.",
+          "cites": [
+            "fermi"
+          ]
+        }
+      ],
+      "actions": [
+        "AR-19",
+        "AR-18"
+      ],
+      "cites": [
+        "fermi",
+        "fermi-false"
+      ]
+    },
+    {
+      "id": "tornado",
+      "name": "Tornadoes and wind",
+      "text": "On August 24, 2023 a tornado with winds of 90 miles an hour crossed Gibraltar at 10:43 at night. It was one of six in Southeast Michigan that evening.",
+      "do": [
+        {
+          "text": "Pick your spot now: the lowest floor, in a room with no windows. Leave phone alerts on overnight.",
+          "cites": [
+            "nws-tornado-during"
+          ]
+        }
+      ],
+      "actions": [
+        "X6-06",
+        "U2-10"
+      ],
+      "cites": [
+        "nws-2023"
+      ]
+    },
+    {
+      "id": "outage",
+      "name": "Long outages in heat or cold",
+      "text": "In July 2026 some people around Detroit were without power for close to five days in the heat.",
+      "do": [
+        {
+          "text": "Decide where you would go to cool down or warm up, and leave before the house is unsafe. Never run a generator indoors or in a garage.",
+          "cites": [
+            "cpsc-generator"
+          ]
+        }
+      ],
+      "actions": [
+        "PL-02",
+        "U3-01",
+        "HC-01"
+      ],
+      "cites": [
+        "mpsc-july",
+        "wdiv-seniors"
+      ]
+    },
+    {
+      "id": "lead",
+      "name": "Lead in the tap water",
+      "text": "In July 2026, 5 of 20 homes tested high, and the samples together were over Michigan's action level of 12 parts per billion. The city told residents in October. It lists 16 lead service lines and 66 it has not identified.",
+      "do": [
+        {
+          "text": "Use a filter certified to remove lead for every glass you drink and every pot you cook with. Use cold water only.",
+          "cites": [
+            "epa-lead-basic",
+            "lead"
+          ]
+        }
+      ],
+      "actions": [
+        "X4-13"
+      ],
+      "cites": [
+        "lead",
+        "gib-ccr"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "alerts",
+      "name": "Alerts and radio",
+      "lines": [
+        {
+          "lead": "Police alerts.",
+          "text": "Text 48173 to 888777.",
+          "cites": [
+            "gib-flood"
+          ],
+          "actions": [
+            "U2-09"
+          ]
+        },
+        {
+          "lead": "Radio.",
+          "text": "WJR 760 AM and WWJ 950 AM. The Fermi 2 booklet also lists WDFN 1130 AM and WCSX 94.7 FM.",
+          "cites": [
+            "fermi"
+          ],
+          "actions": [
+            "CM-11"
+          ]
+        },
+        {
+          "lead": "Weather radio.",
+          "text": "Channel 162.550. The county code to set is 026163.",
+          "cites": [
+            "nwr-mi"
+          ]
+        },
+        {
+          "lead": "Sirens.",
+          "text": "Steady for three minutes: go in and listen. Once an hour: high water. The last Wednesday of the month at 10 a.m.: a test.",
+          "cites": [
+            "fermi",
+            "gib-flood"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "name": "Ways out",
+      "lines": [
+        {
+          "lead": "By road.",
+          "text": "The routes marked for Area 4 are Jefferson Avenue north, Fort Street, Allen Road, Interstate 75 north and Telegraph Road. For Fermi 2, take the one the radio names.",
+          "cites": [
+            "fermi"
+          ],
+          "actions": [
+            "BG-21"
+          ]
+        },
+        {
+          "lead": "The next towns inland are no refuge from Fermi 2.",
+          "text": "Rockwood, Flat Rock and Carleton are in the same area and would be told to leave at the same time.",
+          "cites": [
+            "fermi"
+          ],
+          "actions": [
+            "U2-89"
+          ]
+        },
+        {
+          "lead": "Pick a place more than 10 miles from the plant,",
+          "text": "to the north or west.",
+          "cites": [
+            "fermi"
+          ],
+          "actions": [
+            "BG-22"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hospitals",
+      "name": "Hospitals",
+      "lines": [
+        {
+          "lead": "Corewell Health Trenton,",
+          "text": "5450 Fort Street. A Level II trauma center on the September 2026 state list, with a term that ran to December 13, 2026.",
+          "cites": [
+            "trauma",
+            "mcep"
+          ]
+        },
+        {
+          "lead": "Henry Ford Wyandotte,",
+          "text": "2333 Biddle Avenue. Level III.",
+          "cites": [
+            "trauma",
+            "mcep"
+          ]
+        },
+        {
+          "lead": "Corewell Health Taylor,",
+          "text": "10000 Telegraph Road. Level IV on the same list, with a term that ran to September 17, 2026.",
+          "cites": [
+            "trauma",
+            "mcep"
+          ]
+        },
+        {
+          "lead": "Children's Hospital of Michigan,",
+          "text": "3901 Beaubien, Detroit. Level I for children on the same list, with a term that ran to October 16, 2026.",
+          "cites": [
+            "trauma",
+            "mcep"
+          ]
+        },
+        {
+          "lead": "Dates that have passed.",
+          "text": "We found no newer state list. This one keeps several hospitals whose dates were already over, so a date alone does not mean that a trauma center has closed.",
+          "cites": [
+            "trauma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "lines": [
+        {
+          "lead": "From the Detroit River,",
+          "text": "treated at the regional Southwest plant. Towns as far inland as Carleton are on the same one, so a fault there would reach them too.",
+          "cites": [
+            "gib-ccr",
+            "ash-ccr"
+          ]
+        },
+        {
+          "lead": "Store a gallon a person a day,",
+          "text": "for three days first and then two weeks. Run it through the lead filter as you fill.",
+          "cites": [
+            "cdc-water-store"
+          ],
+          "actions": [
+            "U4-11",
+            "U4-14"
+          ]
+        },
+        {
+          "lead": "City water department:",
+          "text": "734-676-3952.",
+          "cites": [
+            "gib-contacts"
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Emergency",
+      "number": "911",
+      "note": "Call or text"
+    },
+    {
+      "label": "City dispatcher, if 911 fails",
+      "number": "734-676-1022"
+    },
+    {
+      "label": "City Hall",
+      "number": "734-676-3900"
+    },
+    {
+      "label": "City water department",
+      "number": "734-676-3952"
+    },
+    {
+      "label": "DTE: outage or wire down",
+      "number": "800-477-4747"
+    },
+    {
+      "label": "DTE: smell of gas",
+      "number": "800-947-5000"
+    },
+    {
+      "label": "Fermi 2 public line",
+      "number": "734-243-8600",
+      "note": "Only on in an emergency"
+    },
+    {
+      "label": "Police alerts by text",
+      "number": "48173 to 888777"
+    },
+    {
+      "label": "Radio",
+      "number": "760 AM, 950 AM"
+    },
+    {
+      "label": "Weather radio",
+      "number": "162.550",
+      "note": "Wayne County code 026163"
+    }
+  ],
+  "blanks": [
+    "My pharmacy",
+    "My bank",
+    "Place to go outside the 10-mile zone",
+    "Neighbor with a generator",
+    "Out-of-area contact"
+  ],
+  "sources": [
+    {
+      "id": "cua-dh",
+      "publisher": "DysruptionHub",
+      "title": "CU*Answers cybersecurity incident disrupts credit union banking",
+      "date": "2026-12-23",
+      "url": "https://dysruptionhub.com/cu-answers-credit-union-cyberattack/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "stateline-16",
+      "publisher": "Stateline",
+      "title": "Beset by cyberattacks, 'outgunned' states brace for an AI crisis",
+      "date": "2026-12-16",
+      "url": "https://stateline.org/2026/12/16/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sigma",
+      "publisher": "MITechNews",
+      "title": "Michigan government payments delayed by cybersecurity outage, state confirms system restored",
+      "date": "2026-12-15",
+      "url": "https://mitechnews.com/cyber-defense/michigan-government-payments-delayed-by-cybersecurity-outage-state-confirms-system-restored/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "lead",
+      "publisher": "Michigan Public",
+      "title": "Another SE Michigan community has elevated lead levels in water samples",
+      "date": "2026-11-16",
+      "url": "https://www.michiganpublic.org/public-safety/2026-11-16/another-se-michigan-community-has-elevated-lead-levels-in-water-samples",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fermi-false",
+      "publisher": "CBS Detroit",
+      "title": "Accidental Fermi 2 alert in Monroe County",
+      "date": "2026-11-05",
+      "url": "https://www.cbsnews.com/detroit/news/monroe-county-michigan-accidental-alert-fermi-ii-nuclear-plant/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fermi",
+      "publisher": "DTE Energy, with Monroe and Wayne counties",
+      "title": "Fermi 2 emergency preparedness booklet, 2027 edition",
+      "date": "2026-10",
+      "url": "https://www.dteenergy.com/content/dam/dteenergy/deg/website/common/about-us/electric-and-gas-utilities/fermi-2-power-plant/rerpBook.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hilltop-csd",
+      "publisher": "Cowboy State Daily",
+      "title": "Hilltop Bank customers report unexpected charges after cyber breach",
+      "date": "2026-09-30",
+      "url": "https://cowboystatedaily.com/2026/09/30/hilltop-bank-customers-report-unexpected-charges-after-cyber-breach/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "algonac",
+      "publisher": "DysruptionHub",
+      "title": "Algonac, Michigan water plant cyberattack",
+      "date": "2026-09-16",
+      "url": "https://dysruptionhub.com/algonac-michigan-water-plant-cyberattack/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "planet",
+      "publisher": "Planet Detroit",
+      "title": "Michigan water systems and cybersecurity",
+      "date": "2026-09-15",
+      "url": "https://planetdetroit.org/2026/09/michigan-water-systems-cybersecurity/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hilltop-0909",
+      "publisher": "Cowboy State Daily",
+      "title": "Customers shocked as 'cybersecurity incident' shuts down Hilltop Bank across Wyoming",
+      "date": "2026-09-09",
+      "url": "https://cowboystatedaily.com/2026/09/09/hilltop-bank-suffers-cybersecurity-incident-unplugs-from-internet/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "trauma",
+      "publisher": "Michigan Department of Health and Human Services",
+      "title": "Designated trauma facilities",
+      "date": "2026-09-01",
+      "url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Trauma/Designation/Designation-List/List-of-Designated-Trauma-Facilities-9126.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "record-water",
+      "publisher": "The Record",
+      "title": "Cyberattacks on US water treatment",
+      "date": "2026-08-05",
+      "url": "https://therecord.media/iran-cyberattacks-water-treatment",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cisa-water",
+      "publisher": "Cybersecurity and Infrastructure Security Agency",
+      "title": "Bulletin on attacks against water systems",
+      "date": "2026-07-30",
+      "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/422e63c",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "mpsc-july",
+      "publisher": "Michigan Public Service Commission",
+      "title": "Commission launches investigation of utility response to storms that left customers without power over Fourth of July holiday",
+      "date": "2026-07-16",
+      "url": "https://www.michigan.gov/mpsc/commission/news-releases/2026/07/16/commission-launches-investigation-into-utility-response-to-fourth-of-july-storms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wdiv-july",
+      "publisher": "WDIV",
+      "title": "Downriver residents still without full power days after storms",
+      "date": "2026-07-08",
+      "url": "https://www.clickondetroit.com/news/local/2026/07/08/downriver-residents-still-without-full-power-days-after-storms-dte-says-restoration-continues/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wdiv-seniors",
+      "publisher": "WDIV",
+      "title": "DTE power outage leaves Metro Detroit seniors without electricity for days",
+      "date": "2026-07-07",
+      "url": "https://www.clickondetroit.com/news/local/2026/07/07/dte-power-outage-leaves-metro-detroit-seniors-without-electricity-for-days/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gib-ccr",
+      "publisher": "City of Gibraltar",
+      "title": "2025 water quality report",
+      "date": "2026-06",
+      "url": "https://cityofgibraltarmi.gov/wp-content/uploads/2026/06/Gibraltar-02630-2025-CCR-COMBINED-FINAL.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dma",
+      "publisher": "Downriver Mutual Aid",
+      "title": "Meeting minutes, May 7, 2026",
+      "date": "2026-05-07",
+      "url": "https://dccwf.org/wp-content/uploads/simple-file-list/board_meetings/dma/2026-05_DMA_Minutes.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wayne-packet",
+      "publisher": "Wayne County Commission",
+      "title": "Government operations committee papers, March 11, 2026",
+      "date": "2026-03-11",
+      "url": "https://www.waynecountymi.gov/files/assets/mainsite/v/1/commission/documents/committees/govop/2026/govopspackage2026march11.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bridgepay-wglt",
+      "publisher": "WGLT",
+      "title": "Ransomware cyberattack hits City of Bloomington payment vendor",
+      "date": "2026-02-24",
+      "url": "https://www.wglt.org/local-news/2026-02-24/ransomware-cyberattack-hits-city-of-bloomington-payment-vendor",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wayne-hmp",
+      "publisher": "Wayne County",
+      "title": "Hazard mitigation plan, 2026 update",
+      "date": "2026-01-27",
+      "url": "https://online.flippingbook.com/view/109719470/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "mcep",
+      "publisher": "Michigan College of Emergency Physicians",
+      "title": "Michigan emergency departments, 2026",
+      "date": "2025-12",
+      "url": "https://www.mcep.org/wp-content/uploads/2025/12/Michigan-Emergency-Departments-2026.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "codered-cbs",
+      "publisher": "CBS Detroit",
+      "title": "Allen Park, Troy police departments notify residents of CodeRed system cyberattack",
+      "date": "2025-11-26",
+      "url": "https://www.cbsnews.com/detroit/news/allen-park-troy-police-departments-notify-residents-of-codered-system-cyberattack/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "slyon-cbs",
+      "publisher": "CBS News Detroit",
+      "title": "South Lyon schools reopen after cyber network issue",
+      "date": "2025-09-18",
+      "url": "https://www.cbsnews.com/detroit/news/south-lyon-schools-closed-for-third-day-in-response-to-cyber-network-issue",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "slyon-wdiv",
+      "publisher": "ClickOnDetroit (WDIV)",
+      "title": "South Lyon Community Schools to reopen after 3-day shutdown due to cyber issue",
+      "date": "2025-09-17",
+      "url": "https://www.clickondetroit.com/news/local/2025/09/17/south-lyon-community-schools-to-reopen-after-3-day-shutdown-due-to-cyber-issue",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "glwa",
+      "publisher": "CBS Detroit",
+      "title": "Potential cyber breach at the Great Lakes Water Authority",
+      "date": "2025-07",
+      "url": "https://www.cbsnews.com/detroit/news/potential-cyber-breach-great-lakes-water-authority-july-2025/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wayne-record",
+      "publisher": "The Record",
+      "title": "Wayne County services impacted by cyberattack",
+      "date": "2024-10-03",
+      "url": "https://therecord.media/detroit-wayne-county-services-impacted-cyberattack",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wayne-cbs",
+      "publisher": "CBS Detroit",
+      "title": "Wayne County operations after the cyber incident",
+      "date": "2024-10",
+      "url": "https://www.cbsnews.com/detroit/news/wayne-county-operations-cyber-incident",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "mclaren",
+      "publisher": "Bridge Michigan",
+      "title": "Michigan's McLaren Health Care back to normal operations after cyberattack",
+      "date": "2024-08",
+      "url": "https://bridgemi.com/michigan-health-watch/michigans-mclaren-health-care-back-normal-operations-after-cyberattack/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nrc-cyber",
+      "publisher": "US Nuclear Regulatory Commission",
+      "title": "Backgrounder on cyber security",
+      "date": "2024-06",
+      "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-cyber-security",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ascension-mp",
+      "publisher": "Michigan Public",
+      "title": "What the Ascension cyberattack means for Michigan",
+      "date": "2024-05-09",
+      "url": "https://www.michiganpublic.org/health/2024-05-09/its-causing-chaos-what-ascension-cyberattack-means-for-michigan",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cbs-911",
+      "publisher": "CBS Detroit",
+      "title": "911 call centers experiencing outages, Gibraltar city officials say",
+      "date": "2024-01-13",
+      "url": "https://www.cbsnews.com/detroit/news/911-call-centers-experiencing-outages-gibraltar-city-officials/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nws-2023",
+      "publisher": "National Weather Service, Detroit",
+      "title": "Tornadoes of August 24, 2023",
+      "date": "2023-08",
+      "url": "https://www.weather.gov/dtx/tornadoes08242023",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ash-ccr",
+      "publisher": "Ash Township",
+      "title": "2022 annual drinking water quality report",
+      "date": "2023-08",
+      "url": "https://ashtownship.org/wp-content/uploads/2023/08/2022-Annual-Drinking-Water-Quality-Report.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "911gov",
+      "publisher": "911.gov",
+      "title": "Frequently asked questions",
+      "date": "2023-03-08",
+      "url": "https://www.911.gov/calling-911/frequently-asked-questions",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "downriver-2023",
+      "publisher": "Fox 2 Detroit",
+      "title": "Metro Detroit police departments targeted in ransomware attacks",
+      "date": "2023-02-03",
+      "url": "https://www.fox2detroit.com/news/metro-detroit-police-departments-targeted-in-ransomware-attacks",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "mp-schools",
+      "publisher": "Michigan Public",
+      "title": "As hackers increase ransomware attacks, Michigan schools try to respond",
+      "date": "2023-01-31",
+      "url": "https://www.michiganpublic.org/education/2023-01-31/as-hackers-increase-ransomware-attacks-michigan-schools-try-to-respond",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wcmu-911",
+      "publisher": "WCMU",
+      "title": "Neither cyber-attack or human error caused 911 outages",
+      "date": "2023-01-16",
+      "url": "https://www.wcmu.org/local-regional-news/2023-01-16/neither-cyber-attack-or-human-error-caused-911-outages",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "mlive-911",
+      "publisher": "MLive",
+      "title": "Widespread 911 outage across Michigan spurs $6 million network upgrade",
+      "date": "2023-01-13",
+      "url": "https://www.mlive.com/news/2023/01/widespread-911-outage-across-michigan-spurs-6-million-network-resilience-upgrade.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sredford-cbs",
+      "publisher": "CBS News Detroit",
+      "title": "Officials provide update on cyberattack that shut down South Redford schools",
+      "date": "2022-09-21",
+      "url": "https://www.cbsnews.com/detroit/news/officials-provide-update-on-cyberattack-that-shut-down-south-redford-schools",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "eia-restart",
+      "publisher": "US Energy Information Administration",
+      "title": "Average U.S. retail gasoline price exceeds $3.00 for the first time since late 2014",
+      "date": "2021-05-18",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=47996",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "gib-contacts",
+      "publisher": "City of Gibraltar",
+      "title": "Contacts",
+      "date": "",
+      "url": "https://cityofgibraltarmi.gov/contacts/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gib-police",
+      "publisher": "City of Gibraltar",
+      "title": "Police department",
+      "date": "",
+      "url": "https://cityofgibraltarmi.gov/police-department/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gib-flood",
+      "publisher": "City of Gibraltar",
+      "title": "Flood protection",
+      "date": "",
+      "url": "https://cityofgibraltarmi.gov/flood-protection/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dte",
+      "publisher": "DTE Energy",
+      "title": "Contact us",
+      "date": "",
+      "url": "https://dteenergy.com/us/en/quicklinks/contact-us.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nixle",
+      "publisher": "Nixle",
+      "title": "Gibraltar Police Department",
+      "date": "",
+      "url": "https://nixle.us/gibraltar-police-department/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sea-archive",
+      "publisher": "Port of Seattle",
+      "title": "Port cyberattack archive",
+      "date": "",
+      "url": "https://www.portseattle.org/news/port-cyberattack-archive",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "mi-cdrp",
+      "publisher": "Michigan Department of Technology, Management and Budget",
+      "title": "Cyber disruption response plan",
+      "date": "",
+      "url": "https://www.michigan.gov/dtmb/services/cybersecurity/cyber-disruption-response-plan",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "mi-mc3",
+      "publisher": "Michigan Department of Technology, Management and Budget",
+      "title": "Cyber incident response for local governments",
+      "date": "",
+      "url": "https://www.michigan.gov/dtmb/services/cybersecurity/cyber-partners/cyber-incident-response",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nwr-mi",
+      "publisher": "National Weather Service",
+      "title": "Weather radio county coverage, Michigan",
+      "date": "",
+      "url": "https://www.weather.gov/nwr/county_coverage?State=MI",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wayne-em",
+      "publisher": "Wayne County",
+      "title": "Emergency Management",
+      "date": "",
+      "url": "https://www.waynecountymi.gov/Services/Public-Safety/Emergency-Management",
+      "checked": "2026-12-24"
+    }
+  ]
+}

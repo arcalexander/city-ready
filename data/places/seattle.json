@@ -1,0 +1,1202 @@
+{
+  "id": "seattle",
+  "name": "Seattle",
+  "region": "King County, Washington",
+  "checked": "2026-12-23",
+  "summary": "The airport, the public library, the county court records and the toll system have each been hit since 2024. What failed, what kept working, and what to do.",
+  "lead": "The city says it has yet to see a large-scale attack. Its airport and its library were hit in 2024, and the county's court records and the state's toll system in November 2026. Each time the planes, the branches, the hearings and the road kept going, and the screens did not.",
+  "first": [
+    {
+      "lead": "Sign up for both alert systems.",
+      "text": "One is AlertSeattle, from the city. The other is ALERT King County. They run on two different companies' computers, so one can fail without the other.",
+      "cites": [
+        "alertseattle",
+        "alertkc"
+      ],
+      "actions": [
+        "U2-09"
+      ]
+    },
+    {
+      "lead": "Write down 206-583-2111.",
+      "text": "It reaches Seattle police and fire dispatch without 911. Keep it for a day when 911 will not connect. You can also text 911 here.",
+      "cites": [
+        "kc911-local",
+        "kc911-modern"
+      ],
+      "actions": [
+        "CM-02"
+      ]
+    },
+    {
+      "lead": "Put KIRO, 710 AM, on a battery radio.",
+      "text": "It is the one station in Washington that FEMA has equipped to stay on the air through a disaster.",
+      "cites": [
+        "fema-kiro",
+        "wa-eas"
+      ],
+      "actions": [
+        "U2-40",
+        "CM-11"
+      ]
+    },
+    {
+      "lead": "Find the emergency hub nearest your home.",
+      "text": "When phones are down, neighbors gather there and pass on news by radio and whiteboard. The city lists 135.",
+      "cites": [
+        "hubs",
+        "hubs-resilience"
+      ],
+      "actions": [
+        "NB-01"
+      ]
+    },
+    {
+      "lead": "Work up to two weeks of water.",
+      "text": "The city's own study says a catastrophic earthquake would empty the pipes within a day.",
+      "cites": [
+        "spu-quake",
+        "cdc-water-store",
+        "fox-quake"
+      ],
+      "actions": [
+        "U4-11",
+        "U2-32"
+      ]
+    },
+    {
+      "lead": "Keep cash in small bills and a written list of your medicines.",
+      "text": "Card machines and hospital records can both go down in an attack.",
+      "cites": [
+        "ready-financial",
+        "ascension-mp"
+      ],
+      "actions": [
+        "MD-01",
+        "FN-11"
+      ]
+    }
+  ],
+  "cyber": {
+    "happened": [
+      {
+        "date": "2026-12-10",
+        "when": "Week of December 7, 2026",
+        "lead": "Tacoma and MultiCare",
+        "text": "South of the city, parts of Tacoma's website and some of its mapping tools failed on Thursday, December 10. The website was back the next day. Earlier that week the MultiCare hospital group lost MyChart, virtual visits and online bill payment, and by Friday morning it had them back. Its hospitals, clinics and emergency rooms kept working throughout.",
+        "cites": [
+          "tacoma-chron",
+          "tacoma-mynw"
+        ]
+      },
+      {
+        "date": "2026-11-22",
+        "when": "From November 22, 2026",
+        "lead": "Good To Go tolls",
+        "text": "Someone tried to break in to the company that runs the state's toll accounts, and it shut its systems down. Phone service came back on November 27. The website was still down the next day, and by December 2 the state was sending drivers to it again. The road equipment kept reading toll passes.",
+        "cites": [
+          "gtg-kiro",
+          "gtg-mynw",
+          "gtg-dysr"
+        ]
+      },
+      {
+        "date": "2026-11-13",
+        "when": "From November 13, 2026",
+        "lead": "The county's court records",
+        "text": "The company behind the KC Script portal cut off access after attempted attacks. The clerk said the portal itself was not hacked. People filed by email, by fax or in person. It was still down on December 1, and we could not confirm the date it returned.",
+        "cites": [
+          "kcscript-kiro",
+          "kcscript-govtech",
+          "kcscript-publicola"
+        ]
+      },
+      {
+        "date": "2026-06-15",
+        "when": "June 15, 2026",
+        "lead": "911: technical trouble, cause not given",
+        "text": "On a Monday afternoon 911 calls were delayed or arrived without a location in nearly a dozen Washington counties. Reports ran from about 4:30 to 6:30. Seattle and King County appeared to be fine, and texts to 911 still went through.",
+        "cites": [
+          "911-june"
+        ]
+      },
+      {
+        "date": "2024-09-09",
+        "when": "September 9 to 11, 2024",
+        "lead": "Highline schools",
+        "text": "The district just south of the city, with about 17,500 students, closed for three days and then opened with no internet. It was later called ransomware. Months afterward the district said Social Security numbers, bank details and student records had been exposed.",
+        "cites": [
+          "highline-geekwire",
+          "highline-cascade",
+          "highline-govtech"
+        ]
+      },
+      {
+        "date": "2024-08-24",
+        "when": "August 24 to September 11, 2024",
+        "lead": "Seattle-Tacoma airport",
+        "text": "Ransomware took out the bag system, check-in kiosks, flight screens and Wi-Fi. Flights kept leaving. Staff moved more than 7,000 bags by hand and wrote out bag tags and boarding passes. Kiosks took 11 days to return and the last screens 18. The Port refused to pay.",
+        "cites": [
+          "sea-archive",
+          "sea-senate",
+          "sea-improve"
+        ]
+      },
+      {
+        "date": "2024-05-25",
+        "when": "Late May to early September 2024",
+        "lead": "Seattle Public Library",
+        "text": "Everything went down at once: the catalog, e-books, public computers and Wi-Fi. Getting all of it back took 90 days and cost more than $1 million.",
+        "cites": [
+          "spl-cascade",
+          "spl-kuow"
+        ]
+      },
+      {
+        "date": "2023-11-20",
+        "when": "Thanksgiving week 2023",
+        "lead": "Fred Hutch cancer center",
+        "text": "It took its clinical network offline. Its clinics stayed open and MyChart still worked.",
+        "cites": [
+          "hutch-beckers"
+        ]
+      },
+      {
+        "date": "2023-11-07",
+        "when": "November 2023",
+        "lead": "Washington State Ferries",
+        "text": "The website, the app and the vessel map went down for several days. The boats kept sailing.",
+        "cites": [
+          "wsf-marinelog"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "id": "911",
+        "name": "911",
+        "expect": "slows",
+        "line": "If the call fails, you can text 911 or dial ten digits",
+        "runs": "Seattle's own dispatchers take calls in the city. The sheriff's center takes them for unincorporated King County, Metro buses and Sound Transit.",
+        "attack": "The city's analysis says most hospitals, fire stations, ambulance services and 911 centers have generators or batteries, which help in a power cut but not against every kind of attack. It says ambulance services have radio networks of their own. Elsewhere, attacks have put dispatchers on pen and paper or sent calls to a neighboring center.",
+        "backup": "Text to 911 works across King County. It takes text only, in English, with no pictures.",
+        "you": "Call 911. If it will not connect, text 911 with your address, the city and what you need. Then try 206-583-2111. A cell phone with no plan can still call 911 while it has a charge. If nothing works, go to the nearest fire station.",
+        "cites": [
+          "kc911-local",
+          "kc911-modern",
+          "shiva-cyber",
+          "nola-911"
+        ]
+      },
+      {
+        "id": "water",
+        "name": "Water",
+        "expect": "runs",
+        "line": "Most of it flows downhill, with no pump to stop",
+        "runs": "Seattle Public Utilities, for the city and many of its suburbs.",
+        "attack": "The city's analysis says an attack on the controls could push crews onto manual backups and cause a temporary shortage, and could still harm public health. It adds that the system runs mostly on gravity, which makes it less open to this kind of trouble.",
+        "you": "Fill clean containers early. If you are told to boil, boil for one minute.",
+        "cites": [
+          "shiva-cyber",
+          "cdc-water-advisories"
+        ]
+      },
+      {
+        "id": "power",
+        "name": "Power and gas",
+        "expect": "runs",
+        "line": "The city calls its controls vulnerable. Storms are what usually cut it",
+        "runs": "Seattle City Light, which the city owns. Puget Sound Energy (PSE) serves most of the county outside it.",
+        "attack": "The city's analysis says the power controls are still open to attack and that losing generation could mean brownouts. We found no US power cut caused by a cyberattack. The snowstorm of December 20, 2026 put about 60,000 City Light and 300,000 PSE customers in the dark.",
+        "backup": "Crews can work around the controls by hand. The city says the whole system would run far worse that way.",
+        "you": "Plan for several days without it. Report an outage to City Light at 206-684-3000. If your neighbors have power and you do not, report that too: the damage may be on your own line. If you smell gas, leave first, touch no switches, and call PSE at 888-225-5773 from outside.",
+        "cites": [
+          "shiva-cyber",
+          "snow-komo",
+          "cl-restore",
+          "cl-phone",
+          "pse-gas",
+          "snow-nacionale"
+        ]
+      },
+      {
+        "id": "hospitals",
+        "name": "Hospitals and pharmacies",
+        "expect": "slows",
+        "line": "Care went on in both attacks near here. MyChart did not always",
+        "runs": "Each hospital group runs its own computers. Harborview and UW Medical Center belong to one group. Swedish and Seattle Children's do not.",
+        "attack": "Records, phones, online visits and bill payment go first. Staff work on paper and waits grow.",
+        "you": "Go if you need care. Bring your medicine list or the bottles. If MyChart is down, call the clinic or go in person.",
+        "cites": [
+          "tacoma-mynw",
+          "hutch-beckers",
+          "harborview",
+          "ascension-mp"
+        ]
+      },
+      {
+        "id": "alerts",
+        "name": "Phones and alerts",
+        "expect": "slows",
+        "line": "Two alert systems, one lead radio station, and neighbors with radios",
+        "runs": "The city sends AlertSeattle through Smart911. The county sends ALERT King County through Everbridge.",
+        "attack": "In November 2025 an attack took down a third company, CodeRED, for towns in more than a dozen states. The company gave up on the old system and rebuilt from a copy made that March, so later sign-ups were probably lost.",
+        "backup": "Radio, then the hubs. The head of Seattle's emergency office calls ham radio the most reliable tool in a disaster and says the city relies on it a lot.",
+        "you": "Sign up for both. If your phone goes quiet, turn on 710 AM, then walk to your hub.",
+        "cites": [
+          "alertseattle",
+          "alertkc",
+          "codered-sw",
+          "fema-kiro",
+          "kuow-islands",
+          "codered-bc"
+        ]
+      },
+      {
+        "id": "money",
+        "name": "Cards, banks and pay",
+        "expect": "slows",
+        "line": "Banks and card companies have failed one at a time, not all at once",
+        "attack": "One bank in Wyoming was out for two weeks in September 2026. Its debit cards still worked, up to a daily limit. In December, attacks took down state payment systems and unemployment websites around the country. Washington was not on the lists we read.",
+        "you": "Pay in cash and keep the receipt. Keep a card from a second bank. Call your bank on the number printed on the card.",
+        "cites": [
+          "hilltop-csd",
+          "stateline-16",
+          "ready-financial"
+        ]
+      },
+      {
+        "id": "travel",
+        "name": "Airport, ferries, buses and tolls",
+        "expect": "slows",
+        "line": "Planes and boats kept moving. Bags, screens and apps stopped",
+        "attack": "The airport lost its bag system for days in 2024, and the ferries lost their app in 2023. Ransomware also hit Pierce Transit, the bus agency to the south, in 2023, and its buses ran as normal. The city's analysis adds one more: crashes, if an attack upsets the traffic signals.",
+        "you": "Flying: use the airline's own app for the boarding pass, carry your bag on, and arrive two hours early, or three for an international flight. Treat a dark signal as a four-way stop. For ferries, call 206-464-6400.",
+        "cites": [
+          "sea-archive",
+          "sea-senate",
+          "wsf-marinelog",
+          "pierce-record",
+          "shiva-cyber",
+          "kc-outage",
+          "wsf-plan"
+        ]
+      },
+      {
+        "id": "offices",
+        "name": "City, county and courts",
+        "expect": "stops",
+        "line": "The library took 90 days. The court portal took weeks",
+        "attack": "Websites, records and online payments stop. Counters and hearings carry on by paper, email and fax.",
+        "you": "File in person and keep a stamped copy. If a bill is late because their system was down, ask for the fee to be waived. The toll agency told people to do exactly that.",
+        "cites": [
+          "spl-cascade",
+          "kcscript-govtech",
+          "kcscript-kiro",
+          "gtg-mynw"
+        ]
+      },
+      {
+        "id": "schools",
+        "name": "Schools",
+        "expect": "stops",
+        "line": "Highline, just south of the city, shut for three days in 2024",
+        "runs": "Seattle Public Schools in the city. Each suburb has a district of its own.",
+        "attack": "Highline could not manage its bus routes, take attendance or send emergency messages, so it closed. We found no attack that shut Seattle's own schools.",
+        "backup": "Highline opened again with no internet, and told its staff not to use school computers.",
+        "you": "Work out who looks after the children if school is shut for days, and put two adults besides you on the pick-up list. Give the school their medicines and allergies on paper. Look for news of a closing on local radio too, because the school's own messages may be the thing that is down.",
+        "cites": [
+          "highline-geekwire",
+          "highline-cascade"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "name": "The first hour",
+        "lines": [
+          {
+            "lead": "Radio on:",
+            "text": "710 AM, or 97.3 FM.",
+            "cites": [
+              "wa-eas",
+              "fema-kiro"
+            ],
+            "actions": [
+              "U2-40"
+            ]
+          },
+          {
+            "lead": "Emergency and no answer at 911?",
+            "text": "Text 911, then dial 206-583-2111.",
+            "cites": [
+              "kc911-modern",
+              "kc911-local"
+            ]
+          },
+          {
+            "lead": "Fill clean containers from the tap.",
+            "text": "",
+            "actions": [
+              "U4-14"
+            ]
+          },
+          {
+            "lead": "Text your out-of-area contact.",
+            "text": "",
+            "actions": [
+              "CM-01",
+              "U2-02"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The first day",
+        "lines": [
+          {
+            "lead": "Walk to your hub",
+            "text": "for news, or to pass a message on. Hubs are run by volunteers and do not hand out supplies.",
+            "cites": [
+              "hubs",
+              "hubs-resilience"
+            ]
+          },
+          {
+            "lead": "Check on the neighbor",
+            "text": "who relies on a machine, an elevator or a daily visit.",
+            "actions": [
+              "NB-01",
+              "U2-106"
+            ]
+          },
+          {
+            "lead": "Pay in cash.",
+            "text": "",
+            "actions": [
+              "MD-01"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The first week",
+        "lines": [
+          {
+            "lead": "Refill medicine early,",
+            "text": "and keep a week in hand.",
+            "actions": [
+              "FN-12"
+            ]
+          },
+          {
+            "lead": "Court date?",
+            "text": "Go. Hearings went on in November 2026 with the portal down.",
+            "cites": [
+              "kcscript-kiro",
+              "kcscript-govtech"
+            ]
+          },
+          {
+            "lead": "Change any password you used twice.",
+            "text": "Start with email and the bank.",
+            "cites": [
+              "cisa-secure"
+            ]
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "lead": "The city.",
+        "text": "Its hazard page says manual backups still exist for transportation, water and power, and that service would be worse on them. Its longer analysis calls a more sophisticated attempt only a matter of time and says the city keeps spare data centers in Spokane and Tukwila. That analysis has no date, and its newest examples are from 2018.",
+        "cites": [
+          "seattle-cyber",
+          "shiva-cyber"
+        ]
+      },
+      {
+        "lead": "The state.",
+        "text": "Washington has had a plan for a major cyberattack since December 16, 2024. The state emergency center runs the response, the state technology agency helps local networks, and the governor can call out the National Guard. The plan also says how ready local governments are varies.",
+        "cites": [
+          "wa-cyber-plan"
+        ]
+      }
+    ],
+    "unknown": [
+      {
+        "text": "When the county's court portal came back."
+      },
+      {
+        "text": "How long the water and power systems could be run by hand."
+      },
+      {
+        "text": "Whether Metro or Sound Transit has a public plan for running without its computers. We did not find one."
+      }
+    ]
+  },
+  "risks": [
+    {
+      "id": "quake",
+      "name": "Earthquake",
+      "text": "It is among the city's highest-rated risks. A catastrophic one would take all water pressure within 16 to 24 hours. The city's study expects most of its customers back in 18 to 35 days and the last in up to 80. Its emergency director says broken bridges could leave the city in several islands.",
+      "do": [
+        {
+          "text": "Drop, cover and hold on. Afterward expect to get around on foot, not by car.",
+          "cites": [
+            "kuow-islands",
+            "usgs-quake"
+          ]
+        }
+      ],
+      "actions": [
+        "U2-161",
+        "U2-12",
+        "U6-27",
+        "U2-32"
+      ],
+      "cites": [
+        "seattle-hazards",
+        "spu-quake",
+        "kuow-islands"
+      ]
+    },
+    {
+      "id": "tsunami",
+      "name": "Tsunami in Elliott Bay",
+      "text": "State modelers looked at a magnitude 7.5 quake on the Seattle Fault. Waves would reach Alki and the Elliott Bay shore in under three minutes and flood some places more than 20 feet deep.",
+      "do": [
+        {
+          "text": "Near the water, the shaking is the only warning. Hold on until it stops, then walk to high ground at once.",
+          "cites": [
+            "dnr-tsunami"
+          ]
+        }
+      ],
+      "cites": [
+        "dnr-tsunami"
+      ]
+    },
+    {
+      "id": "storms",
+      "name": "Snow, wind and long outages",
+      "text": "The December 20, 2026 snow cut power to nearly 500,000 customers in the region at one point. PSE called the repair a multi-day effort.",
+      "do": [
+        {
+          "text": "Treat every downed wire as live: stay 35 feet away and call 911. Never heat a home with a gas oven, a grill or a camp stove. Run a generator outside only, at least 20 feet from the house, with the exhaust pointed away.",
+          "cites": [
+            "cl-wire",
+            "kc-outage",
+            "cpsc-generator"
+          ]
+        }
+      ],
+      "actions": [
+        "PL-02",
+        "HC-22",
+        "U2-106"
+      ],
+      "cites": [
+        "snow-komo",
+        "snow-nacionale"
+      ]
+    },
+    {
+      "id": "smoke",
+      "name": "Wildfire smoke",
+      "text": "In 2022 smoke reached every air monitor in the area on 19 days in October. On October 18 and 19 that year Seattle was widely reported to have the worst air of any major city.",
+      "do": [
+        {
+          "text": "Pick one room to keep clean, with a filter that fits it.",
+          "cites": [
+            "epa-smoke-indoor"
+          ]
+        }
+      ],
+      "actions": [
+        "AR-01",
+        "AR-03"
+      ],
+      "cites": [
+        "smoke-pscaa",
+        "smoke-ecy"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "alerts",
+      "name": "Alerts and radio",
+      "lines": [
+        {
+          "lead": "AlertSeattle.",
+          "text": "Sign up online through Smart911. Real texts come from 226787, 67283, 22911, 78015 or 81437.",
+          "cites": [
+            "alertseattle"
+          ],
+          "actions": [
+            "U2-09"
+          ]
+        },
+        {
+          "lead": "ALERT King County.",
+          "text": "A separate sign-up, in many languages. It covers addresses, emails and phones.",
+          "cites": [
+            "alertkc"
+          ]
+        },
+        {
+          "lead": "Radio.",
+          "text": "KIRO 710 AM first. The state plan also names KIRO 97.3 FM and KNKX 88.5 FM as the stations others in this area listen to for warnings.",
+          "cites": [
+            "fema-kiro",
+            "wa-eas"
+          ],
+          "actions": [
+            "CM-11"
+          ]
+        },
+        {
+          "lead": "Weather radio.",
+          "text": "Station KHB-60 on 162.55 MHz covers King, Pierce, Kitsap, Snohomish and Mason counties.",
+          "cites": [
+            "nwr-wa"
+          ]
+        },
+        {
+          "lead": "Emergency hubs.",
+          "text": "The city lists 135 places and volunteers say 68 are active, so check that yours is one of them.",
+          "cites": [
+            "hubs",
+            "hubs-resilience"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "name": "Ways out",
+      "lines": [
+        {
+          "lead": "Count your bridges.",
+          "text": "The emergency director says getting around the city means crossing a lot of them, and calls West Seattle practically an island already.",
+          "cites": [
+            "kuow-islands"
+          ]
+        },
+        {
+          "lead": "So pick two meeting places:",
+          "text": "one you can walk to without crossing a bridge, and one well outside the city. Mark both on a paper map.",
+          "actions": [
+            "U2-89",
+            "BG-21",
+            "BG-22"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hospitals",
+      "name": "Hospitals",
+      "lines": [
+        {
+          "lead": "Harborview Medical Center,",
+          "text": "325 9th Avenue, 206-744-3000. The only Level I trauma and burn center in Washington, for adults and children.",
+          "cites": [
+            "harborview",
+            "wa-trauma"
+          ]
+        },
+        {
+          "lead": "UW Medical Center, in Montlake,",
+          "text": "1959 NE Pacific Street, 206-598-3300. Open day and night. Same group as Harborview, so one attack could reach both.",
+          "cites": [
+            "uwmc-ed"
+          ]
+        },
+        {
+          "lead": "Swedish First Hill,",
+          "text": "emergency room at 700 Minor Avenue, 206-386-6000. A different group.",
+          "cites": [
+            "swedish-fh"
+          ]
+        },
+        {
+          "lead": "Seattle Children's,",
+          "text": "4800 Sand Point Way NE, entered from Penny Drive, 206-987-2000. Its emergency entrance is open day and night.",
+          "cites": [
+            "childrens"
+          ]
+        },
+        {
+          "lead": "Pick two",
+          "text": "from different groups, and make one of them on your own side of the bridges."
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "lines": [
+        {
+          "lead": "Store a gallon a person a day.",
+          "text": "Three days first, then two weeks. The city's water study put the chance of a severe quake at 15 to 20 percent in 50 years.",
+          "cites": [
+            "cdc-water-store",
+            "spu-quake",
+            "fox-quake"
+          ],
+          "actions": [
+            "U4-11",
+            "U2-32"
+          ]
+        },
+        {
+          "lead": "Report a broken main",
+          "text": "or a sewer backup to Seattle Public Utilities at 206-386-1800, day or night.",
+          "cites": [
+            "spu-phone",
+            "spu-orc"
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Emergency",
+      "number": "911",
+      "note": "By voice or by text"
+    },
+    {
+      "label": "Seattle police and fire, if 911 fails",
+      "number": "206-583-2111"
+    },
+    {
+      "label": "City Light: outage",
+      "number": "206-684-3000"
+    },
+    {
+      "label": "Water or sewer emergency",
+      "number": "206-386-1800"
+    },
+    {
+      "label": "PSE: outage or smell of gas",
+      "number": "888-225-5773"
+    },
+    {
+      "label": "Harborview Medical Center",
+      "number": "206-744-3000"
+    },
+    {
+      "label": "Swedish First Hill",
+      "number": "206-386-6000"
+    },
+    {
+      "label": "Seattle Children's",
+      "number": "206-987-2000"
+    },
+    {
+      "label": "State ferries",
+      "number": "206-464-6400"
+    },
+    {
+      "label": "Radio",
+      "number": "710 AM, 97.3 FM"
+    },
+    {
+      "label": "Weather radio",
+      "number": "162.55 MHz"
+    }
+  ],
+  "blanks": [
+    "Nearest fire station",
+    "My emergency hub",
+    "My bank",
+    "My pharmacy",
+    "Out-of-area contact"
+  ],
+  "sources": [
+    {
+      "id": "snow-komo",
+      "publisher": "KOMO News",
+      "title": "Power crews race to reconnect customers after snowstorm",
+      "date": "2026-12-22",
+      "url": "https://komonews.com/news/local/power-crews-race-to-reconnect-customers-after-snowstorm-highlands-hanukkah-eve-storm-bomb-cyclone-seattle-city-light-puget-sound-energy-pse-power-lines",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "snow-nacionale",
+      "publisher": "Nacionale News",
+      "title": "Puget Sound power outages: about 107,000 PSE customers still out Tuesday, City Light near 5,500",
+      "date": "2026-12-22",
+      "url": "https://www.nacionale.com/en/articles/seattle-power-outage-snow-sunday-december-20-pse-city-light-when-restored",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "stateline-16",
+      "publisher": "Stateline",
+      "title": "Beset by cyberattacks, 'outgunned' states brace for an AI crisis",
+      "date": "2026-12-16",
+      "url": "https://stateline.org/2026/12/16/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "tacoma-chron",
+      "publisher": "The Seattle Times, in The Daily Chronicle",
+      "title": "Cyberattacks at City of Tacoma, MultiCare cause service issues",
+      "date": "2026-12-13",
+      "url": "https://www.chronline.com/stories/cyberattacks-at-city-of-tacoma-multicare-cause-service-issues,413358",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "tacoma-mynw",
+      "publisher": "MyNorthwest",
+      "title": "Tacoma website back online",
+      "date": "2026-12-11",
+      "url": "https://mynorthwest.com/local/tacoma-website-back-online/4311105",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gtg-dysr",
+      "publisher": "DysruptionHub",
+      "title": "Washington State Department of Transportation, November 2026",
+      "date": "2026-12-02",
+      "url": "https://dysruptionhub.com/incidents/profiles/washington-state-department-of-transportation-2026-01/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kcscript-publicola",
+      "publisher": "PubliCola",
+      "title": "County and city records systems remain down",
+      "date": "2026-12-01",
+      "url": "https://publicola.com/2026/12/01/nothing-works-everything-is-broken-county-and-city-records-systems-remain-down/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gtg-kiro",
+      "publisher": "KIRO 7",
+      "title": "Good To Go! website remains offline, but customer service is available by phone",
+      "date": "2026-11-28",
+      "url": "https://www.kiro7.com/news/local/good-go-website-remains-offline-customer-service-is-available-by-phone/POTQRGOO2FEILO34KDHCIQ7K2Q/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gtg-mynw",
+      "publisher": "MyNorthwest",
+      "title": "Good To Go! phone line back after cybersecurity outage; website still down",
+      "date": "2026-11-27",
+      "url": "https://mynorthwest.com/chokepoints/good-to-go/4304214",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kcscript-kiro",
+      "publisher": "KIRO 7",
+      "title": "King County eyes Monday reopening of court filing portal after cyberthreat warning",
+      "date": "2026-11-25",
+      "url": "https://www.kiro7.com/news/local/king-county-eyes-monday-reopening-court-filing-portal-after-cyberthreat-warning/KBUQOKOMA5FMNJUFBY6EUUMBUE/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kcscript-govtech",
+      "publisher": "The Seattle Times, in Government Technology",
+      "title": "Cyber concerns keep King County, Wash., court portal offline",
+      "date": "2026-11-24",
+      "url": "https://www.govtech.com/security/cyber-concerns-keep-king-county-wash-court-portal-offline",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "harborview",
+      "publisher": "UW Medicine",
+      "title": "Harborview Medical Center",
+      "date": "2026-11-20",
+      "url": "https://www.uwmedicine.org/locations/harborview-medical-center",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hubs-resilience",
+      "publisher": "Resilience.org",
+      "title": "How Seattle's emergency hubs build a disaster-prepared community",
+      "date": "2026-11-06",
+      "url": "https://www.resilience.org/stories/2026-11-06/how-seattles-emergency-hubs-build-a-disaster-prepared-community/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hilltop-csd",
+      "publisher": "Cowboy State Daily",
+      "title": "Hilltop Bank customers report unexpected charges after cyber breach",
+      "date": "2026-09-30",
+      "url": "https://cowboystatedaily.com/2026/09/30/hilltop-bank-customers-report-unexpected-charges-after-cyber-breach/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "alertseattle",
+      "publisher": "City of Seattle",
+      "title": "AlertSeattle questions and answers",
+      "date": "2026-07-02",
+      "url": "https://alert.seattle.gov/alertseattle-faq/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "911-june",
+      "publisher": "KIRO 7, on Yahoo News",
+      "title": "911 restored after Washington experiences statewide outage",
+      "date": "2026-06-16",
+      "url": "https://www.yahoo.com/news/us/articles/911-restored-washington-experiences-statewide-180646325.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wa-trauma",
+      "publisher": "Washington Department of Health",
+      "title": "Designated trauma services",
+      "date": "2026-05",
+      "url": "https://doh.wa.gov/sites/default/files/2022-02/530101.pdf",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "wsf-plan",
+      "publisher": "Washington State Ferries",
+      "title": "Service Contingency Plan 2026",
+      "date": "2026-04",
+      "url": "https://wsdot.wa.gov/sites/default/files/2026-04/WSF-Service-Contingency-Plan-2026.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sea-improve",
+      "publisher": "Airport Improvement",
+      "title": "Cyberattack setbacks lead to process refinements at Seattle-Tacoma",
+      "date": "2026-01-23",
+      "url": "https://airportimprovement.com/article/cyberattack-setbacks-lead-to-process-refinements-renewed-precautions-at-seattle-tacoma-intl/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "codered-sw",
+      "publisher": "SecurityWeek",
+      "title": "Ransomware attack disrupts local emergency alert system across US",
+      "date": "2025-11-26",
+      "url": "https://www.securityweek.com/ransomware-attack-disrupts-local-emergency-alert-system-across-us/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "codered-bc",
+      "publisher": "BleepingComputer",
+      "title": "OnSolve CodeRED cyberattack disrupts emergency alert systems nationwide",
+      "date": "2025-11-25",
+      "url": "https://www.bleepingcomputer.com/news/security/onsolve-codered-cyberattack-disrupts-emergency-alert-systems-nationwide/amp/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kuow-islands",
+      "publisher": "KUOW",
+      "title": "An earthquake could break Seattle into several 'islands'",
+      "date": "2025-08-06",
+      "url": "https://www.kuow.org/governing/2025-07-30/an-earthquake-could-break-seattle-into-7-islands",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "highline-govtech",
+      "publisher": "The Seattle Times, in Government Technology",
+      "title": "2024 ransomware attack compromised data from Highline schools, Wash.",
+      "date": "2025-04-03",
+      "url": "https://www.govtech.com/education/k-12/2024-ransomware-attack-compromised-data-from-highline-schools-wash",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nwr-wa",
+      "publisher": "Washington Emergency Management Division",
+      "title": "State Emergency Alert System plan, weather radio stations",
+      "date": "2024-12-18",
+      "url": "https://mil.wa.gov/asset/6778202ad5ec0/Tab%20B-11_NWS%20Information%2012-18-24.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wa-cyber-plan",
+      "publisher": "Washington Military Department",
+      "title": "Washington State Significant Cyber Incident Response Plan",
+      "date": "2024-12-16",
+      "url": "https://mil.wa.gov/asset/67633db313f94/WA%20State%20Significant%20Cyber%20Incident%20Response%20Plan.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "spl-kuow",
+      "publisher": "KUOW",
+      "title": "Recovery from cyberattack costs Seattle Public Library over $1 million",
+      "date": "2024-09-27",
+      "url": "https://www.kuow.org/technology/2024-09-27/recovery-from-cyberattack-costs-seattle-public-library-over-1-million",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sea-senate",
+      "publisher": "US Senate Commerce Committee",
+      "title": "Testimony of Lance Lyttle, the airport's managing director",
+      "date": "2024-09-18",
+      "url": "https://www.commerce.senate.gov/services/files/A254A80D-EB70-4F21-BAD4-5ACF13CA6088",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "highline-geekwire",
+      "publisher": "GeekWire",
+      "title": "Highline Public Schools will reopen classes, without internet, amid cyberattack recovery",
+      "date": "2024-09-11",
+      "url": "https://www.geekwire.com/2024/highline-public-schools-will-reopen-classes-without-internet-amid-cyberattack-recovery/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "highline-cascade",
+      "publisher": "Cascade PBS",
+      "title": "Highline Public Schools to reopen Thursday after cyberattack",
+      "date": "2024-09-11",
+      "url": "https://www.cascadepbs.org/briefs/2024/09/highline-public-schools-reopen-thursday-after-cyberattack",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "spl-cascade",
+      "publisher": "Cascade PBS",
+      "title": "All Seattle Public Library services restored after cyberattack",
+      "date": "2024-09-03",
+      "url": "https://www.cascadepbs.org/briefs/2024/09/all-seattle-public-library-services-restored-after-cyberattack",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ascension-mp",
+      "publisher": "Michigan Public",
+      "title": "What the Ascension cyberattack means for patients",
+      "date": "2024-05-09",
+      "url": "https://www.michiganpublic.org/health/2024-05-09/its-causing-chaos-what-ascension-cyberattack-means-for-michigan",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "spu-orc",
+      "publisher": "Seattle Public Utilities",
+      "title": "SPU provides round-the-clock freeze response",
+      "date": "2024-01-18",
+      "url": "https://atyourservice.seattle.gov/2024/01/18/spus-round-the-clock-freeze-response/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hutch-beckers",
+      "publisher": "Becker's Hospital Review",
+      "title": "Fred Hutch takes IT systems offline following cyberattack",
+      "date": "2023-12-04",
+      "url": "https://www.beckershospitalreview.com/cybersecurity/fred-hutch-takes-it-systems-offline-following-cyberattack",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wsf-marinelog",
+      "publisher": "Marine Log",
+      "title": "Cyberattack hits Washington State Ferries",
+      "date": "2023-11-13",
+      "url": "https://www.marinelog.com/passenger/ferries/cyberattack-hits-washington-state-ferries/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pierce-record",
+      "publisher": "The Record",
+      "title": "Washington state public bus system confirms ransomware attack",
+      "date": "2023-03-01",
+      "url": "https://therecord.media/pierce-transit-washington-ransomware-attack-lockbit",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "smoke-ecy",
+      "publisher": "Washington Department of Ecology",
+      "title": "We've seen fire, and we've seen rain",
+      "date": "2022-11-11",
+      "url": "https://ecology.wa.gov/blog/november-2022/goodbye-summer-hello-winter",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "spu-phone",
+      "publisher": "West Seattle Blog",
+      "title": "Thousands lose water in West Seattle after big break",
+      "date": "2022-08-15",
+      "url": "https://westseattleblog.com/2022/08/water-outage-in-west-seattle/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dnr-tsunami",
+      "publisher": "Washington Department of Natural Resources",
+      "title": "Seattle Fault tsunami study",
+      "date": "2022-07-07",
+      "url": "https://dnr.wa.gov/node/39417",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fema-kiro",
+      "publisher": "FEMA",
+      "title": "FEMA and KIRO modernize the emergency broadcast station",
+      "date": "2021-11-18",
+      "url": "https://www.fema.gov/print/pdf/node/628587",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wa-eas",
+      "publisher": "Washington Emergency Management Division",
+      "title": "State Emergency Alert System plan, monitoring assignments",
+      "date": "2021-09",
+      "url": "https://mil.wa.gov/asset/6144f3bded606",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nola-911",
+      "publisher": "City of New Orleans, NOLA Ready",
+      "title": "911 service outage",
+      "date": "2021-08-30",
+      "url": "https://ready.nola.gov/incident/hurricane-ida/911-service-outage/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cl-wire",
+      "publisher": "Seattle City Light",
+      "title": "Windstorm outage update, January 13",
+      "date": "2021-01-13",
+      "url": "https://powerlines.seattle.gov/2021/01/13/jan-13-windstorm-outage-update/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fox-quake",
+      "publisher": "FOX 13 Seattle",
+      "title": "Water supply could be down for 2 months if catastrophic earthquake hits",
+      "date": "2018-12-03",
+      "url": "https://www.fox13seattle.com/news/water-supply-could-be-down-for-2-months-if-catastrophic-earthquake-hits",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "spu-quake",
+      "publisher": "The Seattle Times, in Government Technology",
+      "title": "Seattle, suburbs would lose all water pressure within 24 hours of catastrophic earthquake, city study says",
+      "date": "2018-12",
+      "url": "https://www.govtech.com/em/preparedness/-Seattle-Suburbs-Would-Lose-all-Water-Pressure-Within-24-Hours-of-Catastrophic-Earthquake-City-Study-Says.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "seattle-cyber",
+      "publisher": "City of Seattle Office of Emergency Management",
+      "title": "Cyber attack and disruption",
+      "date": "",
+      "url": "https://www.seattle.gov/emergency-management/disaster-impacts/all-hazards/cyber-attack-and-disruption",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "shiva-cyber",
+      "publisher": "City of Seattle Office of Emergency Management",
+      "title": "Seattle Hazard Identification and Vulnerability Analysis, version 7.0: cyberattack and disruption",
+      "date": "",
+      "url": "https://www.seattle.gov/Documents/Departments/Emergency/PlansOEM/SHIVA/SHIVAv7.0-Cyber.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "seattle-hazards",
+      "publisher": "City of Seattle Office of Emergency Management",
+      "title": "All hazards",
+      "date": "",
+      "url": "https://www.seattle.gov/emergency-management/disaster-impacts/all-hazards",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hubs",
+      "publisher": "City of Seattle Office of Emergency Management",
+      "title": "Prepare your neighborhood",
+      "date": "",
+      "url": "https://www.seattle.gov/emergency-management/prepare/prepare-your-neighborhood",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "alertkc",
+      "publisher": "King County",
+      "title": "ALERT King County",
+      "date": "",
+      "url": "https://kingcounty.gov/en/dept/executive-services/health-safety/safety-injury-prevention/emergency-preparedness/alert-king-county",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kc911-local",
+      "publisher": "King County 911 Program Office",
+      "title": "Local numbers",
+      "date": "",
+      "url": "https://kingcounty.gov/en/dept/kcit/data-information-services/911-program-office/local-numbers",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kc911-modern",
+      "publisher": "King County 911 Program Office",
+      "title": "How to call 911 using modern devices",
+      "date": "",
+      "url": "https://kingcounty.gov/en/dept/kcit/data-information-services/911-program-office/how-to-call-911-using-modern-devices",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sea-archive",
+      "publisher": "Port of Seattle",
+      "title": "Port cyberattack archive",
+      "date": "",
+      "url": "https://www.portseattle.org/news/port-cyberattack-archive",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "uwmc-ed",
+      "publisher": "UW Medicine",
+      "title": "Emergency department at UW Medical Center, Montlake",
+      "date": "",
+      "url": "https://www.uwmedicine.org/locations/emergency-department-uwmc",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "swedish-fh",
+      "publisher": "Swedish",
+      "title": "First Hill campus departments",
+      "date": "",
+      "url": "https://www.swedish.org/locations/first-hill-campus/departments",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "childrens",
+      "publisher": "Seattle Children's",
+      "title": "Hospital campus",
+      "date": "",
+      "url": "https://www.seattlechildrens.org/locations/hospital-campus/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cl-restore",
+      "publisher": "Seattle City Light",
+      "title": "How we restore power",
+      "date": "",
+      "url": "https://www.seattle.gov/city-light/outages/power-restoration",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pse-gas",
+      "publisher": "Puget Sound Energy",
+      "title": "Natural gas leaks",
+      "date": "",
+      "url": "https://www.pse.com/en/safety/natural-gas-safety/detect-a-leak",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cl-phone",
+      "publisher": "Washington 211",
+      "title": "Power outage hotline at Seattle City Light",
+      "date": "",
+      "url": "https://search.wa211.org/search/dbee74dd-e52a-5456-a045-d6839f96eb6b",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kc-outage",
+      "publisher": "King County Emergency Management",
+      "title": "Utility outage emergency preparedness",
+      "date": "",
+      "url": "https://kingcounty.gov/depts/emergency-management/hazards/utility-outage.aspx",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "smoke-pscaa",
+      "publisher": "Puget Sound Clean Air Agency",
+      "title": "2022 data summary",
+      "date": "",
+      "url": "https://pscleanair.gov/681/2022-Data-Summary",
+      "checked": "2026-12-23"
+    }
+  ]
+}

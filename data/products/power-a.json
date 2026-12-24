@@ -44,6 +44,14 @@
           "verified": true
         },
         {
+          "text": "Since March 27, 2026, the international rules for passenger flights allow no more than two power banks per passenger, and a power bank may not be recharged on board.",
+          "source_name": "ICAO",
+          "source_title": "New power bank restrictions will safeguard international aviation",
+          "url": "https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation",
+          "verified": true,
+          "research_note": "Added 2026-12-15 in the overnight review. ICAO's release of March 27, 2026, read that day: 'these devices will now be limited to two per passenger' and 'passengers will be prohibited from recharging them during flights', effective 27 March 2026. The UK CAA's summary of the same addendum to Doc 9284 says the same. News reports of April 2026 say American and Delta allow two and Southwest one; not printed, since no airline page was opened."
+        },
+        {
           "text": "A recalled lithium power bank does not go in the trash, in curbside recycling or in a store's battery box, because it is a greater fire risk than an ordinary used battery. Follow the recall notice, and ask your local household hazardous-waste center whether it takes recalled lithium batteries before you carry one there. Treat a damaged power bank (swollen, cracked, leaking or hot) the same way.",
           "source_name": "CPSC",
           "source_title": "More than One Million Anker Power Banks Recalled Due to Fire and Burn Hazards",

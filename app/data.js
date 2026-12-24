@@ -1,7 +1,7 @@
 import { prepare as prepareConsensus } from './consensus.js';
 // Loads every plain data file listed in data/index.json. A missing file is skipped and reported on the
 // "How we choose, and sources" page, so content can be added or re-checked without touching code.
-export const D = { modules: [], actions: [], actionById: {}, items: [], itemById: {}, sources: {}, sections: [], sectionByKey: {}, cabinet: null, keep: null, kit: null, retired: {}, bags: [], worksheets: [], commodities: [], start: [], opinions: {}, pictures: {}, plan: [], path: null, checkById: {}, replacers: {}, missing: [], productFiles: [], swapsTo: {}, pointersTo: {} };
+export const D = { modules: [], actions: [], actionById: {}, items: [], itemById: {}, sources: {}, sections: [], sectionByKey: {}, cabinet: null, keep: null, kit: null, retired: {}, bags: [], worksheets: [], commodities: [], start: [], opinions: {}, pictures: {}, plan: [], path: null, checkById: {}, replacers: {}, missing: [], productFiles: [], swapsTo: {}, pointersTo: {}, cyber: null, placesIndex: null, places: [], placeById: {} };
 
 async function fetchJson(path) {
   const r = await fetch('data/' + path, { cache: 'no-store' });
@@ -46,8 +46,8 @@ export async function loadAll(reader = fetchJson) {
   const get = async path => { try { return await reader(path); } catch (e) { D.missing.push(path); return null; } };
   const idx = await get('index.json');
   if (!idx) throw new Error('data/index.json could not be loaded');
-  const [levels, overlay, bags, worksheets, commodities, start, sources, opinions, pictures, cabinet, keep, kit, sky, library] = await Promise.all(
-    ['sections.json', 'product-levels.json', 'bags.json', 'worksheets.json', 'commodities.json', 'start-here.json', 'sources.json', 'other-opinions.json', 'pictures.json', 'medicine-cabinet.json', 'keep-up.json', 'first-aid-kit.json', 'sky.json', 'library.json'].map(get));
+  const [levels, overlay, bags, worksheets, commodities, start, sources, opinions, pictures, cabinet, keep, kit, sky, library, cyber, placesIndex] = await Promise.all(
+    ['sections.json', 'product-levels.json', 'bags.json', 'worksheets.json', 'commodities.json', 'start-here.json', 'sources.json', 'other-opinions.json', 'pictures.json', 'medicine-cabinet.json', 'keep-up.json', 'first-aid-kit.json', 'sky.json', 'library.json', 'cyber.json', 'places/index.json'].map(get));
   for (const p of (pictures ? pictures.pictures : [])) D.pictures[p.slot] = p;
   D.opinions = opinions ? opinions.items || {} : {};
   // The seven sections, in order. `level` is the old level number, kept only to place actions and products
@@ -63,6 +63,12 @@ export async function loadAll(reader = fetchJson) {
   D.sky = sky && sky.parts ? sky : null;
   // The Library: official PDFs, each opened and checked, some mirrored in library/ (`mirror`).
   D.library = library && library.documents ? library : null;
+  // The page on cyberattacks, and one page for each place listed in data/places/index.json. Side pages: no
+  // tick boxes, counted nowhere, and each with its own numbered sources.
+  D.cyber = cyber && cyber.services ? cyber : null;
+  D.placesIndex = placesIndex && placesIndex.places ? placesIndex : null;
+  D.places = (await Promise.all((D.placesIndex ? D.placesIndex.places : []).map(id => get(`places/${id}.json`)))).filter(p => p && p.cyber);
+  D.placeById = Object.fromEntries(D.places.map(p => [p.id, p]));
   // A cabinet line is named by its drug: ingredient, strength and form, as the Drug Facts panel prints them.
   if (D.cabinet) for (const g of D.cabinet.groups) for (const l of g.lines || []) l.name = medName(l);
   D.assumptions = levels ? levels.assumptions || [] : [];

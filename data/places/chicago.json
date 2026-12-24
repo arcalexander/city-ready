@@ -1,0 +1,1180 @@
+{
+  "id": "chicago",
+  "name": "Chicago",
+  "region": "Cook County, Illinois",
+  "checked": "2026-12-23",
+  "summary": "Courts on paper, 911 phones out for 90 minutes, a children's hospital offline for weeks: what the city has already been through, and what to do next time.",
+  "lead": "Chicago has already had the small versions of this. In late 2026 an attack put the county's courts on paper for three weeks, and a phone fault, not an attack, knocked out 911's phones for about 90 minutes. Here is who runs what, what the backup is, and what to do.",
+  "first": [
+    {
+      "lead": "Learn the walk to your nearest firehouse and police district station.",
+      "text": "When 911's phones failed on November 24, 2026, people were reported walking into both for help.",
+      "cites": [
+        "nbc-911"
+      ],
+      "actions": [
+        "BG-21",
+        "X2-06"
+      ]
+    },
+    {
+      "lead": "Sign up for NotifyChicago, and confirm it once a year.",
+      "text": "The city turns an account off if the password is not confirmed each year.",
+      "cites": [
+        "notify"
+      ],
+      "actions": [
+        "U2-09"
+      ]
+    },
+    {
+      "lead": "Write two stations on a battery radio: WBBM 780 AM and WGN 720 AM.",
+      "text": "They are the Chicago area's lead stations in the state's emergency alert plan.",
+      "cites": [
+        "il-eas"
+      ],
+      "actions": [
+        "U2-40",
+        "CM-11"
+      ]
+    },
+    {
+      "lead": "Keep several days of cash at home, in small bills.",
+      "text": "Card machines and ATMs may not work.",
+      "cites": [
+        "ready-financial"
+      ],
+      "actions": [
+        "MD-01"
+      ]
+    },
+    {
+      "lead": "Store tap water now.",
+      "text": "When the pressure falls, the city tells people to boil.",
+      "cites": [
+        "cbs-boil"
+      ],
+      "actions": [
+        "U4-11",
+        "U4-14"
+      ]
+    },
+    {
+      "lead": "Carry a list of your medicines.",
+      "text": "Include the doses and prescription numbers. Hospitals ask for it when their records go down.",
+      "cites": [
+        "ascension-mp",
+        "mclaren"
+      ],
+      "actions": [
+        "FN-11"
+      ]
+    }
+  ],
+  "cyber": {
+    "happened": [
+      {
+        "date": "2026-12-22",
+        "when": "December 22, 2026",
+        "lead": "A school supplier's files",
+        "text": "Chicago Public Schools told high school families that Hazel Health, which used to provide counseling to its students, was broken into in September. The files held names, birth dates, student numbers and parents' contact details, and no Social Security numbers. The company is to write to the families affected.",
+        "cites": [
+          "cps-notices"
+        ]
+      },
+      {
+        "date": "2026-12-18",
+        "when": "November 26 to December 18, 2026",
+        "lead": "The county courts",
+        "text": "Ransomware, by the clerk's account, took down e-filing, the public records portal and the staff's case system. Hearings went on, on paper. The clerk's staff got the case system back on December 5. E-filing and the portal came back on December 18, with delays of up to a week.",
+        "cites": [
+          "wttw-courts",
+          "suntimes-courts",
+          "clerk-pdf"
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "when": "December 10 to 13, 2026",
+        "lead": "The state's health insurance site",
+        "text": "Get Covered Illinois went offline in the middle of sign-up season after its software supplier was broken into. Personal details of 63,126 people were seen. The last day to sign up for January coverage moved to December 31.",
+        "cites": [
+          "npr-getcovered",
+          "becker-vimo"
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "when": "December 8 to 11, 2026",
+        "lead": "The state's payment system",
+        "text": "A contractor shut it down after finding suspicious activity. Up to 7,500 state paychecks ran about a business day late, and child care subsidies were delayed.",
+        "cites": [
+          "cni-sams",
+          "comptroller",
+          "shaw-audit"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "when": "The weekend of November 28, 2026",
+        "lead": "The county's map server",
+        "text": "A separate attack, by the county's account. The Assessor and other offices use it.",
+        "cites": [
+          "abc7-gis",
+          "wttw-courts"
+        ]
+      },
+      {
+        "date": "2026-11-24",
+        "when": "November 24, 2026",
+        "lead": "911 phones: a fault, not an attack",
+        "text": "It lasted about 90 minutes. For a time no calls were answered, then the center moved to a backup system. Some people were reported walking into police and fire stations for help. The city called it a telephone fault in its Motorola system and said it was not an attack.",
+        "cites": [
+          "nbc-911"
+        ]
+      },
+      {
+        "date": "2026-07-15",
+        "when": "2025 and July 2026",
+        "lead": "The water department",
+        "text": "Ransomware locked its front-office computers for two months in 2025; no ransom was paid. In August 2026 officials said they had turned away another attempt the month before.",
+        "cites": [
+          "nbc-water"
+        ]
+      },
+      {
+        "date": "2024-05-08",
+        "when": "May 8 to June 14, 2024",
+        "lead": "Ascension hospitals",
+        "text": "Records, the patient portal and some phones went down. Alexian Brothers, northwest of the city, sent ambulances elsewhere overnight.",
+        "cites": [
+          "wbez-ascension",
+          "ascension-hcd"
+        ]
+      },
+      {
+        "date": "2024-01-31",
+        "when": "January 31 to mid-March 2024",
+        "lead": "Lurie Children's Hospital",
+        "text": "Phones, email, records and MyChart went down. It kept treating patients, but some families struggled to get through by phone. Records came back on March 4, and MyChart from the middle of the month.",
+        "cites": [
+          "lurie-hcd",
+          "lurie-wbez"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "id": "911",
+        "name": "911",
+        "expect": "slows",
+        "line": "On November 24, 2026 its phones were down for about 90 minutes",
+        "runs": "The city's Office of Emergency Management and Communications (OEMC) answers every 911 call in Chicago. It moved to new dispatch software on December 8, 2026 and kept the old system plugged in as a backup.",
+        "attack": "Elsewhere, attacks have pushed dispatchers onto pen and paper or sent calls to a neighboring center. Chicago's new software had trouble in its first days with no attack reported. Dispatchers told reporters that it froze and crashed and that a step of two seconds now took ten or more, and one passed on a caller's report of 20 or 30 rings. The city says dispatch has not been interrupted.",
+        "you": "Call 911 and stay on the line, even if it rings for a long time. If it will not connect, try another phone, then go to the nearest firehouse or police district station. We found no sign that Chicago's 911 takes texts, so do not count on one.",
+        "cites": [
+          "nbc-911",
+          "nbc-cad",
+          "nbc-text",
+          "fox-cad",
+          "abc7-cad",
+          "nbc-30",
+          "911gov"
+        ]
+      },
+      {
+        "id": "water",
+        "name": "Water",
+        "expect": "runs",
+        "line": "Plant controls are kept off the outside internet",
+        "runs": "The city's Department of Water Management cleans Lake Michigan water at two plants, for Chicago and about 120 suburbs.",
+        "attack": "The commissioner told ABC7 that someone who got inside the controls could change the chemical doses and shut down pumps, and told NBC Chicago that a break-in cannot be ruled out. A loss of pressure is what brings a boil notice.",
+        "backup": "The controls run on an internal network that is not on the outside internet. We found no public word on how long the city can run the pumps by hand.",
+        "you": "Fill containers early. If the pressure drops, treat tap water as unsafe until the city says otherwise. In 2024 the city told people to boil for five minutes. The CDC says one minute is enough. Follow the notice.",
+        "cites": [
+          "abc7-water",
+          "nbc-water",
+          "cbs-boil",
+          "cdc-water-advisories"
+        ]
+      },
+      {
+        "id": "power",
+        "name": "Power and gas",
+        "expect": "runs",
+        "line": "We found no outage here from an attack. Storms are the usual cause",
+        "runs": "ComEd for electricity, Peoples Gas for gas.",
+        "attack": "We found no US power cut caused by a cyberattack. The big outages here are storms: about 530,000 ComEd customers across northern Illinois lost power on July 27, 2026.",
+        "backup": "ComEd has kept one of its people inside the city's emergency center since 2018.",
+        "you": "Plan for a storm outage and you are ready for this one. Report an outage or a downed wire to ComEd at 800-334-7661. If you smell gas, leave first, then call Peoples Gas at 866-556-6002.",
+        "cites": [
+          "bc-storm",
+          "comed-oemc",
+          "peoples-gas-emergency"
+        ]
+      },
+      {
+        "id": "hospitals",
+        "name": "Hospitals and pharmacies",
+        "expect": "slows",
+        "line": "Emergency rooms stay open. Lurie Children's was offline for weeks in 2024",
+        "runs": "Each hospital group runs its own computers, so one going down does not mean the next one has.",
+        "attack": "Records, phones, the patient portal and test orders go down. Staff work on paper, waits grow and some ambulances are sent on.",
+        "you": "Go to the emergency room if you need it. Bring your medicine list or the bottles. If a hospital's phones are out, go in person or call your doctor's office.",
+        "cites": [
+          "lurie-hcd",
+          "lurie-wbez",
+          "wbez-ascension",
+          "ascension-mp"
+        ]
+      },
+      {
+        "id": "alerts",
+        "name": "Phones and alerts",
+        "expect": "slows",
+        "line": "If texts stop, there are sirens, radio and loudspeakers",
+        "runs": "Phone companies carry the calls. OEMC sends the city's warnings.",
+        "attack": "In November 2025 an attack took down CodeRED, the alert service of towns in more than a dozen states. A city can lose its own texts the same way.",
+        "backup": "112 outdoor sirens, radio and TV, loudspeakers on police and fire vehicles, and a phone line the city opens only in a widespread disaster: 312-745-4636.",
+        "you": "Turn on the radio first. A siren at any time other than the monthly test means go inside and listen.",
+        "cites": [
+          "codered-sw",
+          "sirens",
+          "oemc",
+          "fema-eas"
+        ]
+      },
+      {
+        "id": "money",
+        "name": "Cards, banks and pay",
+        "expect": "slows",
+        "line": "Some places go cash only. State pay ran a day late in December 2026",
+        "attack": "One payment company goes down, and everyone who uses it stops taking cards. Bloomington, Illinois lost about 1,500 card payments that way in February 2026 and charged no late fees. A bank can go dark too: one in Wyoming was out for two weeks in September 2026, with its debit cards still working up to a daily limit.",
+        "you": "Pay in cash and keep receipts. Keep a card from a second bank. Call your bank on the number printed on the card.",
+        "cites": [
+          "cni-sams",
+          "bridgepay-wglt",
+          "hilltop-csd",
+          "ready-financial"
+        ]
+      },
+      {
+        "id": "travel",
+        "name": "CTA, Metra and the airports",
+        "expect": "slows",
+        "line": "Vehicles move. Fare machines, screens and bags may not",
+        "attack": "We found no attack that stopped a CTA train or bus. For the 12 hours that the Ventra fare system was down for planned work on October 17 and 18, 2025, rides were free. At Seattle's airport in 2024 flights kept going while bags and screens failed for up to 18 days. In 2022 hackers took the O'Hare and Midway websites down for a few hours; flights were not affected.",
+        "you": "Carry a little cash and an offline map. When flying, use the airline's own app, print the boarding pass and carry your bag on.",
+        "cites": [
+          "cbs-ventra",
+          "sea-archive",
+          "cbs-ohare"
+        ]
+      },
+      {
+        "id": "offices",
+        "name": "City, county and courts",
+        "expect": "stops",
+        "line": "The county courts ran on paper for about three weeks",
+        "attack": "Online filing, records and payments stop. Counters stay open, with longer lines.",
+        "you": "Go to your hearing. File in person or by certified mail. Keep stamped copies.",
+        "cites": [
+          "govtech-courts",
+          "wttw-courts",
+          "clerk-pdf"
+        ]
+      },
+      {
+        "id": "schools",
+        "name": "Schools",
+        "expect": "stops",
+        "line": "Two districts to the north shut, for two days and for three",
+        "runs": "Chicago Public Schools in the city. Each suburb has a district of its own.",
+        "attack": "Evanston Township High School, just north of the city, shut on June 8 and 9, 2026. Ransomware had taken out its internet, its phones and its public address system, and it said the building was not safe for students without them. Zion's elementary schools, near the Wisconsin line, closed for three days in December 2025. We found no attack that shut Chicago's own schools. Their trouble has been stolen records: a break-in at a supplier, made public in March 2025, exposed more than 700,000 current and former students.",
+        "you": "Work out who looks after the children if school is shut for days, and put two adults besides you on the pick-up list. Give the school their medicines and allergies on paper. If a letter ever says a child's Social Security number was taken, freeze that child's credit. It is free under 16.",
+        "cites": [
+          "eths-fox",
+          "eths-daily",
+          "zion-cbs",
+          "zion-abc7",
+          "cps-chalkbeat",
+          "ftc-credit-freeze"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "name": "The first hour",
+        "lines": [
+          {
+            "lead": "Radio on:",
+            "text": "WBBM 780 AM or WGN 720 AM. Weather radio is 162.55 MHz.",
+            "cites": [
+              "il-eas",
+              "kwo39"
+            ],
+            "actions": [
+              "U2-40"
+            ]
+          },
+          {
+            "lead": "Emergency and no answer at 911?",
+            "text": "Go to the nearest firehouse or police district station.",
+            "cites": [
+              "nbc-911"
+            ]
+          },
+          {
+            "lead": "Fill clean containers from the tap",
+            "text": "while there is pressure.",
+            "actions": [
+              "U4-14"
+            ]
+          },
+          {
+            "lead": "Text your out-of-area contact.",
+            "text": "",
+            "actions": [
+              "CM-01",
+              "U2-02"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The first day",
+        "lines": [
+          {
+            "lead": "Call 311 for city services, not 911.",
+            "text": "From a phone that cannot reach 311, use 312-744-5000.",
+            "cites": [
+              "warming-311"
+            ]
+          },
+          {
+            "lead": "Listen for a boil order.",
+            "text": "They are often for one neighborhood, so listen for the street names.",
+            "cites": [
+              "abc7-boil"
+            ],
+            "actions": [
+              "U4-01"
+            ]
+          },
+          {
+            "lead": "Pay in cash.",
+            "text": "",
+            "actions": [
+              "MD-01"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The first week",
+        "lines": [
+          {
+            "lead": "Cold and no heat?",
+            "text": "Six community service centers open as warming areas from 9 a.m. to 5 p.m. on weekdays when it is 32 degrees or colder. The Garfield center, 10 S. Kedzie, is open around the clock. Call 311 first: the list can change.",
+            "cites": [
+              "warming"
+            ]
+          },
+          {
+            "lead": "Court date?",
+            "text": "Go. In December 2026 hearings went on, on paper.",
+            "cites": [
+              "wttw-courts",
+              "govtech-courts"
+            ]
+          },
+          {
+            "lead": "Refill medicine early,",
+            "text": "and keep a week in hand.",
+            "actions": [
+              "FN-12"
+            ]
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "lead": "The city.",
+        "text": "OEMC runs the emergency operations center in a disaster. The city's technology department has a chief information security officer who is responsible for the response to an attack on city computers. We found no public city plan for how services would run during one.",
+        "cites": [
+          "oemc",
+          "city-istp"
+        ]
+      },
+      {
+        "lead": "The county.",
+        "text": "Cook County's 2024 hazard plan gives cyberattack about a page and a half. It says the chance of another is high and describes no response. In the plan's own survey, 52 percent of residents named cyberattack among the hazards they were least confident their local government could handle, second only to terrorism.",
+        "cites": [
+          "cook-hmp"
+        ]
+      },
+      {
+        "lead": "The state.",
+        "text": "Illinois issued a new cyber plan on September 23, 2026. Its technology department leads and its emergency management agency coordinates, with the State Police, the attorney general and the National Guard behind them. By its own words it applies only to computer systems that the state supports. The city's water and 911 are the city's own.",
+        "cites": [
+          "ieop"
+        ]
+      },
+      {
+        "lead": "The audits.",
+        "text": "State auditors have checked more than 100 state bodies since 2023 and found cybersecurity problems at nearly three-quarters of them in their latest reviews. The human services department has lacked an adequate plan to recover its key computers in every review since 2005.",
+        "cites": [
+          "shaw-audit"
+        ]
+      },
+      {
+        "lead": "The law.",
+        "text": "As of August 2026 Illinois had no rule that a water system must tell police or the public about a hack. A bill to add one was still being negotiated at the end of September.",
+        "cites": [
+          "nbc-water-worse",
+          "bondbuyer"
+        ]
+      }
+    ],
+    "unknown": [
+      {
+        "text": "What 911 would do if the phones and the new dispatch software failed together."
+      },
+      {
+        "text": "How long the water plants can run by hand."
+      },
+      {
+        "text": "Whether the CTA, Metra or ComEd have a public plan for running without their computers. We did not find one."
+      }
+    ]
+  },
+  "risks": [
+    {
+      "id": "storms",
+      "name": "Tornadoes and wind",
+      "text": "On July 15, 2024 the area had 32 tornadoes in one night, a record, and four of them were inside the city.",
+      "do": [
+        {
+          "text": "The sirens are tested at 10 a.m. on the first Tuesday of the month. At any other time, a tone that rises and falls for three minutes means get inside, away from glass, and turn on the radio.",
+          "cites": [
+            "sirens"
+          ]
+        }
+      ],
+      "actions": [
+        "U2-10",
+        "PL-02"
+      ],
+      "cites": [
+        "nws-derecho"
+      ]
+    },
+    {
+      "id": "flood",
+      "name": "Flooded basements and streets",
+      "text": "On July 27, 2026 up to three inches of rain fell, and by 4 p.m. the city had taken more than 500 calls about water in basements and streets.",
+      "do": [
+        {
+          "text": "Never step into a flooded basement while the power is on. Report it to 311.",
+          "cites": [
+            "bc-storm"
+          ]
+        }
+      ],
+      "cites": [
+        "bc-storm"
+      ]
+    },
+    {
+      "id": "heatcold",
+      "name": "Heat and cold",
+      "text": "Both become dangerous in an apartment when the power or the boiler stops.",
+      "do": [
+        {
+          "text": "Know one place you could go: a warming or cooling area, or a friend with power. 311 has the list for the day.",
+          "cites": [
+            "severe"
+          ]
+        }
+      ],
+      "actions": [
+        "HC-01",
+        "HC-02"
+      ],
+      "cites": [
+        "severe"
+      ]
+    },
+    {
+      "id": "mains",
+      "name": "Broken water mains",
+      "text": "This is what has led to boil orders here lately. In July 2024 a leak at a pumping station put up to 60,000 people on the far South Side under one. On October 23, 2026 it was one stretch of Newland Avenue.",
+      "do": [
+        {
+          "text": "Boil, or use stored water, until the city lifts the order. Throw out ice made that day.",
+          "cites": [
+            "cdc-water-advisories"
+          ]
+        }
+      ],
+      "actions": [
+        "U4-01"
+      ],
+      "cites": [
+        "cbs-boil",
+        "abc7-boil"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "alerts",
+      "name": "Alerts and radio",
+      "lines": [
+        {
+          "lead": "NotifyChicago.",
+          "text": "Sign up at notifychicago.org with one cell number and one email, pick the kinds of alert you want, and follow the link the city emails you. It must be confirmed again every year.",
+          "cites": [
+            "notify"
+          ],
+          "actions": [
+            "U2-09"
+          ]
+        },
+        {
+          "lead": "Radio.",
+          "text": "WBBM 780 AM and WGN 720 AM, then WBEZ 91.5 FM. WLS 890 AM is the national backup station. The alert plan that names them is from June 2019.",
+          "cites": [
+            "il-eas"
+          ],
+          "actions": [
+            "CM-11"
+          ]
+        },
+        {
+          "lead": "Weather radio.",
+          "text": "Station KWO39 on 162.55 MHz. The code for Cook County is 017031.",
+          "cites": [
+            "kwo39"
+          ]
+        },
+        {
+          "lead": "Sirens.",
+          "text": "112 across the city. The test is at 10 a.m. on the first Tuesday of the month.",
+          "cites": [
+            "sirens"
+          ]
+        },
+        {
+          "lead": "The lakefront.",
+          "text": "Text CHILAKE to 78015 for notices of flooding and closures along the lake.",
+          "cites": [
+            "severe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "name": "Ways out",
+      "lines": [
+        {
+          "lead": "We found no published routes.",
+          "text": "In 2017, the last time we found officials speaking about it, the city said it had a plan and kept updating it. About 660,000 people would have to get out at once, the expressways could take 180,000 cars in three hours, and planners would lean on Metra and the CTA.",
+          "cites": [
+            "cbs-evac"
+          ]
+        },
+        {
+          "lead": "So choose your own.",
+          "text": "The lake is on the east, so every road out runs north, south or west. Mark two by road and one by train on a paper map, and pick a place to meet at the far end.",
+          "actions": [
+            "BG-21",
+            "U2-89",
+            "BG-22"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hospitals",
+      "name": "Hospitals",
+      "lines": [
+        {
+          "lead": "Level I trauma centers in the city,",
+          "text": "for the worst injuries: Stroger, 1969 W. Ogden (adults and children); UChicago Medicine, 5841 S. Maryland (adults and children); Advocate Illinois Masonic, 836 W. Wellington; Lurie Children's, 225 E. Chicago (children). The state list has others.",
+          "cites": [
+            "idph"
+          ]
+        },
+        {
+          "lead": "Two have closed.",
+          "text": "Weiss Memorial, in Uptown, in August 2025, and West Suburban, in Oak Park, in 2026. On December 11, 2026 the company that had planned to reopen them pulled out. If either was your nearest, choose another now.",
+          "cites": [
+            "closed-beckers",
+            "closed-weiss",
+            "closed-west"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "lines": [
+        {
+          "lead": "It comes from Lake Michigan",
+          "text": "and is pumped to every tap. A tall building needs its own pumps, and those need power.",
+          "cites": [
+            "abc7-water"
+          ]
+        },
+        {
+          "lead": "Store a gallon a person a day,",
+          "text": "for three days first and then two weeks.",
+          "cites": [
+            "cdc-water-store"
+          ],
+          "actions": [
+            "U4-11"
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Emergency",
+      "number": "911",
+      "note": "By voice"
+    },
+    {
+      "label": "City services",
+      "number": "311 or 312-744-5000"
+    },
+    {
+      "label": "ComEd: outage or wire down",
+      "number": "800-334-7661"
+    },
+    {
+      "label": "Peoples Gas: smell of gas",
+      "number": "866-556-6002"
+    },
+    {
+      "label": "City line in a widespread disaster",
+      "number": "312-745-4636",
+      "note": "Only on when the city opens it"
+    },
+    {
+      "label": "Garfield warming center, 24 hours",
+      "number": "312-746-5400",
+      "note": "10 S. Kedzie"
+    },
+    {
+      "label": "Radio",
+      "number": "780 AM, 720 AM"
+    },
+    {
+      "label": "Weather radio",
+      "number": "162.55 MHz"
+    }
+  ],
+  "blanks": [
+    "Nearest firehouse",
+    "Police district station",
+    "My bank",
+    "My pharmacy",
+    "Out-of-area contact"
+  ],
+  "sources": [
+    {
+      "id": "cps-notices",
+      "publisher": "Chicago Public Schools",
+      "title": "Breach notifications",
+      "date": "2026-12-22",
+      "url": "https://www.cps.edu/about/policies/student-online-personal-protection-act/breach-notifications",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "clerk-pdf",
+      "publisher": "Clerk of the Circuit Court of Cook County",
+      "title": "E-Filing and CCC Portal restored",
+      "date": "2026-12-18",
+      "url": "https://www.cookcountyclerkofcourt.org/sites/g/files/ywwepo221/files/document/file/2026-12/E-Filing%20and%20CCC%20Portal%20Restored%20at%20the%20Office%20of%20the%20Clerk%20of%20the%20Circuit%20Court%20of%20Cook%20County.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "becker-vimo",
+      "publisher": "Becker's Payer Issues",
+      "title": "Illinois, Nevada hit with data breach during multistate ACA exchange outage",
+      "date": "2026-12-18",
+      "url": "https://www.beckerspayer.com/payer/aca/illinois-hit-with-data-breach-during-multistate-aca-exchange-outage/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "shaw-audit",
+      "publisher": "Illinois Answers and Capitol News Illinois, in Shaw Local",
+      "title": "A cybersecurity incident took down the comptroller's payment system. State agencies may still be at risk",
+      "date": "2026-12-18",
+      "url": "https://www.shawlocal.com/news/2026/12/18/a-cybersecurity-incident-took-down-the-comptrollers-payment-system-state-agencies-may-still-be-at-risk/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "npr-getcovered",
+      "publisher": "Chicago Sun-Times, on NPR Illinois",
+      "title": "More than 63,000 Get Covered Illinois customers affected in security breach",
+      "date": "2026-12-17",
+      "url": "https://www.nprillinois.org/illinois/2026-12-17/more-than-63-000-get-covered-illinois-customers-affected-in-security-breach-enrollment-for-coverage-extended",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "closed-beckers",
+      "publisher": "Becker's Hospital Review",
+      "title": "Insight to exit management of 2 closed Illinois hospitals",
+      "date": "2026-12-14",
+      "url": "https://www.beckershospitalreview.com/finance/insight-to-exit-management-of-2-closed-illinois-hospitals/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cni-sams",
+      "publisher": "Capitol News Illinois",
+      "title": "Illinois payment system restored after cyber threat on 3rd party software",
+      "date": "2026-12-11",
+      "url": "https://capitolnewsillinois.com/news/illinois-payment-system-restored-after-cyber-threat-on-3rd-party-software/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "abc7-cad",
+      "publisher": "ABC7 Chicago",
+      "title": "Dispatcher speaks out, alleges major flaws with Chicago's new 911 system",
+      "date": "2026-12-10",
+      "url": "https://abc7chicago.com/post/dispatcher-speaks-alleges-major-flaws-chicagos-new-911-system-abc7-exclusive/20138748/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "fox-cad",
+      "publisher": "FOX 32 Chicago",
+      "title": "Chicago's new $75M 911 system faces scrutiny after reported problems",
+      "date": "2026-12-10",
+      "url": "https://www.fox32chicago.com/news/chicagos-new-75m-911-system-faces-scrutiny-after-reported-problems",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "nbc-30",
+      "publisher": "NBC Chicago",
+      "title": "Why you may need to try 30 times to reach 911 in Chicago this week",
+      "date": "2026-12-10",
+      "url": "https://www.nbcchicago.com/news/local/why-you-may-need-to-try-30-times-to-reach-911-in-chicago/4028095/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "nbc-cad",
+      "publisher": "NBC Chicago",
+      "title": "New 911 system launches in Chicago amid concerns",
+      "date": "2026-12-08",
+      "url": "https://www.nbcchicago.com/news/local/lives-are-at-stake-new-911-system-launches-in-chicago-amid-concerns/4026188/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "suntimes-courts",
+      "publisher": "Chicago Sun-Times",
+      "title": "Cook County court to restore part of online recordkeeping after 'cybersecurity incident'",
+      "date": "2026-12-04",
+      "url": "https://chicago.suntimes.com/news/2026/12/04/cook-county-court-online-recordkeeping-partly-restored-cybersecurity-incident-electronic-filing-still-unavailable",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wttw-courts",
+      "publisher": "WTTW",
+      "title": "Cyberattack impacting Cook County court system was 'ransomware issue,' clerk says",
+      "date": "2026-12-01",
+      "url": "https://news.wttw.com/node/55523",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "abc7-gis",
+      "publisher": "ABC7 Chicago",
+      "title": "Experts speak to cybercriminals' motives as another Cook County system falls victim to attack",
+      "date": "2026-12-01",
+      "url": "https://abc7chicago.com/post/cook-county-cyberattack-news-gis-server-used-assessors-office-down-another-cybersecurity-incident-hits-courts/20104671/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "govtech-courts",
+      "publisher": "Government Technology",
+      "title": "Cyber incident sends Cook County courts to paper processes",
+      "date": "2026-11-30",
+      "url": "https://www.govtech.com/news/cyber-incident-sends-cook-county-courts-to-paper-processes",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nbc-911",
+      "publisher": "NBC Chicago",
+      "title": "Phone failure at Chicago's 911 emergency center exacerbates tech concerns",
+      "date": "2026-11-25",
+      "url": "https://www.nbcchicago.com/news/local/phone-failure-at-chicagos-911-emergency-center-exacerbates-tech-concerns/4021563/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "abc7-boil",
+      "publisher": "ABC7 Chicago",
+      "title": "Water main break floods Newland Avenue, prompts boil advisory",
+      "date": "2026-10-24",
+      "url": "https://abc7chicago.com/post/chicago-water-main-break-floods-newland-avenue-grace-street-least-6-homes-northwest-side-prompts-boil-advisory/19974495/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hilltop-csd",
+      "publisher": "Cowboy State Daily",
+      "title": "Hilltop Bank customers report unexpected charges after cyber breach",
+      "date": "2026-09-30",
+      "url": "https://cowboystatedaily.com/2026/09/30/hilltop-bank-customers-report-unexpected-charges-after-cyber-breach/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bondbuyer",
+      "publisher": "The Bond Buyer",
+      "title": "Illinois bill strengthens water utility cybersecurity rules",
+      "date": "2026-09-28",
+      "url": "https://www.bondbuyer.com/news/illinois-bill-strengthens-water-utility-cybersecurity-rules",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ieop",
+      "publisher": "Illinois Emergency Management Agency and Office of Homeland Security",
+      "title": "Illinois Emergency Operations Plan: Information and Cyber Security",
+      "date": "2026-09-23",
+      "url": "https://iemaohs.illinois.gov/content/dam/soi/en/web/iemaohs/preparedness/documents/ieop/ieop-esf-14-x-01-information-and-cyber-security-appendix.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nbc-water",
+      "publisher": "NBC Chicago",
+      "title": "World's biggest water plant, in Chicago, fortifies itself as world's biggest cyber target",
+      "date": "2026-08-27",
+      "url": "https://www.nbcchicago.com/investigations/worlds-biggest-water-plant-in-chicago-fortifies-itself-as-worlds-biggest-cyber-target/3981523/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nbc-water-worse",
+      "publisher": "NBC Chicago",
+      "title": "Government admits water system cyberattacks were worse than first reported",
+      "date": "2026-08-26",
+      "url": "https://www.nbcchicago.com/investigations/government-admits-water-system-cyberattacks-were-worse-than-first-reported/3980961/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bc-storm",
+      "publisher": "Block Club Chicago",
+      "title": "Flooded basements, downed trees again plague Chicago after heavy storms",
+      "date": "2026-07-27",
+      "url": "https://blockclubchicago.org/2026/07/27/flooded-basements-downed-trees-again-plague-chicago-after-heavy-storms-monday/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "eths-fox",
+      "publisher": "FOX 32 Chicago",
+      "title": "Evanston Township High School to reopen Wednesday after ransomware attack",
+      "date": "2026-06-08",
+      "url": "https://www.fox32chicago.com/news/evanston-township-high-school-to-reopen-wednesday-after-ransomware-attack",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "eths-daily",
+      "publisher": "The Daily Northwestern",
+      "title": "ETHS closed through Tuesday due to ransomware attack",
+      "date": "2026-06-07",
+      "url": "https://dailynorthwestern.com/2026/06/07/city/eths-closed-through-tuesday-due-to-ransomware-attack/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "closed-west",
+      "publisher": "ABC7 Chicago",
+      "title": "Oak Park West Suburban hospital closes doors after Resilience Health suspension announcement",
+      "date": "2026-03-27",
+      "url": "https://abc7chicago.com/post/oak-park-west-suburban-medical-center-officially-closes-doors-patients-resilience-health-hospital-suspension-announcement/18790611/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bridgepay-wglt",
+      "publisher": "WGLT",
+      "title": "Ransomware cyberattack hits City of Bloomington payment vendor",
+      "date": "2026-02-24",
+      "url": "https://www.wglt.org/local-news/2026-02-24/ransomware-cyberattack-hits-city-of-bloomington-payment-vendor",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "zion-abc7",
+      "publisher": "ABC7 Chicago",
+      "title": "Zion schools to reopen after classes canceled for days due to 'cyber security' incident",
+      "date": "2025-12-04",
+      "url": "https://abc7chicago.com/post/zion-elementary-school-district-6-schools-reopen-classes-canceled-3-days-due-cyber-security-incident/18247878/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "zion-cbs",
+      "publisher": "CBS Chicago",
+      "title": "Zion Elementary District 6 schools closed after cybersecurity incident",
+      "date": "2025-12-03",
+      "url": "https://www.cbsnews.com/chicago/news/zion-elementary-district-6-schools-closed-wednesday-cybersecurity-incident",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "codered-sw",
+      "publisher": "SecurityWeek",
+      "title": "Ransomware attack disrupts local emergency alert system across US",
+      "date": "2025-11-26",
+      "url": "https://www.securityweek.com/ransomware-attack-disrupts-local-emergency-alert-system-across-us/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cbs-ventra",
+      "publisher": "CBS Chicago",
+      "title": "Ventra outage for CTA and Metra Friday and Saturday",
+      "date": "2025-10",
+      "url": "https://www.cbsnews.com/chicago/news/ventra-outage-cta-metra-friday-saturday/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "closed-weiss",
+      "publisher": "WBEZ",
+      "title": "As Weiss Memorial Hospital closes, its owner blames previous owners for financial woes",
+      "date": "2025-08-08",
+      "url": "https://www.wbez.org/health-medicine/2025/08/08/weiss-memorial-hospital-emergency-room-in-uptown-closes",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "city-istp",
+      "publisher": "City of Chicago",
+      "title": "Information Security and Technology Policy",
+      "date": "2025-03-11",
+      "url": "https://www.chicago.gov/content/dam/city/depts/dti/pdfs/ISTP_Revised03112025.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cps-chalkbeat",
+      "publisher": "Chalkbeat Chicago",
+      "title": "Hackers expose information for 700,000 current and former Chicago students, district says",
+      "date": "2025-03-07",
+      "url": "https://www.chalkbeat.org/chicago/2025/03/07/cps-student-data-exposed-in-hacker-attack/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "abc7-water",
+      "publisher": "ABC7 Chicago",
+      "title": "Inside the Jardine Water Purification Plant",
+      "date": "2025-01-31",
+      "url": "https://abc7chicago.com/post/exclusive-look-inside-jardine-water-purification-plant-navy-pier-supplies-millions-chicago-area/15850361/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "mclaren",
+      "publisher": "Bridge Michigan",
+      "title": "Michigan's McLaren Health Care back to normal operations after cyberattack",
+      "date": "2024-08",
+      "url": "https://bridgemi.com/michigan-health-watch/michigans-mclaren-health-care-back-normal-operations-after-cyberattack/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cook-hmp",
+      "publisher": "Cook County",
+      "title": "Multi-Jurisdictional Hazard Mitigation Plan, volume 1",
+      "date": "2024-07-12",
+      "url": "https://www.cookcountyemergencymanagement.org/sites/g/files/ywwepo281/files/document/file/2024-09/CookCounty.2024.MJ-HMP.Volume%201%20%287-12-2024%29-PUBLIC%20VERSION.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cbs-boil",
+      "publisher": "CBS Chicago",
+      "title": "Boil order lifted for parts of 3 Chicago Far South Side neighborhoods after water main break",
+      "date": "2024-07-11",
+      "url": "https://www.cbsnews.com/chicago/news/boil-order-water-main-3-chicago-far-south-side-neighborhoods/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nbc-text",
+      "publisher": "NBC Chicago",
+      "title": "Text-to-911 deadlines missed: Chicago and new Illinois laws",
+      "date": "2024-07-08",
+      "url": "https://www.nbcchicago.com/consumer/text-to-911-deadlines-missed-chicago-illinois-new-laws/3483662/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nws-derecho",
+      "publisher": "National Weather Service",
+      "title": "The July 15, 2024 derecho",
+      "date": "2024-07",
+      "url": "https://www.weather.gov/lot/2024_07_15_Derecho",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ascension-hcd",
+      "publisher": "Healthcare Dive",
+      "title": "By the numbers: the impact of the Ascension cyberattack",
+      "date": "2024-06-17",
+      "url": "https://www.healthcaredive.com/news/ascension-cyberattack-impact-ehr-pharmacy-ambulance-diversion/719139/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "comed-oemc",
+      "publisher": "ComEd, for the City Council budget and government operations hearings",
+      "title": "Hearing document",
+      "date": "2024-05-29",
+      "url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/c8930b1c-aa81-4ffa-86fe-34860f8aaa4e.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "lurie-hcd",
+      "publisher": "Healthcare Dive",
+      "title": "Chicago children's hospital completes cyberattack recovery",
+      "date": "2024-05-21",
+      "url": "https://www.healthcaredive.com/news/lurie-childrens-hospital-chicago-cybersecurity-network-offline/706832/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wbez-ascension",
+      "publisher": "WBEZ",
+      "title": "Ransomware attack forces Ascension hospitals to turn away some ambulances",
+      "date": "2024-05-13",
+      "url": "https://wbez.org/environment-public-health/2024/05/13/ransomware-attack-forces-ascension-hospitals-to-turn-away-some-ambulances",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ascension-mp",
+      "publisher": "Michigan Public",
+      "title": "What the Ascension cyberattack means for patients",
+      "date": "2024-05-09",
+      "url": "https://www.michiganpublic.org/health/2024-05-09/its-causing-chaos-what-ascension-cyberattack-means-for-michigan",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "lurie-wbez",
+      "publisher": "WBEZ",
+      "title": "Lurie restores electronic medical records system after cybersecurity threat, MyChart remains down",
+      "date": "2024-03-05",
+      "url": "https://wbez.org/2024/03/05/lurie-restores-electronic-records-system-mychart-down",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "911gov",
+      "publisher": "911.gov",
+      "title": "Frequently asked questions",
+      "date": "2023-03-08",
+      "url": "https://www.911.gov/calling-911/frequently-asked-questions",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cbs-ohare",
+      "publisher": "CBS Chicago",
+      "title": "Hackers take O'Hare and Midway airport websites offline",
+      "date": "2022-10-10",
+      "url": "https://www.cbsnews.com/chicago/news/cyberattack-ohare-midway-airport-websites-russian-hackers/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "warming-311",
+      "publisher": "City of Chicago 311",
+      "title": "Warming areas",
+      "date": "2022-10",
+      "url": "https://311.chicago.gov/s/article/Warming-Areas?language=en_US",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "il-eas",
+      "publisher": "Illinois Broadcasters Association",
+      "title": "Illinois State Emergency Alert System plan",
+      "date": "2019-06",
+      "url": "https://ilba.org/wp-content/uploads/2020/12/IL-EAS-State-EAS-Plan-June-2019-Final.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cbs-evac",
+      "publisher": "CBS Chicago",
+      "title": "Does Chicago have an evacuation plan?",
+      "date": "2017-09-07",
+      "url": "https://www.cbsnews.com/chicago/news/does-chicago-have-evacuation-plan",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "comptroller",
+      "publisher": "Illinois Office of the Comptroller",
+      "title": "Statewide Accounting Management System temporarily offline",
+      "date": "",
+      "url": "https://illinoiscomptroller.gov/newsroom/press-releases/statewide-accounting-management-system-temporarily-offline-as-third-party-vendor-investigates-security-concern",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sea-archive",
+      "publisher": "Port of Seattle",
+      "title": "Port cyberattack archive",
+      "date": "",
+      "url": "https://www.portseattle.org/news/port-cyberattack-archive",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "oemc",
+      "publisher": "City of Chicago, OEMC",
+      "title": "Emergency management and public safety",
+      "date": "",
+      "url": "https://chicago.gov/city/en/depts/oem/supp_info/emergency-management-and-public-safety.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "notify",
+      "publisher": "City of Chicago",
+      "title": "Sign up for NotifyChicago",
+      "date": "",
+      "url": "https://www.chicago.gov/city/en/depts/oem/provdrs/edu/svcs/sign_up_for_notifychicago.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sirens",
+      "publisher": "City of Chicago, OEMC",
+      "title": "Warning sirens",
+      "date": "",
+      "url": "https://chicago.gov/city/en/depts/oem/supp_info/alertready/warningsirens.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "severe",
+      "publisher": "City of Chicago, OEMC",
+      "title": "Severe weather public safety",
+      "date": "",
+      "url": "https://chicago.gov/city/en/depts/oem/supp_info/severe-weather-public-safety.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "warming",
+      "publisher": "City of Chicago",
+      "title": "Warming areas",
+      "date": "",
+      "url": "https://chicago.gov/city/en/depts/fss/provdrs/serv/svcs/dfss_warming_centers.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kwo39",
+      "publisher": "National Weather Service",
+      "title": "NOAA Weather Radio KWO39, Chicago",
+      "date": "",
+      "url": "https://www.weather.gov/lot/KWO39",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fema-eas",
+      "publisher": "FEMA",
+      "title": "Broadcasters and wireless providers",
+      "date": "",
+      "url": "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/broadcasters-wireless",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "idph",
+      "publisher": "Illinois Department of Public Health",
+      "title": "Trauma centers by region",
+      "date": "",
+      "url": "https://dph.illinois.gov/topics-services/emergency-preparedness-response/ems/trauma-program/trauma-centers-by-region.html",
+      "checked": "2026-12-23"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import * as X from './exporter.js';
 import * as C from './consensus.js';
 import * as Art from './art.js';
 import * as Photos from './photos.js';
+import { makeLocal } from './places.js';
 import { createWorksheetFile, isDriveLink } from './drive.js';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -21,6 +22,7 @@ const ext = (url, label) => { const u = safeUrl(url); return u ? `<a href="${u}"
 const poss = n => n + (/s$/i.test(n) ? '’' : '’s');
 const monthYear = ym => { const d = new Date(ym + '-15T12:00:00'); return isNaN(d) ? esc(ym) : d.toLocaleDateString('en-US', { month: 'long', year: 'numeric' }); };
 const num = n => Number(n).toLocaleString('en-US');
+const Local = makeLocal({ esc, ext, longDate, monthYear });
 
 // accessOpen: the block for disability and medical devices was opened in this visit. It is not saved:
 // the site stores nothing that says whether it applies to anyone.
@@ -126,8 +128,9 @@ function renderChrome(route) {
     return `<a href="#/plan/${s.section}" ${cur ? 'aria-current="page"' : ''}><b>${esc(s.name)}</b>${meter(p.pct)}</a>`;
   }).join('');
   const lib = D.library ? `<span class="sep" aria-hidden="true"></span><a href="#/library" ${route[0] === 'library' ? 'aria-current="page"' : ''}><b>The Library</b></a>` : '';
-  $('#primaryNav').innerHTML = lv + (pl ? '<span class="sep" aria-hidden="true"></span>' + pl : '') + lib;
-  $('#more').innerHTML = `<div class="in">${[['#/', 'Home'], ['#/sky', D.sky ? D.sky.short : 'Sky is falling'], ...(D.consensus ? [['#/agree', 'What governments agree on']] : []), ['#/start', 'Start here: 20 actions'], ['#/scenario/outage', 'By scenario'], ['#/bags', 'Bag list'], ['#/medicine', 'Medicine cabinet'], ['#/shopping/all', 'Shopping list'], ['#/library', 'The Library'], ['#/reading', 'Further reading'],
+  const local = D.places.length ? `<a href="#/places" ${['places', 'place', 'cyber'].includes(route[0]) ? 'aria-current="page"' : ''}><b>Local</b></a>` : '';
+  $('#primaryNav').innerHTML = lv + (pl ? '<span class="sep" aria-hidden="true"></span>' + pl : '') + lib + local;
+  $('#more').innerHTML = `<div class="in">${[['#/', 'Home'], ['#/sky', D.sky ? D.sky.short : 'Sky is falling'], ...(D.cyber ? [['#/cyber', D.cyber.short]] : []), ...(D.places.length ? [['#/places', 'Local pages'], ...D.places.map(p => ['#/place/' + p.id, p.name])] : []), ...(D.consensus ? [['#/agree', 'What governments agree on']] : []), ['#/start', 'Start here: 20 actions'], ['#/scenario/outage', 'By scenario'], ['#/bags', 'Bag list'], ['#/medicine', 'Medicine cabinet'], ['#/shopping/all', 'Shopping list'], ['#/library', 'The Library'], ['#/reading', 'Further reading'],
     ...D.plan.map(s => ['#/plan/' + s.section, s.name]),
     ['#/worksheets', 'Worksheets'], ['#/modules', 'All modules'], ['#/setup', 'Household setup'], ['#/privacy', 'Privacy'], ['#/about', 'How we choose, and sources'], ['#/credits', 'Picture credits'], ['#/account', 'Account']]
     .map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}</div>`;
@@ -417,14 +420,16 @@ V.home = () => {
       <p>${S.view === 'weeks' && D.path ? '<a class="btn signal" href="#/week">Start with week 1</a>' : '<a class="btn signal" href="#/section/first">Start with the first steps</a>'}</p></div></section>`;
   }
   // The side door: for someone who arrived frightened and wants tonight's list, not the plan.
-  const door = D.sky ? `<section class="band skyband"><div class="wrap"><a class="skydoor" href="#/sky"><span class="kicker">In a hurry tonight?</span><b>${esc(D.sky.title)}</b><span>${esc(D.sky.door)}</span></a></div></section>` : '';
+  // Beside it, the page on cyberattacks.
+  const door = D.sky ? `<section class="band skyband"><div class="wrap doors"><a class="skydoor" href="#/sky"><span class="kicker">In a hurry tonight?</span><b>${esc(D.sky.title)}</b><span>${esc(D.sky.door)}</span></a>${Local.door()}</div></section>` : '';
   return `${FULL}${top}${door}
   ${S.view === 'weeks' && D.path ? weeksBand() : `<section class="band"><div class="wrap">${viewSwitch()}<p class="kicker">Make your home safe, then prepare it</p><h2>${['', 'One section', 'Two sections', 'Three sections', 'Four sections', 'Five sections', 'Six sections', 'Seven sections'][lv.length] || 'The sections'}, in order</h2>
     <div class="cards levels">${levelCards}</div></div></section>`}
   ${planCards ? `<section class="band"><div class="wrap"><p class="kicker">Put your papers in order</p><h2>Legal, Money, Medical</h2><p class="read">Plain checklists. A tick and a date are all this site keeps; the details stay with you.</p>
     <div class="cards small">${planCards}</div></div></section>` : ''}
+  ${D.places.length ? `<section class="band"><div class="wrap"><h2>Where you live</h2><p class="read">${esc(D.placesIndex.lead)}</p>${Local.cards()}</div></section>` : ''}
   <section class="band"><div class="wrap"><p class="kicker">Other ways in</p>
-    <ul class="ways"><li><a href="#/sky">Sky is falling</a></li>${D.consensus ? '<li><a href="#/agree">What governments agree on</a></li>' : ''}<li><a href="#/start">Start here: 20 actions</a></li><li><a href="#/scenario/outage">By scenario</a></li><li><a href="#/bags">Bag list</a></li><li><a href="#/medicine">Medicine cabinet</a></li><li><a href="#/shopping/all">Shopping list</a></li><li><a href="#/library">The Library</a></li><li><a href="#/reading">Further reading</a></li><li><a href="#/worksheets">Worksheets</a></li><li><a href="#/modules">All modules</a></li></ul>
+    <ul class="ways"><li><a href="#/sky">Sky is falling</a></li>${D.cyber ? `<li><a href="#/cyber">${esc(D.cyber.short)}</a></li>` : ''}${D.places.length ? '<li><a href="#/places">Local pages</a></li>' : ''}${D.consensus ? '<li><a href="#/agree">What governments agree on</a></li>' : ''}<li><a href="#/start">Start here: 20 actions</a></li><li><a href="#/scenario/outage">By scenario</a></li><li><a href="#/bags">Bag list</a></li><li><a href="#/medicine">Medicine cabinet</a></li><li><a href="#/shopping/all">Shopping list</a></li><li><a href="#/library">The Library</a></li><li><a href="#/reading">Further reading</a></li><li><a href="#/worksheets">Worksheets</a></li><li><a href="#/modules">All modules</a></li></ul>
     ${hhLine()}
     <p class="small read">The structure and many of the actions come from Oregon's Be 2 Weeks Ready toolkit, rewritten for apartments and extended where the toolkit assumes a house with a yard. See <a href="#/about">How we choose, and sources</a>.</p></div></section>`;
 };
@@ -888,7 +893,7 @@ V.credits = () => {
     <b>${esc(p.title || p.slot)}</b><br>${esc(p.alt)}<br><span class="small">Used: ${esc((p.used || []).join('; '))}.<br>${p.author ? `By ${esc(p.author)}. ` : ''}License: ${p.licence_url ? ext(p.licence_url, p.licence) : esc(p.licence)}. Source: ${ext(p.source_page, p.library || 'source page')}. Taken down ${fmtDate(p.taken)}.${p.changes ? ' ' + esc(p.changes) : ''}</span><div style="clear:both"></div></li>`).join('')}</ul>` : '<p>No photographs are in use yet.</p>'}
   <h2>Drawings and icons</h2><p>All drawings, diagrams and icons were drawn for this site. They are not taken from anywhere.</p>
   <h2>Product pictures</h2><p>This site shows no pictures from manufacturers, shops or review sites. A product page shows a drawn icon, or your own photo if you add one; your photo stays on your device.</p>
-  <h2>Typefaces</h2><p>Headings are set in Fraunces and text in Source Sans 3. Both are open-license typefaces under the SIL Open Font License 1.1, and the font files are stored with the site (see the <code>fonts</code> folder for each licence).</p>`;
+  <h2>Typefaces</h2><p>The Civic look, the default, is set in IBM Plex Sans throughout. The Paper, Slate and Night looks set headings in Fraunces and text in Source Sans 3. All three are open-license typefaces under the SIL Open Font License 1.1, and the font files are stored with the site (see the <code>fonts</code> folder for each license).</p>`;
 };
 
 // The shopping list. "all" is everything in every section this household sees. A section's own list is
@@ -989,6 +994,11 @@ V.sky = () => {
   <h2>${esc(sky.close.title)}</h2><p class="lead">${esc(sky.close.text)} ${sec ? `<a href="${secHref(sec)}">${esc(sky.close.link)}</a>` : esc(sky.close.link)}</p>
   <p class="noprint"><button class="btn sec" data-cmd="print">Print this page</button></p></div>`;
 };
+
+/* ---------- the local pages and the page on cyberattacks: app/places.js ---------- */
+V.cyber = () => (D.cyber ? FULL + Local.cyber() : V.home());
+V.places = () => (D.places.length ? FULL + Local.index() : V.home());
+V.place = id => (D.places.length ? FULL + Local.place(id) : V.home());
 
 /* ---------- what governments agree on: a side door, counted nowhere ---------- */
 // Everything on this page comes from data/consensus.json, which scripts/import-consensus.mjs writes from the
@@ -1393,6 +1403,7 @@ V.about = () => {
   <h2>Assumptions behind the quantities</h2><ul>${D.assumptions.map(a => `<li>${esc(a)}</li>`).join('')}</ul>
   <h2>Official sources cited (${src.length}), last checked ${D.sourcesChecked ? fmtDate(D.sourcesChecked) : 'n/a'}</h2>
   <ul class="cites">${src.map(s => `<li>${esc(s.publisher)}: ${ext(s.url, s.title || s.url)}${s.ok === false ? ' <span class="unver">(could not be verified)</span>' : ''}</li>`).join('')}</ul>
+  ${D.cyber ? `<h2>The local pages and the page on cyberattacks</h2><p>These rest on local news, city and county plans and official notices, most of them from 2026. Each page has its own numbered list of sources at the foot, with the date of each and the day it was opened, so they are not repeated above. The board at the top of each page is our reading of what past attacks did to that kind of service. It is not a forecast, and no agency has endorsed it. ${[`<a href="#/cyber">${esc(D.cyber.title)}</a>`, ...D.places.map(p => `<a href="#/place/${esc(p.id)}">${esc(p.name)}</a>`)].join(', ')}.</p>` : ''}
   <h2>Pictures</h2><p>Opening photographs come only from sources whose license plainly allows free reuse; each is listed with its author and license on the <a href="#/credits">Picture credits</a> page. Drawings and icons were drawn for this site. No product picture comes from a manufacturer, shop or review site.</p>
   <h2>Limits</h2><p>This is general information for the public, not medical, legal or engineering advice for your situation. In an emergency, follow the instructions of your local authorities and your building.</p>`;
 };
@@ -1467,7 +1478,7 @@ async function onChange(e) {
 }
 async function onClick(e) {
   const j = e.target.closest('[data-jump]');
-  if (j) { const el = document.getElementById(j.dataset.jump); if (el) { e.preventDefault(); el.scrollIntoView({ block: 'start' }); const h = el.querySelector('h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } } return; }
+  if (j) { const el = document.getElementById(j.dataset.jump); if (el) { e.preventDefault(); el.scrollIntoView({ block: 'start' }); const h = el.querySelector('h2, h3, h4'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } } return; }
   const acc = e.target.closest('details[data-access] > summary');
   if (acc && !S.accessOpen) { S.accessOpen = true; setTimeout(() => render(true), 0); return; }
   const tg = e.target.closest('[data-toggle]');
@@ -1478,7 +1489,9 @@ async function onClick(e) {
   else if (cmd === 'signout') { await S.store.signOut(); }
   else if (cmd === 'prompt-close') { closePrompt(); }
   else if (cmd === 'look') { setLook(c.dataset.pick); renderChrome(parse()); const b = document.querySelector(`[data-cmd=look][data-pick="${c.dataset.pick}"]`); if (b) b.focus(); }
-  else if (cmd === 'print') { window.print(); }
+  else if (cmd === 'print') { delete document.documentElement.dataset.print; window.print(); }
+  // The card on a local page prints alone; the flag comes off when the print dialog closes.
+  else if (cmd === 'print-card') { const h = document.documentElement; h.dataset.print = 'card'; window.addEventListener('afterprint', () => { delete h.dataset.print; }, { once: true }); window.print(); }
   else if (cmd === 'view') { setView(c.dataset.pick); if (S.view === 'weeks' && parse()[0] === 'section') location.hash = '#/week'; else if (S.view === 'sections' && parse()[0] === 'week') location.hash = '#/'; else render(true); const b = document.querySelector(`[data-cmd=view][data-pick="${S.view}"]`); if (b) b.focus(); }
   else if (cmd === 'tier') { S.tier = c.dataset.tier; render(true); }
   else if (cmd === 'agree-view') { S.agreeView = c.dataset.pick === 'government' ? 'government' : 'national'; render(true); const b = document.querySelector(`[data-cmd=agree-view][data-pick="${S.agreeView}"]`); if (b) b.focus(); }

@@ -74,7 +74,9 @@
               "supports": "Two AA batteries, electrochemical sensor, ppm display, conforms to UL 2034, end-of-life chirp (about 5 years), 7-year limited warranty, $39.95 on clearance."
             }
           ],
-          "flags": [],
+          "flags": [
+            "Discontinued: First Alert's own store says so on December 15, 2026. Its replacement there: the First Alert CO3-B01D, the same kind of battery alarm with a digital display, which also conforms to UL 2034 and runs on two AA batteries."
+          ],
           "flag_check": "Searched CPSC pages opened on 2026-11-15 for First Alert CO410: no recall seen.",
           "research_note": "Store page reopened 2026-11-15 in the audit-fix pass: $39.95, clearance, 21 left, 'Conforms to UL 2034 Standard'. First pass: no Amazon ASIN seen on any page opened; the maker's main site showed this SKU as backordered (seen in a search summary; page not fetched because it was rate limited). Consumer Reports source entry removed (D-22: not a counted source), which leaves one source, so the pick shows as Provisional. | Alignment pass 2026-11-16 (c4-home): moved off the page: link_note: Checked against one source only, the maker's store. No Amazon link is given. Stock is limited; if it has gone, Kidde's AA-battery COBD is the nearest equivalent, but it was not researched for this page. | Alignment pass 2026-11-16 (c4-home): moved off the page: flags: Clearance item with limited stock at the First Alert store (21 left on 2026-11-15). | Alignment pass 2026-11-16 (c4-home): moved off the page: weakness had: \"and the store sells it as a clearance item with few left\" (stock seen 2026-11-15)."
         },
@@ -536,7 +538,9 @@
               "supports": "Best bang for the buck; alarmed in about 20 seconds."
             }
           ],
-          "flags": [],
+          "flags": [
+            "Illinois: smoke alarms newly installed in homes since January 1, 2023 must have a sealed 10-year battery, with some exceptions. This alarm uses a replaceable 9V battery, so in Illinois choose the Standard pick."
+          ],
           "flag_check": "No recall of the SMI100 seen in CPSC pages opened on 2026-11-15; search not exhaustive.",
           "research_note": "Alignment pass 2026-11-16 (c4-home): moved off the page: link_note had: \"No Amazon link is given.\""
         },

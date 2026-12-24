@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "sources": [
     {
       "id": "oregon-2wr",
@@ -1189,7 +1189,8 @@
         "Heat cramps: muscle pain or spasms in abdomen, arms or legs - drink fluids and have a snack or electrolyte drink every 15 to 20 minutes; get medical help if cramps last more than 1 hour",
         "Heat stroke signs: confusion, slurred speech, hot dry skin or profuse sweating, very high body temperature, seizures, loss of consciousness; first aid: call 911, stay, move to shade, remove outer clothing, cool quickly with cold water. Heat exhaustion: heavy sweating, thirst, headache, nausea, dizziness, weakness; remove from heat, give liquids, cold compresses or wash head, face and neck with cold water, get medical evaluation. The page gives no pulse sign and no 1-hour rule for heat exhaustion.",
         "Heat stroke signs: confusion or slurred speech, loss of consciousness, hot dry skin or profuse sweating, seizures, very high body temperature; first aid: call 911, stay with the person, move to a cool shaded area, remove outer clothing, cool quickly with cold water or ice, wet cloths on head, neck, armpits and groin, circulate air. The page does NOT state 103 F (only that temperature can rise to 106 F or higher in 10-15 minutes).",
-        "Heat exhaustion signs: headache, nausea, dizziness, weakness, irritability, thirst, heavy sweating, elevated body temperature, decreased urine output; first aid: medical evaluation (call 911 if care is unavailable), stay with the person, remove from heat and give liquids, remove unnecessary clothing, cold compresses or cold water on head, face and neck, frequent sips of cool water."
+        "Heat exhaustion signs: headache, nausea, dizziness, weakness, irritability, thirst, heavy sweating, elevated body temperature, decreased urine output; first aid: medical evaluation (call 911 if care is unavailable), stay with the person, remove from heat and give liquids, remove unnecessary clothing, cold compresses or cold water on head, face and neck, frequent sips of cool water.",
+        "Heat stroke first aid, read again 2026-12-15 (page last reviewed March 3, 2026): 'With a cold water or ice bath, if possible'; 'Place cold wet cloths or ice on the head, neck, armpits, and groin; or soak the clothing with cool water.'"
       ],
       "note": "Candidate https://www.cdc.gov/heat-health/signs-symptoms/index.html returns 404, and the older /extreme-heat/signs-symptoms/ URL returns an empty page. This CDC NIOSH page is the closest current CDC page comparing heat stroke and heat exhaustion; it is written for workers. It gives 106 F (not the 103 F used by Ready.gov) for heat stroke. CDC's general page https://www.cdc.gov/heat-health/about/index.html has a short 'Know the Symptoms' section without first-aid steps. curl returns HTTP 403 for this host (bot block); WebFetch loaded the page normally."
     },
@@ -5379,10 +5380,10 @@
       "verified_by": "webfetch",
       "checked": "2026-11-15",
       "key_facts": [
-        "After a drop in water pressure, flush each tap and shower: cold water fully for 2 minutes, then hot until it starts to feel hot and runs clear; contact the water utility to report the drop.",
-        "The same flush is advised for taps and showers nobody has used for a week or more.",
+        "After a drop in water pressure, flush each faucet and shower until the water starts to get hot and runs clear, then contact the water utility to report the drop (re-read 15 December 2026; the page was last reviewed 10 November 2026).",
+        "For faucets and showers nobody has used for a week or more: run the cold water fully for 2 minutes, then the hot until it feels hot.",
         "Regularly flushing the water heater can stop germs growing; follow the maker's instructions or have a professional do it; many makers recommend once a year.",
-        "The flushing section is not written for a water main break or a drinking water advisory. Page dated 15 March 2024."
+        "The flushing section is not written for a water main break or a drinking water advisory. Page dated 15 March 2024 when first read on 15 November 2026; last reviewed 10 November 2026 when re-read on 15 December 2026."
       ]
     },
     {
@@ -9386,6 +9387,115 @@
         "During a declared emergency, bags may go in regular garbage if a public announcement allows it"
       ],
       "note": "No date on the page. It covers the bag toilet for when the sewer is not working; it says nothing about bucket flushing."
+    },
+    {
+      "id": "kidsandcars-submersion",
+      "publisher": "Kids and Car Safety",
+      "title": "Surviving Vehicle Submersion in 60 Seconds",
+      "url": "https://www.kidsandcars.org/vehicle-submersion/safety-tips",
+      "ok": true,
+      "verified_by": "webfetch",
+      "http_status": 200,
+      "checked": "2026-12-15",
+      "key_facts": [
+        "'SEAT BELTS off' / 'WINDOW open (rear side window)' / 'OUT immediately' / 'CHILDREN first (oldest to youngest)'",
+        "'DO NOT touch your cell phone.'",
+        "'DO NOT open the door, this will cause water to rush into the car.'",
+        "'Once out, climb on top of the car, call 911, and determine if there is a path to safety and higher ground.'"
+      ],
+      "note": "No date on the page (footer: 2023-2026). Added for BG-08 from the December 1, 2026 audit of The Emergency Playbook (sign-off item 2)."
+    },
+    {
+      "id": "aaa-sinking-vehicle",
+      "publisher": "AAA Club Alliance",
+      "title": "How to Escape a Sinking Vehicle",
+      "url": "https://cluballiance.aaa.com/the-extra-mile/advice/car/how-to-escape-a-sinking-vehicle",
+      "ok": true,
+      "verified_by": "webfetch",
+      "http_status": 200,
+      "checked": "2026-12-15",
+      "key_facts": [
+        "'In this case, you will need to break a side window with an escape tool.'",
+        "'If you have children on board, they should be sent out first.'",
+        "'Never wait for a car to fill with water'; 'It's always safest to exit the vehicle as quickly as possible.'",
+        "'Be sure to research your specific vehicle windows and identify which are tempered versus laminated glass.' 'Unfortunately, laminated windows cannot be shattered like tempered glass.'"
+      ],
+      "note": "Dated April 19, 2024. Added for BG-08 from the December 1, 2026 audit of The Emergency Playbook (sign-off item 2)."
+    },
+    {
+      "id": "redcross-heat-stroke",
+      "publisher": "American Red Cross",
+      "title": "Exertional Hypothermia/Heat Stroke",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-stroke",
+      "ok": true,
+      "verified_by": "webfetch",
+      "http_status": 200,
+      "checked": "2026-12-15",
+      "key_facts": [
+        "'Preferred method: Immerse the person up to the neck in cold water for 15 minutes or until they are no longer confused.'",
+        "'If immersion is not possible, use a method such as: ice packs, ice sheets, cooling towels, cold shower, cooling vest, misting and fanning the person, or a combination of these.'"
+      ],
+      "note": "No date on the page; the reader served a copy from October 27, 2026. Added for X7-01 from the December 1, 2026 audit of The Emergency Playbook (sign-off item 4)."
+    },
+    {
+      "id": "niosh-structure-fires",
+      "publisher": "NIOSH (CDC)",
+      "title": "Structure Fires (fire fighter fatality investigation: building construction types)",
+      "url": "https://www.cdc.gov/niosh/firefighters/about/structure-fires.html",
+      "ok": true,
+      "verified_by": "webfetch",
+      "http_status": 200,
+      "checked": "2026-12-23",
+      "key_facts": [
+        "Type III: 'Ordinary construction is sometimes referred to as \"Main Street\" construction. Typically, this construction type has masonry exterior walls and combustible interior structural components.'",
+        "Type III risks include 'unknown void spaces'."
+      ],
+      "note": "Page dated April 24, 2026; the reader served a copy from October 8, 2026. Added for the fire card's building types (D-140)."
+    },
+    {
+      "id": "sf-construction-types",
+      "publisher": "City and County of San Francisco, Department of Building Inspection",
+      "title": "Building construction type definitions",
+      "url": "https://www.sf.gov/information--building-construction-type-definitions",
+      "ok": true,
+      "verified_by": "webfetch",
+      "http_status": 200,
+      "checked": "2026-12-23",
+      "key_facts": [
+        "Type III-A is headed 'Protected Combustible': 'Also known as \"ordinary\" construction with brick or block walls and a wooden roof or floor assembly which is 1 hour fire protected.'",
+        "Type III-B is headed 'Unprotected Combustible': 'brick or block walls with a wooden roof or floor assembly which is not protected against fire.'",
+        "Only Types I and II carry the word non-combustible."
+      ],
+      "note": "No date on the page; copy retrieved December 22, 2026. The types are the model building code's, used across the US. Added for D-140."
+    },
+    {
+      "id": "fdny-fire-safety-guide",
+      "publisher": "FDNY (New York City Fire Department)",
+      "title": "Fire safety guide and fire safety notices for apartment buildings (PDF)",
+      "url": "https://nyc.gov/assets/fdny/downloads/pdf/business/plan-review-fire-safety-guide-fire-safety-notice.pdf",
+      "ok": true,
+      "verified_by": "webfetch",
+      "http_status": 200,
+      "checked": "2026-12-23",
+      "key_facts": [
+        "'A \"combustible\" or \"non-fireproof\" building has structural components (such as wood) that will burn if exposed to fire.'",
+        "A 'non-combustible' or 'fireproof' building is one whose structural components do not burn or are resistant to fire."
+      ],
+      "note": "No date in the text; copy retrieved December 10, 2026. Added for D-140."
+    },
+    {
+      "id": "nyc-3rcny-401-06",
+      "publisher": "FDNY (New York City Fire Department)",
+      "title": "Rule 3 RCNY 401-06, Fire and Emergency Preparedness Guide and Notices (PDF)",
+      "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/codes/3-rcny-401-06-oct.pdf",
+      "ok": true,
+      "verified_by": "webfetch",
+      "http_status": 200,
+      "checked": "2026-12-23",
+      "key_facts": [
+        "Section (c)(3)(E): an apartment building 'shall be deemed to be of \"combustible construction\" unless' its certificate of occupancy or a letter of no objection says non-combustible or fireproof, or, where it has neither, a registered design professional certifies it."
+      ],
+      "note": "Effective October 1, 2018. The source for 'if you are not sure, treat it as combustible'. Added for D-140."
     }
   ]
 }

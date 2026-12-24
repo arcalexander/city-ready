@@ -64,7 +64,7 @@
       "section": "Fire",
       "title": "Check each place has a smoke alarm that sounds when tested",
       "why": "Working smoke alarms cut the risk of dying in a home fire by more than half.",
-      "how": "Walk through your home and check there is a smoke alarm inside each bedroom, outside each sleeping area and on every level. Outside a sleeping area or on a level, a combination smoke and carbon monoxide alarm does both jobs (HC-22); a bedroom still needs its own smoke alarm. Press and hold each test button until it sounds, and do it monthly from now on. If one stays silent, change its battery. Read the date on the back and replace any alarm that is more than 10 years past its date of manufacture; replace 9-volt backup batteries once a year. Never take the battery out to silence an alarm. If you have drawn a sketch of your home (U2-98), mark each alarm on it and note any room that has none. In a rented home, report a missing or dead alarm to the landlord in writing today.",
+      "how": "Walk through your home and check there is a smoke alarm inside each bedroom, outside each sleeping area and on every level. Outside a sleeping area or on a level, a combination smoke and carbon monoxide alarm does both jobs (HC-22); a bedroom still needs its own smoke alarm. Press and hold each test button until it sounds, and do it monthly from now on. If one stays silent, change its battery, or replace the alarm if its battery is sealed. Read the date on the back and replace any alarm that is more than 10 years past its date of manufacture; replace 9-volt backup batteries once a year. Never take the battery out to silence an alarm. If you have drawn a sketch of your home (U2-98), mark each alarm on it and note any room that has none. In a rented home, report a missing or dead alarm to the landlord in writing today.",
       "done": "A smoke alarm inside each bedroom, outside each sleeping area and on every level sounded when tested, and none is more than 10 years past its date.",
       "cost": "low",
       "time": "minutes",
@@ -145,7 +145,7 @@
       "section": "Fire",
       "title": "Find out whether your building has sprinklers and what it is built of",
       "why": "Sprinklers and fire-resistant construction decide how far a fire can spread, which is why fire plans differ from one building to the next.",
-      "how": "Ask management three things: are there sprinklers in every unit and hallway, or only in some areas; is the structure fire-resistive (concrete or protected steel) or combustible (wood frame); and is there a central alarm with voice announcements. Fire departments can give different instructions for fire-resistive and combustible buildings, so check which applies to you in your building's fire safety plan (HR-02). If the building has no sprinklers, ask the owners in writing to consider installing them. Write the answers on the Building information sheet by hand, and the building type on the Fire card for the inside of your front door. The answer sets your default in HR-06.",
+      "how": "Ask management three things: are there sprinklers in every unit and hallway, or only in some areas; is the structure fire-resistive (concrete or protected steel) or combustible (wood frame, or brick walls with wood floors inside); and is there a central alarm with voice announcements. Brick alone does not make a building fire-resistive. If you are not sure, treat it as combustible. Fire departments can give different instructions for fire-resistive and combustible buildings, so check which applies to you in your building's fire safety plan (HR-02). If the building has no sprinklers, ask the owners in writing to consider installing them. Write the answers on the Building information sheet by hand, and the building type on the Fire card for the inside of your front door. The answer sets your default in HR-06.",
       "done": "Management's answers on sprinklers, structure and alarm are written on the Building information sheet, and the building type is written on the Fire card.",
       "cost": "free",
       "time": "minutes",
@@ -166,7 +166,11 @@
         "nfpa-highrise",
         "nyc-highrise-fire",
         "usfa-highrise",
-        "fdny-fireproof"
+        "fdny-fireproof",
+        "fdny-fire-safety-guide",
+        "niosh-structure-fires",
+        "sf-construction-types",
+        "nyc-3rcny-401-06"
       ]
     },
     {
@@ -233,7 +237,7 @@
       "section": "Fire",
       "title": "Learn what to do when the fire alarm sounds",
       "why": "The right first move depends on where the fire is and what your building is made of, and there is no time to work that out once the alarm is ringing.",
-      "how": "Firefighters' instructions and any announcement come first, then your building's fire safety plan (HR-02). If you have neither, use the rule the New York City Fire Department teaches. Fire or smoke in your own home: get everyone out, close the door behind you, take the stairs, never the elevator, and call 911 from a safe place. Fire somewhere else in a fire-resistive building (concrete or protected steel): it is usually safer to stay in your home with the door closed, call 911 with your floor and unit, and follow the cannot-leave steps (HR-07); leave if smoke or heat comes into your home or you are told to. Fire somewhere else in a combustible building (wood frame): it is usually safer to leave at once. Whenever you leave, feel the door and the handle first. If the door is warm, do not open it. If it is cool, open it slowly; if the hallway is clear, close every door behind you and walk down the nearest stairs to your meeting place. Use your other stairwell only if the way to it is clear. Never walk into a smoke-filled hallway or stairwell to leave a fire that is somewhere else: go back in, close the door and follow HR-07.",
+      "how": "Firefighters' instructions and any announcement come first, then your building's fire safety plan (HR-02). If you have neither, use the rule the New York City Fire Department teaches. Fire or smoke in your own home: get everyone out, close the door behind you, take the stairs, never the elevator, and call 911 from a safe place. Fire somewhere else in a fire-resistive building (concrete or protected steel): it is usually safer to stay in your home with the door closed, call 911 with your floor and unit, and follow the cannot-leave steps (HR-07); leave if smoke or heat comes into your home or you are told to. Fire somewhere else in a combustible building (wood frame, or brick walls with wood floors inside): it is usually safer to leave at once. Brick alone does not make a building fire-resistive. If you are not sure, treat it as combustible. Whenever you leave, feel the door and the handle first. If the door is warm, do not open it. If it is cool, open it slowly; if the hallway is clear, close every door behind you and walk down the nearest stairs to your meeting place. Use your other stairwell only if the way to it is clear. Never walk into a smoke-filled hallway or stairwell to leave a fire that is somewhere else: go back in, close the door and follow HR-07.",
       "done": "The Fire card on the inside of your front door shows which kind of building it is written for, and everyone at home has been shown it.",
       "cost": "free",
       "time": "minutes",
@@ -256,7 +260,10 @@
         "usfa-apartment-fire",
         "usfa-highrise",
         "usfa-escape-plans",
-        "chicago-oemc-highrise"
+        "chicago-oemc-highrise",
+        "fdny-fire-safety-guide",
+        "niosh-structure-fires",
+        "nyc-3rcny-401-06"
       ]
     },
     {

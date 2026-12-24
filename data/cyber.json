@@ -1,0 +1,1434 @@
+{
+  "note": "The page 'If a cyberattack takes services down' (#/cyber): what past attacks stopped, what kept working, and what a household does about it. A side page like sky.json: it is not a section, has no tick boxes and is counted nowhere. A line is {lead, text, cites, actions}: `cites` name entries in this file's own `sources` list or in sources.json, and `actions` link to actions that own the job. `services[].expect` is one of runs, slows or stops, and is this site's reading of past cases, which the page says. `cases` is the evidence, newest first. Everything dated here was opened on the `checked` date, or on the date a source gives for itself.",
+  "checked": "2026-12-23",
+  "title": "If a cyberattack takes services down",
+  "short": "Cyberattacks",
+  "kicker": "Computers down, town still running",
+  "door": "What past attacks really stopped, what kept working, and what to do about it. With a page each for Chicago, Boulder, Seattle, Vashon Island, and Gibraltar and Carleton in Michigan.",
+  "lead": "Most of the attacks on this page did not turn off the lights. They turned off the computers, and people went back to paper and hand valves for days or weeks. This page is built from what has happened, not from what might.",
+  "board_title": "What past attacks have done",
+  "short_version": [
+    {
+      "lead": "What goes down.",
+      "text": "Offices, schools, online payments, court records, patient portals and the screens at 911 desks. Days to weeks.",
+      "cites": [
+        "omaha-record",
+        "clerk-restored",
+        "ummc",
+        "spfld-boston"
+      ]
+    },
+    {
+      "lead": "What keeps going.",
+      "text": "Water, power, 911 answering and emergency rooms, slower and partly by hand.",
+      "cites": [
+        "minot",
+        "suisun-kqed",
+        "ummc"
+      ]
+    },
+    {
+      "lead": "What you will be told.",
+      "text": "Often nothing at first. Federal guidance warns emergency managers that they may be well into handling the effects before they know it is a cyberattack. So act on what has stopped, not on the word.",
+      "cites": [
+        "fema-cyber"
+      ]
+    },
+    {
+      "lead": "What to do about it.",
+      "text": "The same short list covers every case below: some cash, a list on paper, stored water, a battery radio and a spare week of medicine.",
+      "cites": [
+        "ready-kit"
+      ]
+    }
+  ],
+  "wave": {
+    "title": "December 2026: many places in one month",
+    "short": "December 2026",
+    "lines": [
+      {
+        "lead": "Who was hit.",
+        "text": "State computers in at least 25 states: unemployment websites in at least 17, health insurance sign-ups in nine and payment systems in six. A later count put the unemployment attacks nearer 40 states, though not all of them worked. In the same weeks Omaha, a national billing company, a company that runs online banking for credit unions, a school district in Indiana and a hospital group in Florida went down too. Nobody has shown that it was all one attack.",
+        "cites": [
+          "stateline-16",
+          "omaha-record",
+          "csg",
+          "cua",
+          "jennings-wlky",
+          "orlando-hipaa",
+          "ap-ui",
+          "kr-ui"
+        ]
+      },
+      {
+        "lead": "What it did to people.",
+        "text": "Money came late. Kansas took its unemployment site down on December 8 and began paying again two weeks later. On December 23 it still could not take a new claim, some people had not been paid, and the state said bank details and Social Security numbers going back to 2018 had probably been taken.",
+        "cites": [
+          "kr-ui"
+        ]
+      },
+      {
+        "lead": "What it did not do.",
+        "text": "We looked for lost power, tap water or 911 service from these attacks, up to December 24, and found none. In Omaha 911 kept working.",
+        "cites": [
+          "omaha-wowt"
+        ]
+      },
+      {
+        "lead": "Why so many at once.",
+        "text": "Many places rent the same software. One supplier's trouble took all nine insurance sites down together, and one flaw in Microsoft's web software was used against more than 80 governments, Omaha among them. The federal cyber agency had warned in November that attackers were using AI tools to go faster and reach more places.",
+        "cites": [
+          "becker-vimo",
+          "ne-iis",
+          "shaw-audit"
+        ]
+      },
+      {
+        "lead": "What comes next.",
+        "text": "Nobody knows. An analyst at the Center for Internet Security expects at least a rough three to six months in 2027, and other experts warn that water, power and 911 could be hit. What a household does about it is the same either way, and it is the list below.",
+        "cites": [
+          "stateline-16"
+        ]
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "911",
+      "name": "911",
+      "expect": "slows",
+      "line": "Calls still get answered, often on paper, sometimes by the next county",
+      "attack": "Dispatchers can lose the screens that show where a caller is and which crew is free, and then they work with paper and radio. In Suisun City, California, an attack on August 7, 2026 hit 911 routing and dispatch. Vermont shut down its own police dispatch software over a security threat on November 17, 2026, and worked with paper and older systems until a stand-in was running a month later. One police chief said help came no slower, but officers knew less about each call.",
+      "backup": "Another center takes the calls. Suisun City's went to its county's center, with no interruption reported, and were still going there when all of City Hall was open again on September 22. In Omaha 911 kept working as intended, while help for nonemergency calls could be slow.",
+      "you": "Call if you can, text if you can't, where texting works. If neither connects, try another phone, a landline or Wi-Fi calling, then your police department's ten-digit number. If nothing answers, go to the nearest fire station.",
+      "cites": [
+        "suisun-kqed",
+        "suisun-govtech",
+        "vtdigger",
+        "omaha-wowt",
+        "911gov",
+        "verify-911",
+        "nola-911",
+        "vtdigger-1221"
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "expect": "runs",
+      "line": "Usually keeps flowing, run by hand. Listen for a boil notice",
+      "attack": "Attackers reach the small computers that open valves and start pumps. From late July 2026 they went after more than 100 water systems in 12 states. The FBI said the effects included lost pressure and flooding. When pressure drops, untreated ground water can get into the pipes.",
+      "backup": "Crews unplug the computers and work the valves themselves. Minot, North Dakota ran its plant by hand for 16 hours in March 2026, and the water stayed safe. The public heard about it more than two weeks later.",
+      "you": "Keep water stored before anything happens. If the pressure falls, do not drink from the tap until you hear it is safe. Boil, do not drink and do not use are three different notices, and boiling answers only the first.",
+      "cites": [
+        "nbc-water",
+        "record-water",
+        "cisa-water",
+        "minot",
+        "cdc-water-advisories"
+      ]
+    },
+    {
+      "id": "power",
+      "name": "Power",
+      "expect": "runs",
+      "line": "We found no US power cut caused by a cyberattack",
+      "attack": "The clearest case is abroad. On December 23, 2015 attackers opened the breakers at more than 50 substations in Ukraine, and about 225,000 customers lost power for about six hours. Two newer attacks put nobody in the dark. One broke the remote controls of more than 30 wind and solar farms in Poland on December 29, 2025. The other, by one newspaper's account, shut a small British power plant for four days in July 2026. In the United States we looked for a power cut caused by a cyberattack and found none, up to December 23, 2026.",
+      "backup": "In Ukraine, engineers drove to the substations and worked the breakers by hand, and were still doing it two months later. Here, about 200 power and gas companies have agreed to help each other rebuild their computers after an attack.",
+      "you": "Get ready for a storm outage and you are ready for this one. Nothing on the list changes.",
+      "cites": [
+        "ukraine",
+        "cert-pl",
+        "uk-bis",
+        "uk-hns",
+        "dragos",
+        "appa"
+      ]
+    },
+    {
+      "id": "hospitals",
+      "name": "Hospitals and pharmacies",
+      "expect": "slows",
+      "line": "Emergency rooms stay open, on paper. Clinics and portals close",
+      "attack": "Orlando Health, a group of 28 hospitals, lost phone lines and went back to paper charts on about December 20, 2026, and one station reported eight-hour waits in its emergency rooms. The University of Mississippi Medical Center closed its clinics on February 19, 2026, and they ran normally again on March 2. Its hospitals and emergency rooms never closed. When Ascension was hit in May 2024, records, some phones and test orders went down at its hospitals in 11 states and Washington, DC for about five weeks, and some ambulances were sent elsewhere. When the billing firm Change Healthcare was hit in February 2024, many pharmacies could not send claims to insurers, and some patients paid the whole price or went without for days.",
+      "backup": "Paper charts, with orders and test results passed on without the computers. It works, and it is slow: a doctor at one Ascension hospital said tests that take 15 to 20 minutes took 90.",
+      "you": "Go to the emergency room if you need it. Bring a list of your medicines with doses and prescription numbers, or the bottles, and your doctors' names. Refill a week early, every time.",
+      "cites": [
+        "orlando-md",
+        "orlando-hipaa",
+        "ummc",
+        "ascension-mp",
+        "ascension-hcd",
+        "change-uhg",
+        "change-axios"
+      ]
+    },
+    {
+      "id": "alerts",
+      "name": "Phones and alerts",
+      "expect": "slows",
+      "line": "A town's text alerts can be the thing that is hit. Radio is separate",
+      "attack": "In November 2025 ransomware took down CodeRED, which cities, counties and police in more than a dozen states used to send warnings. The company gave up on the old system and rebuilt from a copy made that March, so later sign-ups were probably lost.",
+      "backup": "The national Emergency Alert System was not affected. Radio and television stations in it can put out a warning when other ways fail.",
+      "you": "Keep a battery radio with your local stations written on it. Once a year, check that you are still signed up for local alerts.",
+      "cites": [
+        "codered-sw",
+        "codered-bc",
+        "fema-eas"
+      ]
+    },
+    {
+      "id": "money",
+      "name": "Banks, cards and pay",
+      "expect": "slows",
+      "line": "One bank or card company can be dark for two weeks. Cash still works",
+      "attack": "Hilltop Bank in Wyoming unplugged itself on September 8, 2026 after what it called a cybersecurity incident. Its app and website were out for about two weeks and scheduled payments did not go out. Card companies fail the same way: BridgePay went down on February 5, 2026 and was still being rebuilt on February 24. When the billing company CSG was hit that December, the water utility in Washington, DC could not print or show bills. Its water was fine.",
+      "backup": "Hilltop's debit cards and cash machines kept working, up to $1,000 a day. Elsewhere it was cash and checks. Hilltop promised to repay late fees, and the DC utility stopped late fees and shutoffs.",
+      "you": "Keep small bills at home and a card from a second bank. While a bank is out, write down what you spend: Hilltop's balances came back before the missing charges did. If a website will not take a payment, mail a check, keep proof, and ask for any late fee to be dropped.",
+      "cites": [
+        "hilltop-csd",
+        "hilltop-0909",
+        "bridgepay-wglt",
+        "bridgepay-record",
+        "csg",
+        "dcwater",
+        "ready-financial"
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "Getting around",
+      "expect": "slows",
+      "line": "Planes, boats and trains move. Screens, bags and tickets may not",
+      "attack": "Seattle-Tacoma airport was hit on August 24, 2024. Flights kept going, but more than 7,000 bags were moved by hand, kiosks and Wi-Fi were out for 11 days and some screens for 18.",
+      "backup": "Handwritten bag tags and boarding passes. The airlines and air traffic control run on their own systems.",
+      "you": "Get your boarding pass in the airline's own app and print it too. Carry your bag on. Arrive early.",
+      "cites": [
+        "sea-archive",
+        "sea-lyttle",
+        "sea-ai"
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food and fuel",
+      "expect": "slows",
+      "line": "Thin shelves or dry pumps for a week or two, made worse by a rush",
+      "attack": "Colonial Pipeline shut down on May 7, 2021 and was back to normal on May 15. In between, drivers filled up all at once, and about 7 in 10 gas stations in North Carolina ran out. When the grocery supplier UNFI was hit on June 5, 2025, some stores ran short, and its main systems took three weeks to come back.",
+      "backup": "Trucks, other suppliers and pen and paper.",
+      "you": "Keep the tank half full and three days of food at home as a habit, and stay home on the night everyone else goes.",
+      "cites": [
+        "eia-restart",
+        "colonial-wfae",
+        "unfi-ij",
+        "unfi-strib",
+        "unfi-ir",
+        "unfi-gd"
+      ]
+    },
+    {
+      "id": "offices",
+      "name": "City hall and the courts",
+      "expect": "stops",
+      "line": "Down for days to weeks. Urgent work goes on by hand",
+      "attack": "Omaha and Douglas County, Nebraska were hit with ransomware on December 13, 2026. Offices closed for about a week, police booked people on paper, and data was stolen. Cook County, Illinois ran its courts on paper for about three weeks from late November. On December 18, unemployment websites were down in at least seven states.",
+      "backup": "Paper, counters and the mail. In Omaha urgent hearings went first, and the snow plows and garbage trucks were not affected.",
+      "you": "Treat every deadline as real until the office says otherwise. Go in person or mail a check, and keep every receipt.",
+      "cites": [
+        "omaha-record",
+        "omaha-wowt",
+        "omaha-1011",
+        "clerk-restored",
+        "wttw-courts",
+        "ap-ui"
+      ]
+    },
+    {
+      "id": "schools",
+      "name": "Schools",
+      "expect": "stops",
+      "line": "Often shut for two to four days, then open on paper",
+      "attack": "Attacks have taken schools' phones, door locks, bus systems, heating and nurses' records. Springfield, Massachusetts, with about 23,500 students, closed for four school days in September 2026. One of the main reasons was that nurses could not see which children had allergies or needed medicine. Jerome, Idaho closed for two days that October because its door locks and communications were down. When Jennings County, Indiana closed on December 7 and 8, 2026, its heating and lighting had been hit.",
+      "backup": "Paper, pencils and books, and lunches written down by hand. In Springfield and Jerome the children were back before the internet was.",
+      "you": "Work out now who looks after the children if school is shut for days, and put two adults besides you on the pick-up list. Give the school their medicines, their allergies and your numbers on paper. Look for news of a closing in your email, on the district's social media and on local radio and TV, because the school's own phones may be out.",
+      "cites": [
+        "spfld-boston",
+        "spfld-wamc",
+        "jerome-kmvt",
+        "jennings-wlky",
+        "jennings-whas",
+        "eths-fox"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "name": "The first hour",
+      "lines": [
+        {
+          "lead": "Decide what has actually stopped.",
+          "text": "Power, water, phones or cards. Each has its own answer, and the cause does not change it."
+        },
+        {
+          "lead": "Fill clean containers from the tap",
+          "text": "while there is still pressure.",
+          "cites": [
+            "cdc-water-store"
+          ],
+          "actions": [
+            "U4-14"
+          ]
+        },
+        {
+          "lead": "Turn on a battery or car radio.",
+          "text": "It does not need the internet, the phone network or the power company.",
+          "cites": [
+            "fema-eas"
+          ],
+          "actions": [
+            "U2-40",
+            "CM-11"
+          ]
+        },
+        {
+          "lead": "Charge what you can.",
+          "text": "Every phone, then every power bank.",
+          "actions": [
+            "PL-13"
+          ]
+        },
+        {
+          "lead": "Text your people. Do not call.",
+          "text": "A text can get through when a call will not.",
+          "actions": [
+            "CM-01"
+          ]
+        },
+        {
+          "lead": "Keep 911 for emergencies.",
+          "text": "It is not for asking what is going on.",
+          "cites": [
+            "911gov"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The first day",
+      "lines": [
+        {
+          "lead": "Pay in cash and keep the receipt.",
+          "text": "If the payment was written down by hand, the receipt is your proof.",
+          "actions": [
+            "MD-01"
+          ]
+        },
+        {
+          "lead": "Write down what you spend.",
+          "text": "When a bank comes back, its balance may not yet count what you bought while it was down.",
+          "cites": [
+            "hilltop-csd"
+          ],
+          "actions": [
+            "MD-13"
+          ]
+        },
+        {
+          "lead": "Listen for a water notice,",
+          "text": "and read which of the three it is before you boil anything.",
+          "cites": [
+            "cdc-water-advisories"
+          ],
+          "actions": [
+            "U4-01"
+          ]
+        },
+        {
+          "lead": "Do not join the rush.",
+          "text": "When a pipeline was hit in 2021, an industry spokesperson said the biggest factor in the supply was whether people panic-bought.",
+          "cites": [
+            "colonial-wfae"
+          ]
+        },
+        {
+          "lead": "Take your papers with you.",
+          "text": "Medicine list, insurance card and identification, to any clinic or emergency room.",
+          "cites": [
+            "ascension-mp"
+          ],
+          "actions": [
+            "FN-11",
+            "BG-12"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The first week",
+      "lines": [
+        {
+          "lead": "Go to court if you have a date.",
+          "text": "In Cook County hearings went ahead as planned. In Omaha a judge took the urgent ones first. Unless the court says yours is off, go.",
+          "cites": [
+            "omaha-wowt",
+            "wttw-courts"
+          ]
+        },
+        {
+          "lead": "Pay bills by mail",
+          "text": "when the website is down, and ask for the late fee to be dropped.",
+          "cites": [
+            "omaha-wowt",
+            "bridgepay-wglt"
+          ]
+        },
+        {
+          "lead": "Refill medicine early.",
+          "text": "Ask the pharmacy for a cash price and a receipt if it cannot reach your insurer.",
+          "cites": [
+            "change-axios"
+          ],
+          "actions": [
+            "FN-12"
+          ]
+        },
+        {
+          "lead": "Expect callers pretending to help.",
+          "text": "They may say they are from the city, the bank or the hospital. Hang up and call the number on your card or bill.",
+          "cites": [
+            "ftc-disaster-scams"
+          ]
+        },
+        {
+          "lead": "If your data was taken, freeze your credit.",
+          "text": "It is free at all three bureaus.",
+          "cites": [
+            "ftc-credit-freeze"
+          ]
+        }
+      ]
+    }
+  ],
+  "governments": [
+    {
+      "lead": "They unplug.",
+      "text": "The city or company cuts its own network off, to shut the attacker out or to save the evidence. That is often why everything goes down at once.",
+      "cites": [
+        "suisun-kqed",
+        "minot",
+        "sea-archive"
+      ]
+    },
+    {
+      "lead": "They go to paper.",
+      "text": "Police reports, court filings, hospital charts and payments.",
+      "cites": [
+        "omaha-record",
+        "ummc"
+      ]
+    },
+    {
+      "lead": "They call for help.",
+      "text": "The FBI, the state and sometimes the National Guard. In December 2026 Maryland and Missouri declared emergencies, and Maryland and Virginia called in Guard computer specialists.",
+      "cites": [
+        "omaha-record",
+        "ap-ui"
+      ]
+    },
+    {
+      "lead": "They may not tell you.",
+      "text": "Minot's city manager chose not to at the time, and people there heard more than two weeks later. Illinois has no rule that a water system must report a hack to police or the public.",
+      "cites": [
+        "minot",
+        "nbc-water"
+      ]
+    },
+    {
+      "lead": "They may not know.",
+      "text": "Federal guidance says the cause can take days or months to pin down.",
+      "cites": [
+        "fema-cyber"
+      ]
+    }
+  ],
+  "ready": [
+    {
+      "lead": "Cash in small bills.",
+      "text": "Enough for several days of food and gas.",
+      "cites": [
+        "ready-financial"
+      ],
+      "actions": [
+        "MD-01"
+      ]
+    },
+    {
+      "lead": "A second way to pay.",
+      "text": "A card from another bank, kept apart from your wallet.",
+      "cites": [
+        "hilltop-0909"
+      ],
+      "actions": [
+        "MD-13"
+      ]
+    },
+    {
+      "lead": "The numbers, on paper.",
+      "text": "Family, doctor, pharmacy, bank, power company and the ten-digit police number.",
+      "actions": [
+        "CM-02",
+        "U2-88",
+        "MD-04"
+      ]
+    },
+    {
+      "lead": "Water.",
+      "text": "A gallon a person a day: three days first, then two weeks.",
+      "cites": [
+        "cdc-water-store"
+      ],
+      "actions": [
+        "U4-11",
+        "X4-08"
+      ]
+    },
+    {
+      "lead": "A radio that needs no outlet,",
+      "text": "with your stations written on it.",
+      "actions": [
+        "U2-40",
+        "CM-11"
+      ]
+    },
+    {
+      "lead": "A spare week of medicine, and the list.",
+      "text": "Names, doses and prescription numbers.",
+      "actions": [
+        "FN-12",
+        "FN-11"
+      ]
+    },
+    {
+      "lead": "Maps that work with no signal.",
+      "text": "Paper in the bag, and an offline map on the phone.",
+      "actions": [
+        "BG-21",
+        "CM-08"
+      ]
+    },
+    {
+      "lead": "A place to meet and a person to text",
+      "text": "who lives outside your area.",
+      "actions": [
+        "U2-89",
+        "U2-02"
+      ]
+    },
+    {
+      "lead": "A plan for days with no school.",
+      "text": "Who looks after the children, and who else may collect them.",
+      "cites": [
+        "spfld-boston"
+      ],
+      "actions": [
+        "FN-07"
+      ]
+    },
+    {
+      "lead": "A way to charge.",
+      "text": "One full power bank for each phone.",
+      "actions": [
+        "PL-02"
+      ]
+    }
+  ],
+  "dont": [
+    {
+      "lead": "Don't call 911 to ask what is happening.",
+      "text": "If you want to test it, book the test with your 911 center on its ordinary number.",
+      "cites": [
+        "911gov"
+      ]
+    },
+    {
+      "lead": "Don't wait for someone to say cyberattack.",
+      "text": "It may never be said, or not for weeks.",
+      "cites": [
+        "fema-cyber",
+        "minot"
+      ]
+    },
+    {
+      "lead": "Don't boil your way out of a do not drink notice.",
+      "text": "Boiling kills germs. It does not remove chemicals.",
+      "cites": [
+        "cdc-water-advisories"
+      ]
+    },
+    {
+      "lead": "Don't follow a link in a message about the outage.",
+      "text": "Type the address yourself, or call the number on your bill.",
+      "cites": [
+        "cisa-secure"
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "lead": "A different password for every account,",
+      "text": "kept in a password manager. When CodeRED was hit, passwords were among the things taken.",
+      "cites": [
+        "cisa-secure",
+        "codered-sw"
+      ]
+    },
+    {
+      "lead": "A second step at sign-in",
+      "text": "on your email, bank and phone account first.",
+      "cites": [
+        "cisa-secure"
+      ]
+    },
+    {
+      "lead": "Your children's credit, frozen too.",
+      "text": "It is free for a child under 16 and lasts until you lift it. A school break-in south of Seattle in 2024 exposed Social Security numbers.",
+      "cites": [
+        "ftc-credit-freeze",
+        "highline-govtech"
+      ]
+    },
+    {
+      "lead": "Updates on,",
+      "text": "for phones, computers and the router.",
+      "cites": [
+        "cisa-secure"
+      ]
+    },
+    {
+      "lead": "Slow down on messages that hurry you.",
+      "text": "",
+      "cites": [
+        "cisa-secure"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "date": "2026-12-20",
+      "when": "December 20, 2026",
+      "where": "Orlando Health, 28 hospitals",
+      "stopped": "Phones, the patient portal, some surgeries",
+      "kept": "Emergency rooms, on paper, with long waits",
+      "lasted": "Still going on December 23. The cause had not been given",
+      "cites": [
+        "orlando-md",
+        "orlando-hipaa"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "when": "December 17, 2026",
+      "where": "CSG, a national billing company",
+      "stopped": "Online bill payments for towns, utilities and landlords",
+      "kept": "The water, power and service being billed for",
+      "lasted": "Still coming back in stages on December 22",
+      "cites": [
+        "csg",
+        "dcwater"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "when": "December 13, 2026",
+      "where": "Omaha and Douglas County, Nebraska",
+      "stopped": "Phones, offices, court and tax computers",
+      "kept": "911, snow plows, garbage trucks",
+      "lasted": "Offices reopened December 21 with limited service",
+      "cites": [
+        "omaha-record",
+        "omaha-wowt",
+        "omaha-1011"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "when": "December 8, 2026",
+      "where": "CGI, which runs payment systems for several states",
+      "stopped": "State payments to workers and suppliers",
+      "kept": "Most paychecks; up to 7,500 in Illinois were expected a day late",
+      "lasted": "About three days in Illinois, a week or more in Colorado",
+      "cites": [
+        "cni-sams",
+        "cbs-core",
+        "stateline-14"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "when": "December 4, 2026",
+      "where": "State unemployment websites, at least 17 states",
+      "stopped": "Online claims, in at least seven states",
+      "kept": "Stopgap ways to file weekly claims, in Kansas and Maryland",
+      "lasted": "Kansas, Maryland and Texas were still affected on December 23",
+      "cites": [
+        "stateline-16",
+        "ap-ui",
+        "kr-ui"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "when": "November 26, 2026",
+      "where": "Cook County courts, Illinois",
+      "stopped": "E-filing and the court records portal",
+      "kept": "Hearings, on paper",
+      "lasted": "About three weeks",
+      "cites": [
+        "clerk-restored",
+        "wttw-courts"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "when": "November 17, 2026",
+      "where": "Police dispatch software, Vermont",
+      "stopped": "Dispatch and police records, shut down by the state over a threat",
+      "kept": "Dispatching, with paper and older systems",
+      "lasted": "About a month. A stand-in was running by December 18",
+      "cites": [
+        "vtdigger",
+        "vtdigger-1221"
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "when": "September 8 to 11, 2026",
+      "where": "Springfield schools, Massachusetts",
+      "stopped": "Classes, nurses' records, bus and meal systems",
+      "kept": "Badge entry to the buildings, and the lines to police and fire",
+      "lasted": "Four school days. The main internet was still out when classes began again",
+      "cites": [
+        "spfld-boston",
+        "spfld-wamc"
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "when": "September 8, 2026",
+      "where": "Hilltop Bank, Wyoming",
+      "stopped": "The app, the website, scheduled payments and, for a time, the branches",
+      "kept": "Debit cards and cash machines, up to $1,000 a day",
+      "lasted": "Two weeks",
+      "cites": [
+        "hilltop-csd",
+        "hilltop-0909"
+      ]
+    },
+    {
+      "date": "2026-08-07",
+      "when": "August 7, 2026",
+      "where": "Suisun City, California",
+      "stopped": "911 routing, dispatch, records, payments",
+      "kept": "911 calls, through the county's center",
+      "lasted": "All of City Hall was open again on September 22",
+      "cites": [
+        "suisun-kqed",
+        "suisun-govtech"
+      ]
+    },
+    {
+      "date": "2026-07-26",
+      "when": "From July 26, 2026",
+      "where": "More than 100 water systems in 12 states",
+      "stopped": "Remote control of pumps and valves; some pressure",
+      "kept": "Water, with some plants run by hand and some boil notices",
+      "lasted": "No overall figure. A Georgia county's boil notice was over by August 5",
+      "cites": [
+        "nbc-water",
+        "record-water",
+        "cisa-water"
+      ]
+    },
+    {
+      "date": "2026-07-01",
+      "when": "July 2026",
+      "where": "A small power plant, Britain",
+      "stopped": "The plant",
+      "kept": "Everyone's power",
+      "lasted": "Four days, by one newspaper's account",
+      "cites": [
+        "uk-bis",
+        "uk-hns"
+      ]
+    },
+    {
+      "date": "2026-03-14",
+      "when": "March 14, 2026",
+      "where": "Water plant, Minot, North Dakota",
+      "stopped": "The control computer",
+      "kept": "Water, safe and at pressure",
+      "lasted": "16 hours by hand",
+      "cites": [
+        "minot"
+      ]
+    },
+    {
+      "date": "2026-02-19",
+      "when": "February 19, 2026",
+      "where": "University of Mississippi Medical Center",
+      "stopped": "Clinics and electronic charts",
+      "kept": "Hospitals and emergency rooms",
+      "lasted": "Clinics ran normally again on March 2, 11 days later",
+      "cites": [
+        "ummc"
+      ]
+    },
+    {
+      "date": "2026-02-05",
+      "when": "February 5, 2026",
+      "where": "BridgePay, a payment company",
+      "stopped": "Card payments to cities and shops",
+      "kept": "Cash and checks",
+      "lasted": "More than two weeks",
+      "cites": [
+        "bridgepay-wglt",
+        "bridgepay-record"
+      ]
+    },
+    {
+      "date": "2025-12-29",
+      "when": "December 29, 2025",
+      "where": "More than 30 wind and solar farms, Poland",
+      "stopped": "Remote control of the sites",
+      "kept": "The sites' output, and everyone's power",
+      "lasted": "Some control equipment was damaged",
+      "cites": [
+        "cert-pl",
+        "pv-poland"
+      ]
+    },
+    {
+      "date": "2025-11-10",
+      "when": "November 2025",
+      "where": "CodeRED emergency alerts, a dozen or more states",
+      "stopped": "Towns' own text and phone warnings",
+      "kept": "National alerts on phones, radio and TV",
+      "lasted": "The old system never came back",
+      "cites": [
+        "codered-sw",
+        "codered-bc"
+      ]
+    },
+    {
+      "date": "2025-06-05",
+      "when": "June 5, 2025",
+      "where": "UNFI, a grocery supplier",
+      "stopped": "Orders and deliveries",
+      "kept": "Stores, with gaps on the shelves",
+      "lasted": "Three weeks",
+      "cites": [
+        "unfi-ij",
+        "unfi-strib",
+        "unfi-ir",
+        "unfi-gd"
+      ]
+    },
+    {
+      "date": "2024-08-24",
+      "when": "August 24, 2024",
+      "where": "Seattle-Tacoma airport",
+      "stopped": "Bag belts, screens, kiosks, Wi-Fi",
+      "kept": "Flights and security lines",
+      "lasted": "Up to 18 days",
+      "cites": [
+        "sea-archive",
+        "sea-lyttle"
+      ]
+    },
+    {
+      "date": "2024-05-08",
+      "when": "May 8, 2024",
+      "where": "Ascension hospitals, 11 states and Washington, DC",
+      "stopped": "Records, portal, some phones, test orders",
+      "kept": "Emergency rooms, some sending ambulances on",
+      "lasted": "About five weeks",
+      "cites": [
+        "ascension-hcd",
+        "ascension-mp"
+      ]
+    },
+    {
+      "date": "2024-02-21",
+      "when": "February 21, 2024",
+      "where": "Change Healthcare, a billing company",
+      "stopped": "Insurance claims at many pharmacies",
+      "kept": "Medicine, for those who could pay first",
+      "lasted": "About two weeks",
+      "cites": [
+        "change-uhg",
+        "change-axios"
+      ]
+    },
+    {
+      "date": "2021-05-07",
+      "when": "May 7, 2021",
+      "where": "Colonial Pipeline, East Coast",
+      "stopped": "About 45 percent of the East Coast's fuel",
+      "kept": "Some gas stations: about 3 in 10 in North Carolina",
+      "lasted": "Eight days, and longer for the fuel to reach every market",
+      "cites": [
+        "eia-restart",
+        "colonial-wfae"
+      ]
+    },
+    {
+      "date": "2015-12-23",
+      "when": "December 23, 2015",
+      "where": "Three power companies, Ukraine",
+      "stopped": "Power to about 225,000 customers",
+      "kept": "Crews working breakers by hand",
+      "lasted": "About six hours",
+      "cites": [
+        "ukraine"
+      ]
+    }
+  ],
+  "unknown": [
+    {
+      "text": "How a given town's 911 desk, pumps or hospital would run without computers. Most places do not publish it. On each place page we say what we looked for and did not find."
+    },
+    {
+      "text": "What a planned attack on power, water, phones and banks together would look like here. The closest we found is December 2026, and it hit offices, websites, payments and hospitals, not pipes or wires. Every plan for more than that, this page included, is a guess built from smaller cases."
+    }
+  ],
+  "sources": [
+    {
+      "id": "kr-ui",
+      "publisher": "Kansas Reflector",
+      "title": "Some Kansans go without unemployment payments ahead of holidays as state recovers from data breach",
+      "date": "2026-12-23",
+      "url": "https://kansasreflector.com/2026/12/23/some-kansans-go-without-unemployment-payments-ahead-of-holidays-as-state-recovers-from-data-breach/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "orlando-md",
+      "publisher": "Medical Daily",
+      "title": "Orlando Health cyber event disrupts phones, MyChart and surgeries",
+      "date": "2026-12-23",
+      "url": "https://www.medicaldaily.com/orlando-health-cyber-event-delays-surgeries-appointments-482729",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "orlando-hipaa",
+      "publisher": "The HIPAA Journal",
+      "title": "Orlando Health discloses cyber incident affecting Florida and Alabama hospitals",
+      "date": "2026-12-23",
+      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cua",
+      "publisher": "DysruptionHub",
+      "title": "CU*Answers cybersecurity incident disrupts credit union banking",
+      "date": "2026-12-23",
+      "url": "https://dysruptionhub.com/cu-answers-credit-union-cyberattack/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "omaha-1011",
+      "publisher": "10/11 NOW (WOWT)",
+      "title": "Cyberattack on Omaha, Douglas County was ransomware, officials say",
+      "date": "2026-12-22",
+      "url": "https://www.1011now.com/2026/12/22/cyberattack-omaha-douglas-county-was-ransomware-attack-officials-say/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "csg",
+      "publisher": "CSG",
+      "title": "CSG service update",
+      "date": "2026-12-22",
+      "url": "https://www.csgi.com/csg-service-update",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "omaha-wowt",
+      "publisher": "WOWT",
+      "title": "Douglas County Treasurer offices offer limited services amid cyberattack recovery",
+      "date": "2026-12-21",
+      "url": "https://www.wowt.com/2026/12/21/douglas-county-treasurer-offices-offer-limited-services-amid-cyberattack-recovery/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dcwater",
+      "publisher": "DC Water, via PoPville",
+      "title": "DC Water update on nationwide billing services disruption",
+      "date": "2026-12-21",
+      "url": "https://www.popville.com/2026/12/dc-water-update-on-nationwide-billing-services-disruption/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pv-poland",
+      "publisher": "pv magazine",
+      "title": "Poland names Russian FSB unit behind attacks on 30 solar and wind farms",
+      "date": "2026-12-21",
+      "url": "https://www.pv-magazine.com/2026/12/21/poland-names-russian-fsb-unit-behind-attacks-on-30-solar-and-wind-farms/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vtdigger-1221",
+      "publisher": "VTDigger",
+      "title": "State deploys temporary public safety software as security threat-related outage persists",
+      "date": "2026-12-21",
+      "url": "https://vtdigger.org/2026/12/21/state-deploys-temporary-public-safety-software-as-security-threat-related-outage-persists/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "ap-ui",
+      "publisher": "Associated Press, in the Hays Post",
+      "title": "Portals still down 2 weeks after unemployment insurance systems hit",
+      "date": "2026-12-19",
+      "url": "https://hayspost.com/posts/7525f8b9-f21a-4c15-81d8-bd34cdff9aec",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "becker-vimo",
+      "publisher": "Becker's Payer Issues",
+      "title": "Illinois, Nevada hit with data breach during multistate ACA exchange outage",
+      "date": "2026-12-18",
+      "url": "https://www.beckerspayer.com/payer/aca/illinois-hit-with-data-breach-during-multistate-aca-exchange-outage/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "shaw-audit",
+      "publisher": "Illinois Answers and Capitol News Illinois, in Shaw Local",
+      "title": "A cybersecurity incident took down the comptroller's payment system. State agencies may still be at risk",
+      "date": "2026-12-18",
+      "url": "https://www.shawlocal.com/news/2026/12/18/a-cybersecurity-incident-took-down-the-comptrollers-payment-system-state-agencies-may-still-be-at-risk/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cbs-core",
+      "publisher": "CBS Colorado",
+      "title": "Colorado financial system CORE back online after security issue",
+      "date": "2026-12-18",
+      "url": "https://www.cbsnews.com/colorado/news/colorado-financial-system-core-back-online-after-security-issue/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "clerk-restored",
+      "publisher": "Clerk of the Circuit Court of Cook County",
+      "title": "E-filing and CCC Portal restored",
+      "date": "2026-12-18",
+      "url": "https://www.cookcountyclerkofcourt.org/news/e-filing-and-ccc-portal-restored-office-clerk-circuit-court-cook-county",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ne-iis",
+      "publisher": "Nebraska Examiner",
+      "title": "Omaha cyberattack linked to others targeting state and local governments",
+      "date": "2026-12-17",
+      "url": "https://nebraskaexaminer.com/2026/12/17/omaha-cyberattack-linked-to-others-targeting-state-and-local-governments/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "omaha-record",
+      "publisher": "The Record",
+      "title": "Omaha and county offices closed after cyberattack",
+      "date": "2026-12-16",
+      "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "stateline-16",
+      "publisher": "Stateline",
+      "title": "Beset by cyberattacks, 'outgunned' states brace for an AI crisis",
+      "date": "2026-12-16",
+      "url": "https://stateline.org/2026/12/16/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "uk-bis",
+      "publisher": "BankInfoSecurity",
+      "title": "Britain accuses Russia of cyberattack on energy sector",
+      "date": "2026-12-14",
+      "url": "https://www.bankinfosecurity.com/britain-accuses-russia-cyberattack-on-energy-sector-a-33698",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "stateline-14",
+      "publisher": "Stateline",
+      "title": "Cyberattacks hit more states, disrupting key services",
+      "date": "2026-12-14",
+      "url": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "jennings-wlky",
+      "publisher": "WLKY",
+      "title": "Jennings County schools' technology hacked, prompting 2-day closure",
+      "date": "2026-12-11",
+      "url": "https://www.wlky.com/article/jennings-county-indiana-schools-hack-closure/74677424",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "jennings-whas",
+      "publisher": "WHAS11, on Yahoo News",
+      "title": "Why schools in Jennings County were closed for 2 days this week",
+      "date": "2026-12-11",
+      "url": "https://www.yahoo.com/news/articles/why-schools-jennings-county-were-172508647.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cni-sams",
+      "publisher": "Capitol News Illinois",
+      "title": "Illinois payment system restored after cyber threat on 3rd party software",
+      "date": "2026-12-11",
+      "url": "https://capitolnewsillinois.com/news/illinois-payment-system-restored-after-cyber-threat-on-3rd-party-software/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "vtdigger",
+      "publisher": "VTDigger",
+      "title": "Emergency responders turn to pen and paper during cyberthreat-related outage of key software",
+      "date": "2026-12-04",
+      "url": "https://vtdigger.org/2026/12/04/emergency-responders-turn-to-pen-and-paper-during-cyberthreat-related-outage-of-key-software/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "wttw-courts",
+      "publisher": "WTTW",
+      "title": "Cyberattack impacting Cook County court system was 'ransomware issue,' clerk says",
+      "date": "2026-12-01",
+      "url": "https://news.wttw.com/node/55523",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "jerome-kmvt",
+      "publisher": "KMVT",
+      "title": "Jerome School District reopens after cyberattack closed schools for two days",
+      "date": "2026-10-30",
+      "url": "https://www.kmvt.com/2026/10/30/jerome-school-district-reopens-after-cyberattack-closed-schools-two-days/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hilltop-csd",
+      "publisher": "Cowboy State Daily",
+      "title": "Hilltop Bank customers report unexpected charges after cyber breach",
+      "date": "2026-09-30",
+      "url": "https://cowboystatedaily.com/2026/09/30/hilltop-bank-customers-report-unexpected-charges-after-cyber-breach/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "suisun-govtech",
+      "publisher": "Government Technology",
+      "title": "Suisun City, Calif., resumes public access after cyber attack",
+      "date": "2026-09-23",
+      "url": "https://www.govtech.com/security/suisun-city-calif-resumes-public-access-after-cyber-attack",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "spfld-boston",
+      "publisher": "Boston.com",
+      "title": "Springfield schools reopen after cyber attack disrupted start of year",
+      "date": "2026-09-15",
+      "url": "https://boston.com/news/local-news/2026/09/15/springfield-schools-reopen-after-cyber-attack-disrupted-start-of-year",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "spfld-wamc",
+      "publisher": "WAMC",
+      "title": "With backups in place, Springfield Public Schools resume class after cyber breach",
+      "date": "2026-09-14",
+      "url": "https://www.wamc.org/news/2026-09-14/with-backups-in-place-springfield-public-schools-resume-class-after-cyber-breach",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hilltop-0909",
+      "publisher": "Cowboy State Daily",
+      "title": "Customers shocked as 'cybersecurity incident' shuts down Hilltop Bank across Wyoming",
+      "date": "2026-09-09",
+      "url": "https://cowboystatedaily.com/2026/09/09/hilltop-bank-suffers-cybersecurity-incident-unplugs-from-internet/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nbc-water",
+      "publisher": "NBC Chicago",
+      "title": "Government admits water system cyberattacks were worse than first reported",
+      "date": "2026-08-26",
+      "url": "https://www.nbcchicago.com/investigations/government-admits-water-system-cyberattacks-were-worse-than-first-reported/3980961/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "uk-hns",
+      "publisher": "Help Net Security",
+      "title": "Suspected Iran-linked attack knocked UK power plant offline for days",
+      "date": "2026-08-24",
+      "url": "https://www.helpnetsecurity.com/2026/08/24/uk-power-plant-cyberattack/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "suisun-kqed",
+      "publisher": "KQED",
+      "title": "Suisun City declares state of emergency after cyberattack",
+      "date": "2026-08-10",
+      "url": "https://www.kqed.org/news/12094482/suisun-city-declares-state-of-emergency-after-cyberattack",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "record-water",
+      "publisher": "The Record",
+      "title": "Cyberattacks on US water treatment",
+      "date": "2026-08-05",
+      "url": "https://therecord.media/iran-cyberattacks-water-treatment",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cisa-water",
+      "publisher": "Cybersecurity and Infrastructure Security Agency",
+      "title": "Bulletin on attacks against water systems",
+      "date": "2026-07-30",
+      "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/422e63c",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "eths-fox",
+      "publisher": "FOX 32 Chicago",
+      "title": "Evanston Township High School to reopen Wednesday after ransomware attack",
+      "date": "2026-06-08",
+      "url": "https://www.fox32chicago.com/news/evanston-township-high-school-to-reopen-wednesday-after-ransomware-attack",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "appa",
+      "publisher": "American Public Power Association",
+      "title": "Grid security issue brief",
+      "date": "2026-06",
+      "url": "https://www.publicpower.org/system/files/documents/PMC_Grid%20Security%20Issue%20Brief_June%202026.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "dragos",
+      "publisher": "Dragos",
+      "title": "Electric grid cybersecurity: 2026 threat insights",
+      "date": "2026-04-07",
+      "url": "https://dragos.com/blog/electric-grid-cybersecurity-threats",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "minot",
+      "publisher": "KFYR",
+      "title": "Minot city manager addresses ransomware attack on water treatment plant",
+      "date": "2026-04-02",
+      "url": "https://www.kfyrtv.com/2026/04/02/minot-city-manager-addresses-ransomware-attack-water-treatment-plant/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ummc",
+      "publisher": "University of Mississippi Medical Center",
+      "title": "Cyberattack update",
+      "date": "2026-03-02",
+      "url": "https://umc.edu/news/News_Articles/2026/03/Cyberattack.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bridgepay-wglt",
+      "publisher": "WGLT",
+      "title": "Ransomware cyberattack hits City of Bloomington payment vendor",
+      "date": "2026-02-24",
+      "url": "https://www.wglt.org/local-news/2026-02-24/ransomware-cyberattack-hits-city-of-bloomington-payment-vendor",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bridgepay-record",
+      "publisher": "The Record",
+      "title": "Payment tech provider for Texas, Florida governments hit by ransomware attack",
+      "date": "2026-02-09",
+      "url": "https://therecord.media/payment-tech-provider-texas-florida-govs-ransomware-attack",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cert-pl",
+      "publisher": "CERT Polska",
+      "title": "Energy sector incident report, 29 December 2025",
+      "date": "2026-01-30",
+      "url": "https://cert.pl/en/posts/2026/01/incident-report-energy-sector-2025/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sea-ai",
+      "publisher": "Airport Improvement",
+      "title": "Cyberattack setbacks lead to process refinements at Seattle-Tacoma",
+      "date": "2026-01-23",
+      "url": "https://airportimprovement.com/article/cyberattack-setbacks-lead-to-process-refinements-renewed-precautions-at-seattle-tacoma-intl/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "codered-sw",
+      "publisher": "SecurityWeek",
+      "title": "Ransomware attack disrupts local emergency alert system across US",
+      "date": "2025-11-26",
+      "url": "https://www.securityweek.com/ransomware-attack-disrupts-local-emergency-alert-system-across-us/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "codered-bc",
+      "publisher": "BleepingComputer",
+      "title": "OnSolve CodeRED cyberattack disrupts emergency alert systems nationwide",
+      "date": "2025-11-25",
+      "url": "https://www.bleepingcomputer.com/news/security/onsolve-codered-cyberattack-disrupts-emergency-alert-systems-nationwide/amp/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "unfi-gd",
+      "publisher": "Grocery Dive",
+      "title": "UNFI says cyberattack 'contained'",
+      "date": "2025-06-27",
+      "url": "https://www.grocerydive.com/news/unfi-cyberattack-contained-grocery-distribution-supply-chain/751866/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "unfi-ir",
+      "publisher": "United Natural Foods",
+      "title": "UNFI systems update",
+      "date": "2025-06-26",
+      "url": "https://ir.unfi.com/news/press-release-details/2025/statement/default.aspx",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "unfi-strib",
+      "publisher": "Minnesota Star Tribune",
+      "title": "Cyberattack on grocery wholesaler empties shelves at some Twin Cities stores",
+      "date": "2025-06-12",
+      "url": "https://www.startribune.com/unfi-cyberattack-hack-cub-lunds-byerlys-whole-foods-kowalski-seward-coop-stock-empty-shelves-grocery/601371254",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "unfi-ij",
+      "publisher": "Insurance Journal, from Bloomberg",
+      "title": "Whole Foods supplier hack leaves empty shelves, stalls forklifts",
+      "date": "2025-06-11",
+      "url": "https://www.insurancejournal.com/news/national/2025/06/11/827183.htm",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "highline-govtech",
+      "publisher": "The Seattle Times, in Government Technology",
+      "title": "2024 ransomware attack compromised data from Highline schools, Wash.",
+      "date": "2025-04-03",
+      "url": "https://www.govtech.com/education/k-12/2024-ransomware-attack-compromised-data-from-highline-schools-wash",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sea-lyttle",
+      "publisher": "US Senate Commerce Committee",
+      "title": "Testimony of Lance Lyttle, Port of Seattle",
+      "date": "2024-09-18",
+      "url": "https://www.commerce.senate.gov/services/files/A254A80D-EB70-4F21-BAD4-5ACF13CA6088",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ascension-hcd",
+      "publisher": "Healthcare Dive",
+      "title": "By the numbers: the impact of the Ascension cyberattack",
+      "date": "2024-06-17",
+      "url": "https://www.healthcaredive.com/news/ascension-cyberattack-impact-ehr-pharmacy-ambulance-diversion/719139/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ascension-mp",
+      "publisher": "Michigan Public",
+      "title": "What the Ascension cyberattack means for Michigan",
+      "date": "2024-05-09",
+      "url": "https://www.michiganpublic.org/health/2024-05-09/its-causing-chaos-what-ascension-cyberattack-means-for-michigan",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "verify-911",
+      "publisher": "VERIFY, via WTSP",
+      "title": "How to contact 911 during an outage",
+      "date": "2024-04",
+      "url": "https://wtsp.com/article/news/verify/national-verify/how-to-contact-911-emergency-services-during-an-outage-fact-check/536-c1d4c819-d00f-4c88-b885-433bf0ff0ba7",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "change-uhg",
+      "publisher": "UnitedHealth Group",
+      "title": "UnitedHealth Group update on Change Healthcare cyberattack",
+      "date": "2024-03-07",
+      "url": "https://www.unitedhealthgroup.com/newsroom/2024/2024-03-07-uhg-update-change-healthcare-cyberattack.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "change-axios",
+      "publisher": "Axios",
+      "title": "Ransomware attack wreaks havoc on prescription payments",
+      "date": "2024-03-01",
+      "url": "https://www.axios.com/2024/03/01/prescription-outage-ransomware-unitedhealth",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fema-cyber",
+      "publisher": "FEMA and CISA",
+      "title": "Planning Considerations for Cyber Incidents",
+      "date": "2023-11",
+      "url": "https://cisa.gov/sites/default/files/2024-01/2023_fema_planning-considerations-cyber-incidents.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "911gov",
+      "publisher": "911.gov",
+      "title": "Frequently asked questions",
+      "date": "2023-03-08",
+      "url": "https://www.911.gov/calling-911/frequently-asked-questions",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ukraine",
+      "publisher": "Idaho National Laboratory, for the Department of Energy",
+      "title": "Precursor analysis report: Ukraine energy sector cyber attack 2015",
+      "date": "2022-06-30",
+      "url": "https://cyote.inl.gov/content/uploads/24/2025/12/CyOTE-Case-Study_Ukraine-2015.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nola-911",
+      "publisher": "City of New Orleans",
+      "title": "911 service outage",
+      "date": "2021-08-30",
+      "url": "https://ready.nola.gov/incident/hurricane-ida/911-service-outage/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "eia-restart",
+      "publisher": "US Energy Information Administration",
+      "title": "Average U.S. retail gasoline price exceeds $3.00 for the first time since late 2014",
+      "date": "2021-05-18",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=47996",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "colonial-wfae",
+      "publisher": "WFAE",
+      "title": "Colonial Pipeline restarts: there's no need to panic-buy gas",
+      "date": "2021-05-12",
+      "url": "https://www.wfae.org/nation-world/2021-05-12/colonial-pipeline-restarts-theres-no-need-to-panic-buy-gas-and-never-was",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sea-archive",
+      "publisher": "Port of Seattle",
+      "title": "Port cyberattack archive",
+      "date": "",
+      "url": "https://www.portseattle.org/news/port-cyberattack-archive",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fema-eas",
+      "publisher": "FEMA",
+      "title": "Broadcasters and wireless providers",
+      "date": "",
+      "url": "https://www.fema.gov/emergency-managers/practitioners/integrated-public-alert-warning-system/broadcasters-wireless",
+      "checked": "2026-12-23"
+    }
+  ]
+}

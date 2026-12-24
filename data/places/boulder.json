@@ -1,0 +1,1053 @@
+{
+  "id": "boulder",
+  "name": "Boulder",
+  "region": "Boulder County, Colorado",
+  "checked": "2026-12-23",
+  "summary": "One bad software update in 2024 showed what fails here and what does not. The bigger danger is wind: it brings the fires, and the power cuts meant to stop them.",
+  "lead": "Boulder had its dress rehearsal on July 19, 2024. A faulty software update, not an attack, took down many city computers. 911 and the water plants kept working; bills and permits did not. The wind is the larger danger here, because it brings both the fires and the power cuts meant to stop them.",
+  "first": [
+    {
+      "lead": "Sign up for BOCO Alert at BOCOAlert.org.",
+      "text": "It is not automatic: only people who sign up get the full set of local alerts.",
+      "cites": [
+        "odm-alerts"
+      ],
+      "actions": [
+        "U2-09"
+      ]
+    },
+    {
+      "lead": "Learn the two-tone siren.",
+      "text": "Since August 2026 a high-low siren from a police or sheriff car means leave now. It works with no phone, power or internet.",
+      "cites": [
+        "hilo-city"
+      ]
+    },
+    {
+      "lead": "Look up your evacuation zone.",
+      "text": "Then find two or more ways out of your neighborhood. No routes are picked for you.",
+      "cites": [
+        "zonehaven",
+        "brl-evac"
+      ],
+      "actions": [
+        "BG-21"
+      ]
+    },
+    {
+      "lead": "Write the ten-digit police number on paper.",
+      "text": "City of Boulder police and fire dispatch is 303-441-3333. The sheriff is 303-441-4444.",
+      "cites": [
+        "city-dispatch",
+        "sheriff"
+      ],
+      "actions": [
+        "CM-02"
+      ]
+    },
+    {
+      "lead": "Set up for three days with no power in winter.",
+      "text": "That means your own light, warmth and water. In December 2025 some homes were off and on for about four days.",
+      "cites": [
+        "odm-psps",
+        "cpr-power"
+      ],
+      "actions": [
+        "PL-02",
+        "U4-11"
+      ]
+    },
+    {
+      "lead": "On a windy day, put the go bag by the door and fill the tank.",
+      "text": "On December 30, 2021 the wind carried a fire through more than a thousand homes in a day.",
+      "cites": [
+        "kunc-marshall",
+        "cbs-marshall"
+      ],
+      "actions": [
+        "BG-14",
+        "BG-22"
+      ]
+    }
+  ],
+  "cyber": {
+    "happened": [
+      {
+        "date": "2026-12-18",
+        "when": "December 8 to 18, 2026",
+        "lead": "The state's payment system",
+        "text": "Colorado's CORE payment system was shut down after its contractor, CGI, noticed suspicious activity on December 8. It was back by December 18. The state said no payments to towns or suppliers were missed. Suppliers' data may have been exposed.",
+        "cites": [
+          "cbs-core",
+          "stateline-14"
+        ]
+      },
+      {
+        "date": "2026-08-31",
+        "when": "Late August 2026",
+        "lead": "Two very small water systems in Colorado",
+        "text": "The governor said foreign actors were involved. Settings were changed, alarms and remote access were switched off and pump cycles were altered. The state did not say which systems, only that they are private and serve fewer than 200 people, and said it did not believe the water was affected.",
+        "cites": [
+          "krdo-water"
+        ]
+      },
+      {
+        "date": "2026-05-07",
+        "when": "May 4 and 7, 2026",
+        "lead": "University of Colorado classes",
+        "text": "A national attack took down Canvas, the class website, on all four campuses in the week of final exams. It was back by May 8.",
+        "cites": [
+          "cpr-canvas"
+        ]
+      },
+      {
+        "date": "2024-07-19",
+        "when": "July 19, 2024",
+        "lead": "City computers: an accident, not an attack",
+        "text": "A bad CrowdStrike update hit computers worldwide. Boulder lost utility billing and online permits, its wildland fire office was affected, and staff reset machines by hand. 911, dispatch and water treatment kept working. Billing and permits were back by 1:20 that afternoon.",
+        "cites": [
+          "city-crowdstrike",
+          "brl-crowdstrike"
+        ]
+      },
+      {
+        "date": "2020-07-27",
+        "when": "July 27, 2020",
+        "lead": "City of Lafayette, next door",
+        "text": "Ransomware took down city email, phones and online payments. The city told the public on August 4, and paid $45,000 to get its files back.",
+        "cites": [
+          "sun-lafayette"
+        ]
+      },
+      {
+        "date": "2018-02-21",
+        "when": "February 21, 2018",
+        "lead": "Colorado Department of Transportation",
+        "text": "Ransomware hit about 2,000 computers. The National Guard came to help, and nearly 80 percent of its functions were back after a month. Traffic operations sat behind a separate firewall and kept running.",
+        "cites": [
+          "cdot-aar"
+        ]
+      }
+    ],
+    "services": [
+      {
+        "id": "911",
+        "name": "911",
+        "expect": "slows",
+        "line": "Kept working in July 2024. In the mountains, a power cut can end it",
+        "runs": "Four 911 centers cover Boulder County. The City of Boulder and the sheriff each run one, and all four use dispatch software from the same company.",
+        "attack": "Dispatchers would fall back to paper and radio, as other centers have. If the shared software failed, all four centers could have the same problem on the same day.",
+        "backup": "All four centers take texts to 911, and a text can get through where a call will not. You still need a cell signal, and Gold Hill has almost none. West of town the phone company's backup batteries are old: in Gold Hill they last seconds once the power is off, and Jamestown and Allenspark report the same kind of trouble. In a power cut those towns can lose 911 entirely. In December 2025 some mountain residents went days without power or reliable phones.",
+        "you": "Call. If that fails, text 911 with your exact address first, since it is not sent for you. Then try 303-441-3333 in the city or 303-441-4444 for the sheriff. In the mountains, know which neighbor has a generator or a satellite phone.",
+        "cites": [
+          "sheriff",
+          "county-text911",
+          "sun-911",
+          "city-dispatch",
+          "brl-psps"
+        ]
+      },
+      {
+        "id": "water",
+        "name": "Water",
+        "expect": "runs",
+        "line": "Two plants, two sources. Neither was affected in July 2024",
+        "runs": "The city. The Betasso plant treats mountain water, about two-thirds of the supply. The Boulder Reservoir plant treats the rest.",
+        "attack": "An attacker inside the controls could change settings or stop pumps, as happened at two tiny Colorado systems in August 2026.",
+        "backup": "Two plants with two sources, so trouble at one need not stop both. The city has not said in public how long it can run by hand.",
+        "you": "Store water. If a boil notice comes, boil for three minutes here, not one: water boils cooler at this height. If you are on a private well, your pump stops when the power does.",
+        "cites": [
+          "city-water",
+          "city-supply",
+          "brl-crowdstrike",
+          "krdo-water",
+          "odm-psps",
+          "epa-disinfect"
+        ]
+      },
+      {
+        "id": "power",
+        "name": "Power",
+        "expect": "runs",
+        "line": "Xcel turns it off on purpose in high wind. Plan for that",
+        "runs": "Xcel Energy.",
+        "attack": "We found no US power cut caused by a cyberattack. Here the planned shutoffs are the test. Xcel cut power on December 17 and 19, 2025, and again on December 21, 2026, when about 11,800 customers were in the plan and power was back by 5:29 p.m.",
+        "backup": "Crews must inspect every line before it is switched back on, so it can take hours or days after the wind stops.",
+        "you": "Plan for one to three days. A closed refrigerator keeps food safe for four hours and a full freezer for 48.",
+        "cites": [
+          "brl-psps",
+          "city-psps",
+          "odm-psps"
+        ]
+      },
+      {
+        "id": "hospitals",
+        "name": "Hospitals and clinics",
+        "expect": "slows",
+        "line": "One bad update reached two hospitals here in July 2024",
+        "runs": "Boulder Community Health runs Foothills Hospital. Other groups run the hospitals in Lafayette, Louisville and Longmont. Small practices rent their software, so they go down with the company that makes it.",
+        "attack": "Records and phones go down and visits are canceled. In July 2024 one bad update reached Foothills and Avista on the same morning, and Foothills said it was still functioning; Good Samaritan was not touched. AdvancedMD, software that more than 65,000 practitioners use, went down on December 17, 2026, and a surgeon's office in Colorado Springs could not see its own schedule.",
+        "you": "Go to the emergency room if you need it. Carry your medicine list. Call before a routine visit.",
+        "cites": [
+          "brl-crowdstrike",
+          "gazette-advancedmd",
+          "bch"
+        ]
+      },
+      {
+        "id": "alerts",
+        "name": "Phones and alerts",
+        "expect": "slows",
+        "line": "If phones fail there are sirens, radio and police cars",
+        "runs": "The Boulder Office of Disaster Management sends BOCO Alerts for the city and the county.",
+        "attack": "The alert company can be the one that is hit, as CodeRED was in November 2025. Towers also lose power: the county warns of patchy cell and internet service in a long outage.",
+        "backup": "Outdoor sirens that speak after the tone, the high-low siren on police cars, KOA 850 AM and weather radio.",
+        "you": "Keep a battery radio. If you smell smoke and the wind is up, do not wait for a message.",
+        "cites": [
+          "codered-sw",
+          "odm-psps",
+          "odm-sirens",
+          "hilo-city",
+          "brl-evac"
+        ]
+      },
+      {
+        "id": "money",
+        "name": "Cards, banks and pay",
+        "expect": "slows",
+        "line": "The county warns that cards and ATMs may stop in an outage",
+        "attack": "A payment company fails, or the power does. Either way the card machine is dead.",
+        "you": "Keep small bills at home.",
+        "cites": [
+          "odm-psps",
+          "ready-financial"
+        ]
+      },
+      {
+        "id": "travel",
+        "name": "Roads",
+        "expect": "runs",
+        "line": "The state's traffic operations kept running through the 2018 attack",
+        "attack": "Office systems go down before road systems do. A power cut is what darkens the traffic lights.",
+        "you": "Treat a dark signal as a four-way stop. Keep a paper map in the car.",
+        "cites": [
+          "cdot-aar",
+          "odm-psps"
+        ]
+      },
+      {
+        "id": "offices",
+        "name": "City and county offices",
+        "expect": "stops",
+        "line": "Bills, permits and email go first",
+        "attack": "In Lafayette in 2020 it was email, phones, online payments and reservations, for a week or more.",
+        "you": "Pay by mail or in person, keep the receipt, and do not trust an email about a changed payment method.",
+        "cites": [
+          "sun-lafayette",
+          "city-crowdstrike"
+        ]
+      },
+      {
+        "id": "schools",
+        "name": "Schools",
+        "expect": "stops",
+        "line": "We found no closing here. Two to four days is usual elsewhere",
+        "runs": "Boulder Valley School District, with 56 schools in 11 communities.",
+        "attack": "The Morgan County district, northeast of Denver, canceled classes on December 9, 2022 after what it called a cybersecurity incident. Springfield, Massachusetts closed for four school days in September 2026. One of the main reasons was that nurses could not see which children had allergies or needed medicine.",
+        "backup": "Springfield opened again on printed lessons, with its main internet still out.",
+        "you": "Work out who looks after the children if school is shut for days, and put two adults besides you on the pick-up list. Give the school their medicines and allergies on paper.",
+        "cites": [
+          "bvsd",
+          "re3",
+          "spfld-boston",
+          "spfld-wamc"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "name": "The first hour",
+        "lines": [
+          {
+            "lead": "Check for fire first.",
+            "text": "If there is smoke and wind, leave. Sort out the computers later.",
+            "cites": [
+              "brl-evac",
+              "kunc-marshall"
+            ]
+          },
+          {
+            "lead": "Radio on:",
+            "text": "KOA 850 AM. Weather radio code 008013 covers the whole county.",
+            "cites": [
+              "odm-sirens",
+              "odm-radio"
+            ],
+            "actions": [
+              "U2-40"
+            ]
+          },
+          {
+            "lead": "Text BOCOinfo to 888777",
+            "text": "for updates from the city and county.",
+            "cites": [
+              "city-guide"
+            ]
+          },
+          {
+            "lead": "Fill containers from the tap,",
+            "text": "at once if you are on a well and still have power.",
+            "cites": [
+              "odm-psps"
+            ],
+            "actions": [
+              "U4-14"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The first day",
+        "lines": [
+          {
+            "lead": "Check on anyone who uses oxygen or powered medical equipment.",
+            "text": "In December 2025 nursing homes ran low on oxygen.",
+            "cites": [
+              "cpr-power"
+            ],
+            "actions": [
+              "U2-106",
+              "NB-01"
+            ]
+          },
+          {
+            "lead": "Use cash.",
+            "text": "",
+            "actions": [
+              "MD-01"
+            ]
+          },
+          {
+            "lead": "Call before you drive",
+            "text": "to a clinic, a court or a county office. In the December 2025 shutoffs hospitals canceled visits and courts canceled hearings.",
+            "cites": [
+              "cpr-power"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The first week",
+        "lines": [
+          {
+            "lead": "Expect the power to come back in pieces.",
+            "text": "Your line decides, not your block. A neighbor may have lights before you do.",
+            "cites": [
+              "city-psps"
+            ]
+          },
+          {
+            "lead": "Boil for three minutes",
+            "text": "if a water notice says boil.",
+            "cites": [
+              "epa-disinfect"
+            ],
+            "actions": [
+              "U4-01"
+            ]
+          },
+          {
+            "lead": "Mail your payments",
+            "text": "and keep the proof."
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "lead": "Local first.",
+        "text": "Colorado is a local control state: the city and county run the response, through the Boulder Office of Disaster Management, and the state helps when they are overwhelmed.",
+        "cites": [
+          "co-seop"
+        ]
+      },
+      {
+        "lead": "The state has a cyber plan.",
+        "text": "Colorado's emergency plan of May 2023 has separate annexes for a cyber incident and for cybersecurity. A state unit helps towns respond and checks their systems for free.",
+        "cites": [
+          "co-seop",
+          "co-ciac"
+        ]
+      },
+      {
+        "lead": "The county's and city's 2025 progress reports",
+        "text": "on their hazard plans do not mention cyberattack at all.",
+        "cites": [
+          "odm-hmp-county",
+          "odm-hmp-city"
+        ]
+      }
+    ],
+    "unknown": [
+      {
+        "text": "What the four 911 centers would do if their shared software failed."
+      },
+      {
+        "text": "How long each water plant can run without its computers."
+      },
+      {
+        "text": "Any local exercise for a cyberattack. We found none described in public."
+      }
+    ]
+  },
+  "risks": [
+    {
+      "id": "fire",
+      "name": "Wildfire and wind",
+      "text": "On December 30, 2021 the Marshall Fire destroyed 1,084 homes in a day. More than 37,000 people got out, two died, and many never got an alert: the fire moved faster than some of the orders could be written.",
+      "do": [
+        {
+          "text": "Officials say you may have minutes, not hours. Do not wait for an alert to leave.",
+          "cites": [
+            "brl-evac"
+          ]
+        },
+        {
+          "text": "If you live west of town, keep your fire district's evacuation map in the car. In the mountains the usual road may not be the one to take.",
+          "cites": [
+            "bmfpd"
+          ]
+        }
+      ],
+      "actions": [
+        "BG-14",
+        "BG-21",
+        "AR-01"
+      ],
+      "cites": [
+        "cbs-marshall",
+        "kunc-marshall"
+      ]
+    },
+    {
+      "id": "flood",
+      "name": "Flash flood",
+      "text": "The city calls itself the community with the highest flash flood risk in Colorado. There may be only minutes to react.",
+      "do": [
+        {
+          "text": "Climb. Leave the car, stay out of underpasses and do not cross moving water.",
+          "cites": [
+            "city-flood"
+          ]
+        },
+        {
+          "text": "Look up your address on the city's flood map.",
+          "cites": [
+            "city-floodguide"
+          ]
+        }
+      ],
+      "cites": [
+        "city-flood",
+        "city-floodguide"
+      ]
+    },
+    {
+      "id": "outage",
+      "name": "Wind and planned power cuts",
+      "text": "Gusts reached 109 miles an hour above the city on December 17, 2025. The county says a shutoff can last 24 to 72 hours, and possibly longer.",
+      "do": [
+        {
+          "text": "Know how to open the garage door by hand, and charge everything when a wind warning is posted.",
+          "cites": [
+            "odm-psps"
+          ]
+        }
+      ],
+      "actions": [
+        "HR-21",
+        "PL-13",
+        "PL-02"
+      ],
+      "cites": [
+        "gazette-wind",
+        "odm-psps"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "alerts",
+      "name": "Alerts and radio",
+      "lines": [
+        {
+          "lead": "BOCO Alert.",
+          "text": "Sign up at BOCOAlert.org. It covers the City of Boulder and the county. Save 303-441-1400 as a contact so your phone does not block it.",
+          "cites": [
+            "odm-alerts"
+          ],
+          "actions": [
+            "U2-09"
+          ]
+        },
+        {
+          "lead": "No sign-up:",
+          "text": "the ReachWell app. Search for BOCO Alert inside it.",
+          "cites": [
+            "odm-alerts"
+          ]
+        },
+        {
+          "lead": "What the words mean.",
+          "text": "Warning to Evacuate: get ready, and go now if you need more time. Order to Evacuate: leave now. Shelter in Place: stay inside.",
+          "cites": [
+            "hilo-city",
+            "hilo-county"
+          ]
+        },
+        {
+          "lead": "Sirens.",
+          "text": "They speak after the tone and are not meant to be heard indoors. In the city they are tested on the first Monday of the month from April to August, at 10 a.m. and 7 p.m.",
+          "cites": [
+            "odm-sirens"
+          ]
+        },
+        {
+          "lead": "Radio.",
+          "text": "KOA 850 AM and KBCO 97.3 FM. Weather radio code 008013.",
+          "cites": [
+            "odm-sirens",
+            "odm-radio"
+          ],
+          "actions": [
+            "CM-11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "name": "Ways out",
+      "lines": [
+        {
+          "lead": "No routes are picked in advance.",
+          "text": "Neither the city nor the county names wildfire evacuation routes. Officials tell people to know several ways out.",
+          "cites": [
+            "brl-evac"
+          ],
+          "actions": [
+            "BG-21"
+          ]
+        },
+        {
+          "lead": "Learn your zone.",
+          "text": "The city is divided into numbered zones, and an evacuation is announced by zone. Look yours up before you need it.",
+          "cites": [
+            "zonehaven"
+          ]
+        },
+        {
+          "lead": "Leave early on a red flag day",
+          "text": "if you have children, animals or anyone who moves slowly.",
+          "actions": [
+            "U2-89",
+            "BG-22"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hospitals",
+      "name": "Hospitals",
+      "lines": [
+        {
+          "lead": "Foothills Hospital,",
+          "text": "4747 Arapahoe Avenue, 303-415-7000. A Level II trauma center; the worst cases go on to Denver.",
+          "cites": [
+            "bch"
+          ]
+        },
+        {
+          "lead": "Good Samaritan, in Lafayette,",
+          "text": "200 Exempla Circle, 303-689-4000. Also Level II, and run by a different group.",
+          "cites": [
+            "goodsam",
+            "goodsam-trauma"
+          ]
+        },
+        {
+          "lead": "AdventHealth Avista, in Louisville,",
+          "text": "100 Health Park Drive, 303-673-1000. A third group.",
+          "cites": [
+            "avista"
+          ]
+        },
+        {
+          "lead": "Longs Peak, in Longmont,",
+          "text": "1750 E. Ken Pratt Boulevard, 720-718-7000. Level III, run by UCHealth.",
+          "cites": [
+            "longs-peak"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "lines": [
+        {
+          "lead": "It comes from the mountains and from Carter Lake.",
+          "text": "The city uses about 10 million gallons a day in winter and 28 million in summer.",
+          "cites": [
+            "city-water",
+            "city-supply"
+          ]
+        },
+        {
+          "lead": "After a big fire, wait for the word.",
+          "text": "After the Marshall Fire the boil notices were lifted on January 6, 2022, a week after it started.",
+          "cites": [
+            "cbs-marshall"
+          ],
+          "actions": [
+            "U4-01"
+          ]
+        },
+        {
+          "lead": "Store a gallon a person a day,",
+          "text": "for three days first and then two weeks.",
+          "cites": [
+            "cdc-water-store"
+          ],
+          "actions": [
+            "U4-11"
+          ]
+        }
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "label": "Emergency",
+      "number": "911",
+      "note": "Call or text"
+    },
+    {
+      "label": "City of Boulder police and fire dispatch",
+      "number": "303-441-3333"
+    },
+    {
+      "label": "Sheriff's dispatch, rest of the county",
+      "number": "303-441-4444"
+    },
+    {
+      "label": "Text updates",
+      "number": "BOCOinfo to 888777"
+    },
+    {
+      "label": "BOCO Alert calls come from",
+      "number": "303-441-1400"
+    },
+    {
+      "label": "Foothills Hospital",
+      "number": "303-415-7000"
+    },
+    {
+      "label": "Good Samaritan, Lafayette",
+      "number": "303-689-4000"
+    },
+    {
+      "label": "Radio",
+      "number": "850 AM, 97.3 FM"
+    },
+    {
+      "label": "Weather radio code",
+      "number": "008013"
+    }
+  ],
+  "blanks": [
+    "My evacuation zone",
+    "Two ways out",
+    "My pharmacy",
+    "Neighbor with a generator",
+    "Out-of-area contact"
+  ],
+  "sources": [
+    {
+      "id": "gazette-advancedmd",
+      "publisher": "The Gazette",
+      "title": "US healthcare technology outage hits Pikes Peak providers",
+      "date": "2026-12-22",
+      "url": "https://gazette.com/2026/12/22/u-s-healthcare-technology-outage-hits-pikes-peak-providers/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "brl-psps",
+      "publisher": "Boulder Reporting Lab",
+      "title": "Xcel confirms power shutoffs in Boulder County",
+      "date": "2026-12-21",
+      "url": "https://boulderreportinglab.org/2026/12/20/xcel-confirms-power-shutoffs-in-boulder-county-monday-as-wildfire-danger-rises/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cbs-core",
+      "publisher": "CBS Colorado",
+      "title": "Colorado financial system CORE back online after security issue",
+      "date": "2026-12-18",
+      "url": "https://www.cbsnews.com/colorado/news/colorado-financial-system-core-back-online-after-security-issue/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "stateline-14",
+      "publisher": "Stateline",
+      "title": "Cyberattacks hit more states, disrupting key services",
+      "date": "2026-12-14",
+      "url": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "krdo-water",
+      "publisher": "KRDO",
+      "title": "Foreign cyberattack on Colorado water systems",
+      "date": "2026-09-18",
+      "url": "https://krdo.com/news/2026/09/18/colorado-water-cyberattack-foreign/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "spfld-boston",
+      "publisher": "Boston.com",
+      "title": "Springfield schools reopen after cyber attack disrupted start of year",
+      "date": "2026-09-15",
+      "url": "https://boston.com/news/local-news/2026/09/15/springfield-schools-reopen-after-cyber-attack-disrupted-start-of-year",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "spfld-wamc",
+      "publisher": "WAMC",
+      "title": "With backups in place, Springfield Public Schools resume class after cyber breach",
+      "date": "2026-09-14",
+      "url": "https://www.wamc.org/news/2026-09-14/with-backups-in-place-springfield-public-schools-resume-class-after-cyber-breach",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "odm-alerts",
+      "publisher": "Boulder Office of Disaster Management",
+      "title": "Emergency alerts",
+      "date": "2026-08-24",
+      "url": "https://boulderodm.gov/preparedness/emergency-alerts/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hilo-city",
+      "publisher": "City of Boulder",
+      "title": "Clearer emergency alerts and hi-lo sirens",
+      "date": "2026-08",
+      "url": "https://bouldercolorado.gov/news/clearer-consistent-emergency-alerts-and-hilo-sirens-provide-improved-calls-action",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hilo-county",
+      "publisher": "Boulder County",
+      "title": "Sheriff's Office announces hi-lo evacuation siren and updated alert terms",
+      "date": "2026-08",
+      "url": "https://bouldercounty.gov/news/boulder-county-sheriffs-office-announces-new-hi-lo-evacuation-siren-and-updated-emergency-alert-terminology/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sheriff",
+      "publisher": "Boulder County Sheriff",
+      "title": "Communications center",
+      "date": "2026-07-15",
+      "url": "https://bouldercounty.gov/safety/sheriff/communications/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cpr-canvas",
+      "publisher": "Colorado Public Radio",
+      "title": "Canvas cyber outage hits Colorado universities in finals week",
+      "date": "2026-05-08",
+      "url": "https://www.cpr.org/2026/05/08/colorado-universities-canvas-cyber-outage-finals-week/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cpr-power",
+      "publisher": "Colorado Public Radio",
+      "title": "What Xcel's power cuts cost the community",
+      "date": "2026-01-28",
+      "url": "https://www.cpr.org/2026/01/28/xcel-power-cuts-community-impact-costs/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sun-911",
+      "publisher": "The Colorado Sun",
+      "title": "911 service in Boulder County mountain towns",
+      "date": "2026-01-02",
+      "url": "https://coloradosun.com/2026/01/02/911-service-boulder-county-mountain-towns-gold-hill-jamestown-colorado/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gazette-wind",
+      "publisher": "The Gazette",
+      "title": "Peak wind gusts in Wednesday's storm",
+      "date": "2025-12-18",
+      "url": "https://gazette.com/2025/12/18/here-are-some-of-the-peak-wind-gusts-in-colorado-from-wednesdays-wind-storm/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "odm-psps",
+      "publisher": "Boulder County",
+      "title": "Public safety power shutoff information",
+      "date": "2025-12-16",
+      "url": "https://bouldercounty.gov/news/public-safety-power-shutoff-information/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "codered-sw",
+      "publisher": "SecurityWeek",
+      "title": "Ransomware attack disrupts local emergency alert system across US",
+      "date": "2025-11-26",
+      "url": "https://www.securityweek.com/ransomware-attack-disrupts-local-emergency-alert-system-across-us/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "goodsam-trauma",
+      "publisher": "Intermountain Health",
+      "title": "Good Samaritan Hospital recertified as a Level II trauma center",
+      "date": "2025-02-04",
+      "url": "https://news.intermountainhealth.org/intermountain-health-good-samaritan-hospital-receives-recertification-as-level-ii-trauma-center/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "odm-hmp-county",
+      "publisher": "Boulder County",
+      "title": "Hazard mitigation plan progress report, 2025",
+      "date": "2025",
+      "url": "https://assets.boulderodm.gov/wp-content/uploads/2026/06/county-hazard-mitigation-update-report-final-2025.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "odm-hmp-city",
+      "publisher": "City of Boulder",
+      "title": "Hazard mitigation plan progress report, 2025",
+      "date": "2025",
+      "url": "https://assets.boulderodm.gov/wp-content/uploads/2026/06/cob-hazard-mitigation-update-report-2025.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "county-text911",
+      "publisher": "Boulder County Sheriff",
+      "title": "Text to 911",
+      "date": "2024-08-27",
+      "url": "https://bouldercounty.gov/safety/sheriff/communications/text-to-911",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "city-crowdstrike",
+      "publisher": "City of Boulder",
+      "title": "City of Boulder impacted by worldwide IT emergency",
+      "date": "2024-07-19",
+      "url": "https://bouldercolorado.gov/news/city-boulder-impacted-worldwide-it-emergency",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "brl-crowdstrike",
+      "publisher": "Boulder Reporting Lab",
+      "title": "How the global IT outage is impacting Boulder city services and hospitals",
+      "date": "2024-07-19",
+      "url": "https://boulderreportinglab.org/2024/07/19/how-the-global-it-outage-is-impacting-boulder-city-services-and-hospitals/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "brl-evac",
+      "publisher": "Boulder Reporting Lab",
+      "title": "Minutes to hours to get people evacuated: Boulder County takes on its wildfire evacuation challenge",
+      "date": "2023-09-24",
+      "url": "https://boulderreportinglab.org/2023/09/24/minutes-to-hours-to-get-people-evacuated-boulder-county-takes-on-its-wildfire-evacuation-challenge/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "co-seop",
+      "publisher": "Colorado Division of Homeland Security and Emergency Management",
+      "title": "State Emergency Operations Plan",
+      "date": "2023-05-19",
+      "url": "https://dhsem.colorado.gov/emergency-management/plans/colorado-state-emergency-operations-plan",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "re3",
+      "publisher": "DataBreaches.net",
+      "title": "Morgan County School District Re-3 canceled classes on Friday in wake of cybersecurity incident",
+      "date": "2022-12-11",
+      "url": "https://www.databreaches.net/morgan-county-school-district-re-3-canceled-classes-on-friday-in-wake-of-cybersecurity-incident",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kunc-marshall",
+      "publisher": "KUNC",
+      "title": "After the Marshall Fire, Boulder County makes changes to help people get out faster",
+      "date": "2022-10-04",
+      "url": "https://www.kunc.org/news/2022-10-04/after-the-marshall-fire-boulder-county-makes-changes-to-help-people-get-out-faster-in-an-emergency",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "city-flood",
+      "publisher": "City of Boulder",
+      "title": "How to be flood ready",
+      "date": "2022-04-18",
+      "url": "https://bouldercolorado.gov/news/how-be-flood-ready",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cbs-marshall",
+      "publisher": "CBS Colorado",
+      "title": "Marshall Fire: homes destroyed climbs to 1,084 while boil orders lifted for Louisville, Superior",
+      "date": "2022-01-06",
+      "url": "https://www.cbsnews.com/colorado/news/marshall-fire-boulder-county-louisville-superior-boil-orders/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "sun-lafayette",
+      "publisher": "The Colorado Sun",
+      "title": "Ransomware in small towns: Lafayette",
+      "date": "2020-08-10",
+      "url": "https://coloradosun.com/2020/08/10/cyber-attack-ransomware-small-towns-data-breach-malware-lafayette/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cdot-aar",
+      "publisher": "Colorado Division of Homeland Security and Emergency Management",
+      "title": "CDOT cyber incident after-action report",
+      "date": "2018-07-17",
+      "url": "https://www.piercecountywa.gov/DocumentCenter/View/75051/Colorado-DOT-Cyber-Incident-AAR",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bvsd",
+      "publisher": "Boulder Valley School District",
+      "title": "Our schools",
+      "date": "",
+      "url": "https://www.bvsd.org/schools",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "odm-sirens",
+      "publisher": "Boulder Office of Disaster Management",
+      "title": "Outdoor sirens",
+      "date": "",
+      "url": "https://boulderodm.gov/preparedness/informed/sirens/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "odm-radio",
+      "publisher": "Boulder Office of Disaster Management",
+      "title": "Weather radio",
+      "date": "",
+      "url": "https://boulderodm.gov/preparedness/informed/radio/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "zonehaven",
+      "publisher": "City of Boulder",
+      "title": "City launches new emergency mapping tool",
+      "date": "",
+      "url": "https://bouldercolorado.gov/news/city-boulder-launches-new-emergency-mapping-tool",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "city-guide",
+      "publisher": "City of Boulder",
+      "title": "Emergency preparedness",
+      "date": "",
+      "url": "https://bouldercolorado.gov/guide/emergency-preparedness",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "city-dispatch",
+      "publisher": "City of Boulder",
+      "title": "Police and fire dispatch",
+      "date": "",
+      "url": "https://bouldercolorado.gov/services/police-and-fire-dispatch",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "city-psps",
+      "publisher": "City of Boulder",
+      "title": "Public safety power shutoffs: frequently asked questions",
+      "date": "",
+      "url": "https://bouldercolorado.gov/public-safety-power-shutoffs-and-related-outages-frequently-asked-questions",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "city-water",
+      "publisher": "City of Boulder",
+      "title": "Water treatment",
+      "date": "",
+      "url": "https://bouldercolorado.gov/services/water-treatment",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "city-supply",
+      "publisher": "City of Boulder",
+      "title": "Water supply and planning",
+      "date": "",
+      "url": "https://bouldercolorado.gov/services/water-supply-and-planning",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "goodsam",
+      "publisher": "Intermountain Health",
+      "title": "Good Samaritan Hospital",
+      "date": "",
+      "url": "https://www.intermountainhealth.org/locations/good-samaritan-hospital",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "avista",
+      "publisher": "AdventHealth",
+      "title": "AdventHealth Avista",
+      "date": "",
+      "url": "https://www.adventhealth.com/locations/hospitals/avista",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "longs-peak",
+      "publisher": "UCHealth",
+      "title": "Emergency care, Longs Peak Hospital",
+      "date": "",
+      "url": "https://www.uchealth.org/locations/uchealth-emergency-care-longs-peak-hospital/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bch",
+      "publisher": "Boulder Community Health",
+      "title": "Emergency and trauma services, Foothills Hospital",
+      "date": "",
+      "url": "https://bch.org/our-services/emergency-trauma-services/emergency-trauma-foothills-hospital",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "co-ciac",
+      "publisher": "Colorado Information Analysis Center",
+      "title": "Cybersecurity",
+      "date": "",
+      "url": "https://dhsem.colorado.gov/ciac/cybersecurity",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bmfpd",
+      "publisher": "Boulder Mountain Fire Protection District",
+      "title": "Evacuation maps",
+      "date": "",
+      "url": "https://www.bmfpd.org/evacuation-maps",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "city-floodguide",
+      "publisher": "City of Boulder",
+      "title": "Boulder guide to flooding",
+      "date": "",
+      "url": "https://bouldercolorado.gov/guide/boulder-guide-flooding",
+      "checked": "2026-12-23"
+    }
+  ]
+}

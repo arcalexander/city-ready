@@ -561,7 +561,7 @@
         "household"
       ],
       "states": [],
-      "why": "Generators kill more people after storms than the storms do. This page is from 2012 and the CDC still publishes it; nothing newer says it as plainly.",
+      "why": "Generator exhaust is one of the leading causes of carbon monoxide deaths after storms. This page is from 2012 and the CDC still publishes it; nothing newer says it as plainly.",
       "rights": "public-domain",
       "print_first": false,
       "stale": true,
@@ -698,7 +698,7 @@
         "h72"
       ],
       "states": [],
-      "why": "Heat kills more people than any other weather, most of them alone in a hot apartment. This checklist is about keeping cool and checking on each other.",
+      "why": "Heat kills more people than any other weather, and many of them die at home, often alone and without air conditioning. This checklist is about keeping cool and checking on each other.",
       "rights": "link-only",
       "print_first": false,
       "stale": false,

@@ -1,0 +1,95 @@
+{
+  "note": "The local pages, in the order they are listed. Each id in `places` is a file in this folder and a page at #/place/<id>; #/places lists them, and `elsewhere` is the list for a reader whose town has no page. This folder is published whole. scripts/validate.mjs checks it against its own list, so no page can be added here by accident.",
+  "title": "Where you live",
+  "lead": "Who runs the water and the 911 desk, what has already gone wrong there, and what to do about it. Each page starts with a cyberattack, then covers the other risks, the alerts, the ways out, the hospitals and the water.",
+  "places": [
+    "chicago",
+    "boulder",
+    "seattle",
+    "vashon",
+    "gibraltar",
+    "carleton"
+  ],
+  "elsewhere": {
+    "title": "Your town is not here?",
+    "text": "The same eight answers will do most of the work. Look them up on a quiet evening and write them on paper.",
+    "lines": [
+      {
+        "lead": "The ten-digit number for police and fire dispatch,",
+        "text": "for the day 911 will not connect. It is on the police department's website.",
+        "actions": [
+          "U2-147"
+        ]
+      },
+      {
+        "lead": "Whether 911 takes texts where you are.",
+        "text": "Ask the county's 911 office on its nonemergency line.",
+        "cites": [
+          "911gov"
+        ]
+      },
+      {
+        "lead": "The sign-up for your city's alerts and your county's.",
+        "text": "They are often two separate systems.",
+        "actions": [
+          "U2-09"
+        ]
+      },
+      {
+        "lead": "The AM or FM station that carries emergency news.",
+        "text": "Write it on the radio itself.",
+        "actions": [
+          "CM-11",
+          "U2-40"
+        ]
+      },
+      {
+        "lead": "Who runs your water, power and gas,",
+        "text": "with the number each one gives for an emergency.",
+        "actions": [
+          "U2-149"
+        ]
+      },
+      {
+        "lead": "The nearest fire station you could walk to.",
+        "text": "It is where to go when no phone works.",
+        "actions": [
+          "BG-21"
+        ],
+        "cites": [
+          "nola-911"
+        ]
+      },
+      {
+        "lead": "The nearest trauma center, and a second hospital",
+        "text": "in another direction."
+      },
+      {
+        "lead": "Two ways out",
+        "text": "and a place to meet at the end of each.",
+        "actions": [
+          "U2-89"
+        ]
+      }
+    ]
+  },
+  "checked": "2026-12-23",
+  "sources": [
+    {
+      "id": "911gov",
+      "publisher": "911.gov",
+      "title": "Frequently asked questions",
+      "date": "2023-03-08",
+      "url": "https://www.911.gov/calling-911/frequently-asked-questions",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nola-911",
+      "publisher": "City of New Orleans",
+      "title": "911 service outage",
+      "date": "2021-08-30",
+      "url": "https://ready.nola.gov/incident/hurricane-ida/911-service-outage/",
+      "checked": "2026-12-23"
+    }
+  ]
+}
