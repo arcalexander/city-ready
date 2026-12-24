@@ -77,12 +77,13 @@
     "happened": [
       {
         "date": "2026-11-13",
-        "when": "From November 13, 2026",
+        "when": "November 13 to December 5, 2026",
         "lead": "The county's court records",
-        "text": "The company behind the online court portal cut off access after attempted attacks. People filed by email, by fax or in person. It was still down on December 1, and we could not confirm the date it returned.",
+        "text": "The company behind the online court portal cut off access after attempted attacks. People filed by email, by fax or in person until it came back on December 5. Old passwords no longer work, so everyone has to set a new one.",
         "cites": [
           "kcscript-kiro",
-          "kcscript-publicola"
+          "kcscript-publicola",
+          "kcscript-clerk"
         ]
       },
       {
@@ -728,6 +729,14 @@
       "date": "2026-12-08",
       "url": "https://www.vashonbeachcomber.com/2026/12/08/power-outage-hits-maury-after-a-tree-takes-down-power-lines/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "kcscript-clerk",
+      "publisher": "King County Superior Court Clerk",
+      "title": "Clerk's Alert 26-027: KC Script Portal and Online Services Restored",
+      "date": "2026-12-05",
+      "url": "https://cdn.kingcounty.gov/-/media/king-county/depts/dja/alerts-news/26-027.pdf?rev=4b14f35ddfa14000badad05b3f1cb0c2",
+      "checked": "2026-12-24"
     },
     {
       "id": "vtdigger",

@@ -152,7 +152,7 @@
       "name": "Hospitals and pharmacies",
       "expect": "slows",
       "line": "Emergency rooms stay open, on paper. Clinics and portals close",
-      "attack": "Orlando Health, a group of 28 hospitals, lost phone lines and went back to paper charts on about December 20, 2026, and one station reported eight-hour waits in its emergency rooms. The University of Mississippi Medical Center closed its clinics on February 19, 2026, and they ran normally again on March 2. Its hospitals and emergency rooms never closed. When Ascension was hit in May 2024, records, some phones and test orders went down at its hospitals in 11 states and Washington, DC for about five weeks, and some ambulances were sent elsewhere. When the billing firm Change Healthcare was hit in February 2024, many pharmacies could not send claims to insurers, and some patients paid the whole price or went without for days.",
+      "attack": "Orlando Health, a group of 28 hospitals, lost phone lines and went back to paper charts on about December 20, 2026, and one station reported eight-hour waits in its emergency rooms. A small hospital in New Hampshire whose systems failed on November 8 sent ambulances elsewhere until December 18, while its emergency room stayed open. The University of Mississippi Medical Center closed its clinics on February 19, 2026, and they ran normally again on March 2. Its hospitals and emergency rooms never closed. When Ascension was hit in May 2024, records, some phones and test orders went down at its hospitals in 11 states and Washington, DC for about five weeks, and some ambulances were sent elsewhere. When the billing firm Change Healthcare was hit in February 2024, many pharmacies could not send claims to insurers, and some patients paid the whole price or went without for days.",
       "backup": "Paper charts, with orders and test results passed on without the computers. It works, and it is slow: a doctor at one Ascension hospital said tests that take 15 to 20 minutes took 90.",
       "you": "Go to the emergency room if you need it. Bring a list of your medicines with doses and prescription numbers, or the bottles, and your doctors' names. Refill a week early, every time.",
       "cites": [
@@ -162,7 +162,9 @@
         "ascension-mp",
         "ascension-hcd",
         "change-uhg",
-        "change-axios"
+        "change-axios",
+        "keene-monadnock",
+        "becker-monadnock"
       ]
     },
     {
@@ -355,9 +357,10 @@
         },
         {
           "lead": "Take your papers with you.",
-          "text": "Medicine list, insurance card and identification, to any clinic or emergency room.",
+          "text": "Medicine list, insurance card and identification, to any clinic or emergency room. Bring the plastic license, not only your phone: Colorado's digital ID app was out for two weeks after a break-in on November 18, 2026.",
           "cites": [
-            "ascension-mp"
+            "ascension-mp",
+            "newsline-dec14"
           ],
           "actions": [
             "FN-11",
@@ -707,6 +710,18 @@
       ]
     },
     {
+      "date": "2026-11-08",
+      "when": "November 8, 2026",
+      "where": "Monadnock Community Hospital, New Hampshire",
+      "stopped": "Ambulances, outpatient lab tests and scans, some major surgeries",
+      "kept": "The emergency room, on paper, and the patient portal",
+      "lasted": "Ambulances came back on December 18, after 40 days. The lab and major surgery followed on December 21",
+      "cites": [
+        "keene-monadnock",
+        "becker-monadnock"
+      ]
+    },
+    {
       "date": "2026-09-08",
       "when": "September 8 to 11, 2026",
       "where": "Springfield schools, Massachusetts",
@@ -1012,6 +1027,14 @@
       "checked": "2026-12-24"
     },
     {
+      "id": "becker-monadnock",
+      "publisher": "Becker's Hospital Review",
+      "title": "New Hampshire hospital ends ambulance diversion 40 days into cyber outage",
+      "date": "2026-12-21",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/new-hampshire-hospital-ends-ambulance-diversion-40-days-into-cyber-outage/",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "ap-ui",
       "publisher": "Associated Press, in the Hays Post",
       "title": "Portals still down 2 weeks after unemployment insurance systems hit",
@@ -1076,6 +1099,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "keene-monadnock",
+      "publisher": "The Keene Sentinel",
+      "title": "What we know, and don't know, about the cyber incident at Monadnock Community Hospital",
+      "date": "2026-12-16",
+      "url": "https://www.keenesentinel.com/news/local/what-we-know-about-the-cyber-incident-at-monadnock-community-hospital-peterborough-nh/article_fa2e1ec5-45a2-4691-9551-da12c2c796ea.html",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "uk-bis",
       "publisher": "BankInfoSecurity",
       "title": "Britain accuses Russia of cyberattack on energy sector",
@@ -1090,6 +1121,14 @@
       "date": "2026-12-14",
       "url": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "newsline-dec14",
+      "publisher": "Colorado Newsline",
+      "title": "Colorado's state financial system taken offline amid wave of cybersecurity disruptions",
+      "date": "2026-12-14",
+      "url": "https://coloradonewsline.com/2026/12/14/colorado-cybersecurity-disruptions/",
+      "checked": "2026-12-24"
     },
     {
       "id": "jennings-wlky",

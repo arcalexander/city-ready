@@ -102,13 +102,14 @@
       },
       {
         "date": "2026-11-13",
-        "when": "From November 13, 2026",
+        "when": "November 13 to December 5, 2026",
         "lead": "The county's court records",
-        "text": "The company behind the KC Script portal cut off access after attempted attacks. The clerk said the portal itself was not hacked. People filed by email, by fax or in person. It was still down on December 1, and we could not confirm the date it returned. The city's portal for records requests, run by another company, also went down, on November 30.",
+        "text": "The company behind the KC Script portal cut off access after attempted attacks. The clerk said the portal itself was not hacked. People filed by email, by fax or in person until it came back on December 5. Old passwords no longer work, so everyone has to set a new one. The city's portal for records requests, run by another company, also went down, on November 30.",
         "cites": [
           "kcscript-kiro",
           "kcscript-govtech",
-          "kcscript-publicola"
+          "kcscript-publicola",
+          "kcscript-clerk"
         ]
       },
       {
@@ -289,14 +290,15 @@
         "id": "offices",
         "name": "City, county and courts",
         "expect": "stops",
-        "line": "The library took 90 days. The court portal took weeks",
+        "line": "The library took 90 days. The court portal took three weeks",
         "attack": "Websites, records and online payments stop. Counters and hearings carry on by paper, email and fax.",
         "you": "File in person and keep a stamped copy. If a bill is late because their system was down, ask for the fee to be waived. The toll agency told people to do exactly that.",
         "cites": [
           "spl-cascade",
           "kcscript-govtech",
           "kcscript-kiro",
-          "gtg-mynw"
+          "gtg-mynw",
+          "kcscript-clerk"
         ]
       },
       {
@@ -429,7 +431,10 @@
     ],
     "unknown": [
       {
-        "text": "When the county's court portal came back."
+        "text": "When the city's portal for records requests came back. It was still down on December 1, 2026.",
+        "cites": [
+          "kcscript-publicola"
+        ]
       },
       {
         "text": "How long the water and power systems could be run by hand."
@@ -760,6 +765,14 @@
       "date": "2026-12-11",
       "url": "https://mynorthwest.com/local/tacoma-website-back-online/4311105",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "kcscript-clerk",
+      "publisher": "King County Superior Court Clerk",
+      "title": "Clerk's Alert 26-027: KC Script Portal and Online Services Restored",
+      "date": "2026-12-05",
+      "url": "https://cdn.kingcounty.gov/-/media/king-county/depts/dja/alerts-news/26-027.pdf?rev=4b14f35ddfa14000badad05b3f1cb0c2",
+      "checked": "2026-12-24"
     },
     {
       "id": "vtdigger",

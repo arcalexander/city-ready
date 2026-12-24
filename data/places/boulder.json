@@ -83,6 +83,26 @@
         ]
       },
       {
+        "date": "2026-12-11",
+        "when": "December 2026",
+        "lead": "The state's unemployment and retirement accounts",
+        "text": "The state found suspicious activity in its unemployment website, closed the weak points and expected no late payments. A break-in at the company behind SecureSavings, the state's retirement savings program, exposed personal information, including Social Security numbers.",
+        "cites": [
+          "newsline-dec14",
+          "cbs-three"
+        ]
+      },
+      {
+        "date": "2026-11-18",
+        "when": "From November 18, 2026",
+        "lead": "The state's digital ID app",
+        "text": "Someone got into the myColorado app and copied the names, email addresses, driver's license numbers and other details of about 100,000 people. The app was out for two weeks. By December 14 digital IDs worked again for people who already had one, but new sign-ups did not.",
+        "cites": [
+          "newsline-dec14",
+          "cbs-three"
+        ]
+      },
+      {
         "date": "2026-08-31",
         "when": "Late August 2026",
         "lead": "Two very small water systems in Colorado",
@@ -330,6 +350,13 @@
             "text": "",
             "actions": [
               "MD-01"
+            ]
+          },
+          {
+            "lead": "Carry your plastic license.",
+            "text": "The state's digital ID app was out for two weeks after the break-in of November 18, 2026.",
+            "cites": [
+              "newsline-dec14"
             ]
           },
           {
@@ -714,6 +741,22 @@
       "date": "2026-12-14",
       "url": "https://stateline.org/2026/12/14/cyberattacks-hit-more-states-disrupting-key-services/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "newsline-dec14",
+      "publisher": "Colorado Newsline",
+      "title": "Colorado's state financial system taken offline amid wave of cybersecurity disruptions",
+      "date": "2026-12-14",
+      "url": "https://coloradonewsline.com/2026/12/14/colorado-cybersecurity-disruptions/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "cbs-three",
+      "publisher": "CBS Colorado",
+      "title": "Colorado faces three cyberattacks in three weeks",
+      "date": "2026-12-13",
+      "url": "https://www.cbsnews.com/colorado/news/colorado-faces-three-cyberattacks-in-three-weeks/",
+      "checked": "2026-12-24"
     },
     {
       "id": "vtdigger",

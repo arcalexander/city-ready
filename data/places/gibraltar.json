@@ -52,7 +52,8 @@
       "text": "In July 2026, 5 of 20 homes tested high for lead. Boiling does not take it out.",
       "cites": [
         "lead",
-        "epa-lead-basic"
+        "epa-lead-basic",
+        "gib-lead-notice"
       ],
       "actions": [
         "X4-13",
@@ -454,9 +455,10 @@
         "text": "How long the Southwest water plant can run by hand."
       },
       {
-        "text": "Whether lead has come down since the July 2026 test. The state said it would publish checked results by January. Ask City Hall for the next round.",
+        "text": "Whether lead has come down since the July 2026 test. The state said it would publish checked results by January. Ask City Hall, extension 217, for the next round.",
         "cites": [
-          "lead"
+          "lead",
+          "gib-lead-notice"
         ]
       },
       {
@@ -582,13 +584,32 @@
     {
       "id": "lead",
       "name": "Lead in the tap water",
-      "text": "In July 2026, 5 of 20 homes tested high, and the samples together were over Michigan's action level of 12 parts per billion. The city told residents in October. It lists 16 lead service lines and 66 it has not identified.",
+      "text": "In July 2026, 5 of 20 homes tested over Michigan's action level of 12 parts per billion. The figure the state judges by was 23, nearly twice that. The city told residents in October and will now test 40 homes every six months. It lists 16 lead service lines and 66 it has not identified.",
       "do": [
         {
-          "text": "Use a filter certified to remove lead for every glass you drink and every pot you cook with. Use cold water only.",
+          "text": "Use a filter certified to remove lead for every glass you drink and every pot you cook with. Look for NSF/ANSI Standard 53 on the box. Use cold water only.",
           "cites": [
             "epa-lead-basic",
-            "lead"
+            "lead",
+            "gib-lead-notice"
+          ]
+        },
+        {
+          "text": "If the tap has not run for several hours, run it before you drink: 30 seconds to two minutes, or at least five minutes if your service line is lead.",
+          "cites": [
+            "gib-lead-notice"
+          ]
+        },
+        {
+          "text": "Call the city at 734-676-3900, extension 217, to find out what your service line is made of or to have the water tested.",
+          "cites": [
+            "gib-lead-notice"
+          ]
+        },
+        {
+          "text": "Ask your doctor or the health department for a blood test for your children. The state gives a filter to some homes with a child under 19 or a pregnant person on Medicaid: 844-934-1315.",
+          "cites": [
+            "gib-lead-notice"
           ]
         }
       ],
@@ -598,7 +619,8 @@
       "cites": [
         "lead",
         "gib-ccr",
-        "egle-lead"
+        "egle-lead",
+        "gib-lead-notice"
       ]
     }
   ],
@@ -771,7 +793,8 @@
     },
     {
       "label": "City Hall",
-      "number": "734-676-3900"
+      "number": "734-676-3900",
+      "note": "Extension 217: lead and water tests"
     },
     {
       "label": "City water department",
@@ -867,6 +890,14 @@
       "date": "2026-11-05",
       "url": "https://www.cbsnews.com/detroit/news/monroe-county-michigan-accidental-alert-fermi-ii-nuclear-plant/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "gib-lead-notice",
+      "publisher": "City of Gibraltar",
+      "title": "Sampling shows elevated lead levels in some homes in Gibraltar",
+      "date": "2026-10-16",
+      "url": "https://cityofgibraltarmi.gov/wp-content/uploads/2026/09/Press-Release-Gibraltar-Lead.pdf",
+      "checked": "2026-12-24"
     },
     {
       "id": "fermi",
