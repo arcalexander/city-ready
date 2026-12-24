@@ -2,7 +2,7 @@
   "id": "boulder",
   "name": "Boulder",
   "region": "Boulder County, Colorado",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "summary": "One bad software update in 2024 showed what fails here and what does not. The bigger danger is wind: it brings the fires, and the power cuts meant to stop them.",
   "lead": "Boulder had its dress rehearsal on July 19, 2024. A faulty software update, not an attack, took down many city computers. 911 and the water plants kept working; bills and permits did not. The wind is the larger danger here, because it brings both the fires and the power cuts meant to stop them.",
   "first": [
@@ -20,7 +20,8 @@
       "lead": "Learn the two-tone siren.",
       "text": "Since August 2026 a high-low siren from a police or sheriff car means leave now. It works with no phone, power or internet.",
       "cites": [
-        "hilo-city"
+        "hilo-city",
+        "hilo-county"
       ]
     },
     {
@@ -137,7 +138,8 @@
         "lead": "City of Lafayette, next door",
         "text": "Ransomware took down city email, phones and online payments. The city told the public on August 4, and paid $45,000 to get its files back.",
         "cites": [
-          "sun-lafayette"
+          "sun-lafayette",
+          "d7-lafayette"
         ]
       },
       {
@@ -211,12 +213,13 @@
         "expect": "slows",
         "line": "One bad update reached two hospitals here in July 2024",
         "runs": "Boulder Community Health runs Foothills Hospital. Other groups run the hospitals in Lafayette, Louisville and Longmont. Small practices rent their software, so they go down with the company that makes it.",
-        "attack": "Records and phones go down and visits are canceled. In July 2024 one bad update reached Foothills and Avista on the same morning, and Foothills said it was still functioning; Good Samaritan was not touched. AdvancedMD, software that more than 65,000 practitioners use, went down on December 17, 2026, and a surgeon's office in Colorado Springs could not see its own schedule.",
+        "attack": "Records and phones go down and visits are canceled. In July 2024 one bad update reached Foothills and Avista on the same morning, and Foothills said it was still functioning; Good Samaritan was not touched. AdvancedMD, software that more than 65,000 practitioners use, went down on December 17, 2026, and a surgeon's office in Colorado Springs could not see its own schedule. Charts and prescriptions began to come back on December 22.",
         "you": "Go to the emergency room if you need it. Carry your medicine list. Call before a routine visit.",
         "cites": [
           "brl-crowdstrike",
           "gazette-advancedmd",
-          "bch"
+          "bch",
+          "advancedmd-log"
         ]
       },
       {
@@ -269,7 +272,8 @@
         "you": "Pay by mail or in person, keep the receipt, and do not trust an email about a changed payment method.",
         "cites": [
           "sun-lafayette",
-          "city-crowdstrike"
+          "city-crowdstrike",
+          "d7-lafayette"
         ]
       },
       {
@@ -336,9 +340,10 @@
         "lines": [
           {
             "lead": "Check on anyone who uses oxygen or powered medical equipment.",
-            "text": "In December 2025 nursing homes ran low on oxygen.",
+            "text": "After the December 2025 shutoffs, nursing homes reported that residents were running low on oxygen.",
             "cites": [
-              "cpr-power"
+              "cpr-power",
+              "brl-xcel"
             ],
             "actions": [
               "U2-106",
@@ -440,7 +445,7 @@
       "text": "On December 30, 2021 the Marshall Fire destroyed 1,084 homes in a day. More than 37,000 people got out, two died, and many never got an alert: the fire moved faster than some of the orders could be written.",
       "do": [
         {
-          "text": "Officials say you may have minutes, not hours. Do not wait for an alert to leave.",
+          "text": "A fire driven by wind can come with no notice, and the emergency director talks of minutes to hours to get everyone out. Do not wait for an alert to leave.",
           "cites": [
             "brl-evac"
           ]
@@ -566,7 +571,8 @@
           "lead": "No routes are picked in advance.",
           "text": "Neither the city nor the county names wildfire evacuation routes. Officials tell people to know several ways out.",
           "cites": [
-            "brl-evac"
+            "brl-evac",
+            "odm-evac"
           ],
           "actions": [
             "BG-21"
@@ -580,15 +586,16 @@
           ]
         },
         {
-          "lead": "If you need more time, go at the warning.",
-          "text": "The county says so for anyone with a disability, pets, livestock or no easy ride. Small children slow you down too. Do not wait for the order.",
+          "lead": "If you need more time, or your street has one way out, go at the warning.",
+          "text": "The county says so for anyone with a disability, pets, livestock or no easy ride, and the Office of Disaster Management for any area with only one way in and out. Small children slow you down too. Do not wait for the order.",
           "actions": [
             "U2-89",
             "BG-22"
           ],
           "cites": [
             "hilo-county",
-            "hilo-city"
+            "hilo-city",
+            "odm-evac"
           ]
         }
       ]
@@ -644,7 +651,8 @@
           "lead": "After a big fire, wait for the word.",
           "text": "After the Marshall Fire the boil notices were lifted on January 6, 2022, a week after it started.",
           "cites": [
-            "cbs-marshall"
+            "cbs-marshall",
+            "cdphe-boil"
           ],
           "actions": [
             "U4-01"
@@ -719,6 +727,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "advancedmd-log",
+      "publisher": "AdvancedMD",
+      "title": "Status page: updates of December 17 to 22, 2026",
+      "date": "2026-12-22",
+      "url": "https://status.advancedmd.com/",
+      "checked": "2026-12-23"
+    },
+    {
       "id": "brl-psps",
       "publisher": "Boulder Reporting Lab",
       "title": "Xcel confirms power shutoffs in Boulder County",
@@ -765,6 +781,14 @@
       "date": "2026-12-04",
       "url": "https://vtdigger.org/2026/12/04/emergency-responders-turn-to-pen-and-paper-during-cyberthreat-related-outage-of-key-software/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "odm-evac",
+      "publisher": "Boulder Office of Disaster Management",
+      "title": "Evacuation",
+      "date": "2026-12-02",
+      "url": "https://boulderodm.gov/preparedness/planning/evacuation/",
+      "checked": "2026-12-24"
     },
     {
       "id": "krdo-water",
@@ -853,6 +877,14 @@
       "date": "2026-01-28",
       "url": "https://www.cpr.org/2026/01/28/xcel-power-cuts-community-impact-costs/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "brl-xcel",
+      "publisher": "Boulder Reporting Lab",
+      "title": "'Simply not acceptable': Boulder City Council warns Xcel over prolonged power shutoffs, missed climate targets",
+      "date": "2026-01-20",
+      "url": "https://boulderreportinglab.org/2026/01/20/simply-not-acceptable-boulder-city-council-warns-xcel-over-prolonged-power-shutoffs-missed-climate-targets/",
+      "checked": "2026-12-24"
     },
     {
       "id": "sun-911",
@@ -983,12 +1015,28 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "cdphe-boil",
+      "publisher": "Colorado Department of Public Health and Environment",
+      "title": "Boil water advisories removed for City of Louisville, Town of Superior, and other water providers",
+      "date": "2022-01-06",
+      "url": "https://cdphe.colorado.gov/press-release/boil-water-advisories-removed-for-city-of-louisville-town-of-superior-and-other-water",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "sun-lafayette",
       "publisher": "The Colorado Sun",
       "title": "Ransomware in small towns: Lafayette",
       "date": "2020-08-10",
       "url": "https://coloradosun.com/2020/08/10/cyber-attack-ransomware-small-towns-data-breach-malware-lafayette/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "d7-lafayette",
+      "publisher": "Denver7",
+      "title": "The City of Lafayette paid $45K to hackers after cyberattack",
+      "date": "2020-08-04",
+      "url": "https://www.denver7.com/news/local-news/the-city-of-lafayette-pays-45k-to-hackers-after-cyberattack",
+      "checked": "2026-12-24"
     },
     {
       "id": "cdot-aar",

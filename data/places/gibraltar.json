@@ -2,7 +2,7 @@
   "id": "gibraltar",
   "name": "Gibraltar",
   "region": "Wayne County, Michigan",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "summary": "A small city with its own 911 desk, on a lake that can flood its roads. What a cyberattack would change here, and what is likelier to cut you off.",
   "lead": "Gibraltar answers its own 911 calls. When 911 failed across the area in January 2024, the city told people to dial its dispatcher directly on 734-676-1022. Later that year an attack took many of Wayne County's computers down for nearly two weeks. What is likelier to cut you off is the lake: in a flood, water backs up into the roads and the city lets in residents only.",
   "first": [
@@ -12,7 +12,8 @@
       "cites": [
         "gib-contacts",
         "gib-police",
-        "cbs-911"
+        "cbs-911",
+        "mi-911-2026"
       ],
       "actions": [
         "CM-02"
@@ -108,9 +109,10 @@
         "date": "2026-12-13",
         "when": "December 8 to 13, 2026",
         "lead": "The state's payment system",
-        "text": "Its contractor, CGI, took it offline after noticing suspicious activity. Some state payments were late. Paychecks were not.",
+        "text": "Its contractor, CGI, took it offline after noticing suspicious activity. Some state payments were late. An unknown number of home caregivers paid through the state did not get their December 11 pay. State employees' paychecks were not affected.",
         "cites": [
-          "sigma"
+          "sigma",
+          "sigma-care"
         ]
       },
       {
@@ -201,7 +203,8 @@
           "911gov",
           "vtdigger",
           "suisun-kqed",
-          "erie-911"
+          "erie-911",
+          "mi-911-2026"
         ]
       },
       {
@@ -228,7 +231,7 @@
         "expect": "runs",
         "line": "We found no US power cut from an attack. Storms do it here",
         "runs": "DTE Energy.",
-        "attack": "We found no US power cut caused by a cyberattack. Storms are the ones to plan around: DTE counted about 492,000 outages from the storms of July 3, 2026, in heat near 90 degrees, and one Gibraltar household told a TV station that its power came back on July 6 and failed again on July 7.",
+        "attack": "We found no US power cut caused by a cyberattack. When ransomware got into Lansing's power and water company in April 2016, it reached only the office computers, and neither service was interrupted. Storms are the ones to plan around: DTE counted about 492,000 outages from the storms of July 3, 2026, in heat near 90 degrees, and one Gibraltar household told a TV station that its power came back on July 6 and failed again on July 7.",
         "backup": "At Fermi 2, the nuclear plant, the systems that keep it safe are cut off from the internet, the federal regulator says. What to do about the plant is covered below.",
         "you": "Plan for five days without it. Report an outage or a wire down to DTE at 800-477-4747, and report it again if a text says the power is back and it is not. If you smell gas, leave first, then call 911 and DTE at 800-947-5000.",
         "cites": [
@@ -236,7 +239,8 @@
           "wdiv-july",
           "wdiv-seniors",
           "dte",
-          "nrc-cyber"
+          "nrc-cyber",
+          "lansing-sw"
         ]
       },
       {
@@ -282,7 +286,8 @@
           "hilltop-csd",
           "hilltop-0909",
           "bridgepay-wglt",
-          "ready-financial"
+          "ready-financial",
+          "hilltop-oil"
         ]
       },
       {
@@ -433,7 +438,7 @@
       },
       {
         "lead": "The county.",
-        "text": "Wayne County's 2026 hazard plan calls cyberattack a critical risk, but its planners ranked it 7th of 10 hazards. The one action aimed at it is an assessment, with nothing on what residents would be told. It also pays an outside firm to watch its network around the clock.",
+        "text": "Wayne County's 2026 hazard plan contradicts itself on cyberattack. Its planners' ranking puts it 7th of 10 hazards. Its closing summary puts it first, level with winter storms. The one action aimed at it is an assessment, with nothing on what residents would be told. The county also pays an outside firm to watch its network around the clock.",
         "cites": [
           "wayne-hmp",
           "wayne-packet"
@@ -869,6 +874,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "sigma-care",
+      "publisher": "The Detroit News, on Yahoo News",
+      "title": "Michigan caregiver pay disrupted after accounting system goes offline",
+      "date": "2026-12-16",
+      "url": "https://www.yahoo.com/news/us/articles/michigan-caregiver-pay-disrupted-accounting-000359431.html",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "sigma",
       "publisher": "MITechNews",
       "title": "Michigan government payments delayed by cybersecurity outage, state confirms system restored",
@@ -957,6 +970,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "hilltop-oil",
+      "publisher": "Oil City News, in County 10",
+      "title": "Hilltop Bank restores personal, business banking services",
+      "date": "2026-09",
+      "url": "https://county10.com/hilltop-bank-restores-personal-business-banking-services/",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "suisun-kqed",
       "publisher": "KQED",
       "title": "Suisun City declares state of emergency after cyberattack",
@@ -971,6 +992,14 @@
       "date": "2026-08-05",
       "url": "https://therecord.media/iran-cyberattacks-water-treatment",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "mi-911-2026",
+      "publisher": "Michigan State 911 Committee",
+      "title": "Annual report to the Michigan Legislature, 2026",
+      "date": "2026-08",
+      "url": "https://www.michigan.gov/msp/-/media/Project/Websites/msp/911/About-SNC-Page/Annual-Reports/2026-Annual-Report-to-the-Michigan-Legislature.pdf",
+      "checked": "2026-12-24"
     },
     {
       "id": "cisa-water",
@@ -1202,6 +1231,14 @@
       "title": "Average U.S. retail gasoline price exceeds $3.00 for the first time since late 2014",
       "date": "2021-05-18",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=47996",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "lansing-sw",
+      "publisher": "SecurityWeek",
+      "title": "Michigan power and water utility hit by ransomware attack",
+      "date": "2016-05-03",
+      "url": "https://www.securityweek.com/michigan-power-and-water-utility-hit-ransomware-attack/",
       "checked": "2026-12-24"
     },
     {

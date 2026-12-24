@@ -2,7 +2,7 @@
   "id": "carleton",
   "name": "Carleton",
   "region": "Monroe County, Michigan",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "summary": "A village that gets its 911, water, power and gas from four different places. That is a strength, if you have all the numbers on paper.",
   "lead": "Almost nothing Carleton runs on is run from Carleton. The county answers 911 from Monroe, the township pipes in water treated on the Detroit River, DTE brings the power and a different company brings the gas. One attack should not stop them all, but no single phone number covers them either. The likelier trouble is a storm: in July 2026 one caused about 492,000 DTE outages, some of them lasting days.",
   "first": [
@@ -119,9 +119,10 @@
         "date": "2026-12-13",
         "when": "December 8 to 13, 2026",
         "lead": "The state's payment system",
-        "text": "Its contractor, CGI, took it offline after noticing suspicious activity. Some state payments were late. Paychecks were not.",
+        "text": "Its contractor, CGI, took it offline after noticing suspicious activity. Some state payments were late. An unknown number of home caregivers paid through the state did not get their December 11 pay. State employees' paychecks were not affected.",
         "cites": [
-          "sigma"
+          "sigma",
+          "sigma-care"
         ]
       },
       {
@@ -183,7 +184,7 @@
         "line": "The county answers it in Monroe, and it has other numbers",
         "runs": "Monroe County Central Dispatch, which also handles calls for the village police. The township has a volunteer fire department, and outside the village the police are the sheriff and the State Police.",
         "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. Here the phones have failed with no attack reported: across the state in January 2023, and on the ordinary line at least twice since.",
-        "backup": "Text to 911, and the numbers the county has given out before: 734-457-6795 in 2026 and 734-241-2727 in 2024.",
+        "backup": "The center's 2021 report says its 911 lines are backed up through Washtenaw and Lenawee counties, and its other phones by satellite. For you there is text to 911, and the numbers the county has given out before: 734-457-6795 in 2026 and 734-241-2727 in 2024.",
         "you": "Call 911. If nobody answers, text it, then dial 734-243-7070, then 734-457-6795. If no phone works, go to the village police at 1143 Monroe Street. The office is open weekdays from 7 a.m. to 3:30 p.m., and closes for lunch from noon to 12:30.",
         "cites": [
           "carleton-police",
@@ -194,7 +195,9 @@
           "911gov",
           "vtdigger",
           "suisun-kqed",
-          "erie-911"
+          "erie-911",
+          "mi-911-2026",
+          "monroe-911-2021"
         ]
       },
       {
@@ -222,7 +225,7 @@
         "expect": "runs",
         "line": "We found no US power cut from an attack. Storms do it here",
         "runs": "DTE Energy for power. Michigan Gas Utilities for gas.",
-        "attack": "We found no US power cut caused by a cyberattack. Storms are the ones to plan around: on July 3, 2026 they caused about 492,000 DTE outages in heat near 90 degrees, some lasting a few hours and some several days.",
+        "attack": "We found no US power cut caused by a cyberattack. When ransomware got into Lansing's power and water company in April 2016, it reached only the office computers, and neither service was interrupted. Storms are the ones to plan around: on July 3, 2026 they caused about 492,000 DTE outages in heat near 90 degrees, some lasting a few hours and some several days.",
         "backup": "At Fermi 2, the nuclear plant, the systems that keep it safe are cut off from the internet, the federal regulator says. What to do about the plant is covered below.",
         "you": "Plan for five days without it. Report an outage or a wire down to DTE at 800-477-4747, and report it again if a text says the power is back and it is not. If you smell gas, leave first, then call Michigan Gas Utilities at 800-401-6451 or 911.",
         "cites": [
@@ -232,7 +235,8 @@
           "dte",
           "mgu",
           "ash-faq",
-          "nrc-cyber"
+          "nrc-cyber",
+          "lansing-sw"
         ]
       },
       {
@@ -280,7 +284,8 @@
           "hilltop-0909",
           "bridgepay-wglt",
           "ash-water",
-          "ready-financial"
+          "ready-financial",
+          "hilltop-oil"
         ]
       },
       {
@@ -384,7 +389,8 @@
             "lead": "Write down what you spend,",
             "text": "and pay in cash where you can.",
             "cites": [
-              "hilltop-csd"
+              "hilltop-csd",
+              "hilltop-oil"
             ],
             "actions": [
               "MD-01",
@@ -455,7 +461,10 @@
     ],
     "unknown": [
       {
-        "text": "Where Carleton's 911 calls would go if the center in Monroe lost its computers. Ask Central Dispatch on its ordinary line."
+        "text": "How dispatchers would send help if the center in Monroe lost its computers. We found where the calls would go, and nothing about the rest. Ask Central Dispatch on its ordinary line.",
+        "cites": [
+          "monroe-911-2021"
+        ]
       },
       {
         "text": "Where in the village someone is on duty at night. We found posted hours only for the police office. Ask the village police."
@@ -853,6 +862,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "sigma-care",
+      "publisher": "The Detroit News, on Yahoo News",
+      "title": "Michigan caregiver pay disrupted after accounting system goes offline",
+      "date": "2026-12-16",
+      "url": "https://www.yahoo.com/news/us/articles/michigan-caregiver-pay-disrupted-accounting-000359431.html",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "sigma",
       "publisher": "MITechNews",
       "title": "Michigan government payments delayed by cybersecurity outage, state confirms system restored",
@@ -925,6 +942,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "hilltop-oil",
+      "publisher": "Oil City News, in County 10",
+      "title": "Hilltop Bank restores personal, business banking services",
+      "date": "2026-09",
+      "url": "https://county10.com/hilltop-bank-restores-personal-business-banking-services/",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "suisun-kqed",
       "publisher": "KQED",
       "title": "Suisun City declares state of emergency after cyberattack",
@@ -939,6 +964,14 @@
       "date": "2026-08-05",
       "url": "https://therecord.media/iran-cyberattacks-water-treatment",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "mi-911-2026",
+      "publisher": "Michigan State 911 Committee",
+      "title": "Annual report to the Michigan Legislature, 2026",
+      "date": "2026-08",
+      "url": "https://www.michigan.gov/msp/-/media/Project/Websites/msp/911/About-SNC-Page/Annual-Reports/2026-Annual-Report-to-the-Michigan-Legislature.pdf",
+      "checked": "2026-12-24"
     },
     {
       "id": "cisa-water",
@@ -1165,11 +1198,27 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "monroe-911-2021",
+      "publisher": "Monroe County Central Dispatch",
+      "title": "Annual report 2021",
+      "date": "2022-03-17",
+      "url": "https://www.co.monroe.mi.us/Archive/ViewFile/Item/49",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "eia-restart",
       "publisher": "US Energy Information Administration",
       "title": "Average U.S. retail gasoline price exceeds $3.00 for the first time since late 2014",
       "date": "2021-05-18",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=47996",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "lansing-sw",
+      "publisher": "SecurityWeek",
+      "title": "Michigan power and water utility hit by ransomware attack",
+      "date": "2016-05-03",
+      "url": "https://www.securityweek.com/michigan-power-and-water-utility-hit-ransomware-attack/",
       "checked": "2026-12-24"
     },
     {

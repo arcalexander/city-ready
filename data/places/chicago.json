@@ -2,7 +2,7 @@
   "id": "chicago",
   "name": "Chicago",
   "region": "Cook County, Illinois",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "summary": "Courts on paper, 911 phones out for 90 minutes, a children's hospital offline for weeks: what the city has already been through, and what to do next time.",
   "lead": "Chicago has already had the small versions of this. In late 2026 an attack put the county's court filings on paper for about three weeks, and a phone fault, not an attack, knocked out 911's phones for about 90 minutes. Here is who runs what, what the backup is, and what to do.",
   "first": [
@@ -86,7 +86,7 @@
         "date": "2026-12-18",
         "when": "November 26 to December 18, 2026",
         "lead": "The county courts",
-        "text": "Ransomware, by the clerk's account, took down e-filing, the public records portal and the staff's case system. Hearings went on, on paper. The clerk's staff got the case system back on December 5. E-filing and the portal came back on December 18, with delays of up to a week.",
+        "text": "Ransomware, by the clerk's account, took down e-filing, the public records portal and the staff's case system. The courts went to paper, and the clerk said hearings would go on as scheduled. The staff's case system came back first, on December 5 by the clerk's schedule. E-filing and the portal followed on December 18, and the clerk warned of delays of up to a week.",
         "cites": [
           "wttw-courts",
           "suntimes-courts",
@@ -107,7 +107,7 @@
         "date": "2026-12-11",
         "when": "December 8 to 11, 2026",
         "lead": "The state's payment system",
-        "text": "A contractor shut it down after finding suspicious activity. Up to 7,500 state paychecks ran about a business day late, and child care subsidies were delayed.",
+        "text": "A contractor shut it down after finding suspicious activity. The comptroller said up to 7,500 state paychecks would be about a business day late, and child care subsidies were delayed.",
         "cites": [
           "cni-sams",
           "comptroller",
@@ -154,9 +154,9 @@
       },
       {
         "date": "2024-01-31",
-        "when": "January 31 to mid-March 2024",
+        "when": "January 31 to May 20, 2024",
         "lead": "Lurie Children's Hospital",
-        "text": "Phones, email, records and MyChart went down. It kept treating patients, but some families struggled to get through by phone. Records came back on March 4, and MyChart from the middle of the month.",
+        "text": "Phones, email, records and MyChart went down. It kept treating patients, but some families struggled to get through by phone. Records came back on March 4, and the hospital began switching MyChart back on in mid-March. On May 20 it said the systems patients use were back, with some details still to be added to MyChart.",
         "cites": [
           "lurie-hcd",
           "lurie-wbez"
@@ -169,9 +169,9 @@
         "name": "911",
         "expect": "slows",
         "line": "On November 24, 2026 its phones were down for about 90 minutes",
-        "runs": "The city's Office of Emergency Management and Communications (OEMC) answers every 911 call in Chicago. It moved to new dispatch software on December 8, 2026 and kept the old system plugged in as a backup.",
-        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. Chicago's new software had trouble in its first days with no attack reported. Dispatchers told reporters that it froze and crashed and that a step of two seconds now took ten or more, and one passed on a caller's report of 20 or 30 rings. On the first day an ambulance took 30 to 40 minutes, by one station's sources, to reach a man with chest pain, who died. The city says its first review found no link to the software, and that dispatch has not been interrupted.",
-        "you": "Call 911 and stay on the line, even if it rings for a long time. If it will not connect, try another phone, then go to the nearest firehouse or police district station. We found no sign that Chicago's 911 takes texts, so do not count on one.",
+        "runs": "The city's Office of Emergency Management and Communications (OEMC) answers every 911 call in Chicago. It moved to new dispatch software on December 8, 2026 and keeps the old one as a backup, on a contract it extended in August.",
+        "attack": "Elsewhere, attacks and threats have put dispatchers on pen and paper, sent calls to another center, or kept cell phones from getting through. Chicago's new software has had trouble with no attack reported. By its second week dispatchers had told reporters that it froze and crashed, that a step of two seconds now took ten or more and that calls went unanswered, and hundreds had signed a letter of no confidence. One passed on a caller's report of 20 or 30 rings. On the first day an ambulance took 30 to 40 minutes by one station's sources, and up to an hour by his family's account, to reach a man with chest pain, who died. The city says its first review found no link to the software, and that dispatch has not been interrupted. By December 17 it said some of the faults were fixed and others were still being worked on.",
+        "you": "Call 911 and stay on the line, even if it rings for a long time. If it will not connect, try another phone, then go to the nearest firehouse or police district station. The state said in April 2026 that 162 of its 169 centers could take texts and that the other seven, which it did not name, would by summer. We found no sign that Chicago's does, so do not count on one.",
         "cites": [
           "nbc-911",
           "nbc-cad",
@@ -182,7 +182,10 @@
           "911gov",
           "vtdigger",
           "suisun-kqed",
-          "erie-911"
+          "erie-911",
+          "nbc-911-1216",
+          "nbc-911-1217",
+          "isp-911"
         ]
       },
       {
@@ -251,7 +254,7 @@
         "id": "money",
         "name": "Cards, banks and pay",
         "expect": "slows",
-        "line": "Some places go cash only. State pay ran a day late in December 2026",
+        "line": "Some places go cash only. State pay was held up in December 2026",
         "attack": "One payment company goes down, and everyone who uses it stops taking cards. Bloomington, Illinois lost about 1,500 card payments that way in February 2026 and charged no late fees. A bank can go dark too: one in Wyoming was out for two weeks in September 2026, with its debit cards still working up to a daily limit.",
         "you": "Pay in cash and keep receipts. Keep a card from a second bank. Call your bank on the number printed on the card.",
         "cites": [
@@ -266,7 +269,7 @@
         "name": "CTA, Metra and the airports",
         "expect": "slows",
         "line": "Vehicles move. Fare machines, screens and bags may not",
-        "attack": "We found no attack that stopped a CTA train or bus. For the 12 hours that the Ventra fare system was down for planned work on October 17 and 18, 2025, rides were free. At Seattle's airport in 2024 flights kept going while bags and screens failed for up to 18 days. In 2022 hackers took the O'Hare and Midway websites down for a few hours; flights were not affected.",
+        "attack": "We found no attack that stopped a CTA train or bus. When the Ventra fare system was due to be down for 12 hours of planned work on October 17 and 18, 2025, riders were told to ride free. At Seattle's airport in 2024 flights kept going while bags and screens failed for up to 18 days. In 2022 hackers took the O'Hare and Midway websites down for a few hours; flights were not affected.",
         "you": "Carry a little cash and an offline map. When flying, use the airline's own app, print the boarding pass and carry your bag on.",
         "cites": [
           "cbs-ventra",
@@ -385,7 +388,7 @@
           },
           {
             "lead": "Court date?",
-            "text": "Go. In December 2026 hearings went on, on paper.",
+            "text": "Go. In December 2026 the clerk said every hearing would go ahead as scheduled, with the computers down.",
             "cites": [
               "wttw-courts",
               "govtech-courts"
@@ -584,9 +587,10 @@
       "lines": [
         {
           "lead": "We found no published routes.",
-          "text": "In 2017, the last time we found officials speaking about it, the city said it had a plan and kept updating it. About 660,000 people would have to get out at once, the expressways could take 180,000 cars in three hours, and planners would lean on Metra and the CTA.",
+          "text": "The city's plan for clearing downtown, in the 2007 copy we found, names no streets to take and no addresses for its meeting places. The way out is picked on the day, and people outside the danger area are to be told to stay indoors. In 2017 the city said it kept the plan up to date. About 660,000 people would have to get out at once, the expressways could take 180,000 cars in three hours, and planners would lean on Metra and the CTA.",
           "cites": [
-            "cbs-evac"
+            "cbs-evac",
+            "cbd-plan"
           ]
         },
         {
@@ -612,7 +616,7 @@
           ]
         },
         {
-          "lead": "Two have closed.",
+          "lead": "Two other hospitals have closed.",
           "text": "Weiss Memorial, in Uptown, in August 2025, and West Suburban, in Oak Park, in 2026. On December 11, 2026 the company that had planned to reopen them pulled out. If either was your nearest, choose another now.",
           "cites": [
             "closed-beckers",
@@ -730,6 +734,22 @@
       "date": "2026-12-17",
       "url": "https://www.nprillinois.org/illinois/2026-12-17/more-than-63-000-get-covered-illinois-customers-affected-in-security-breach-enrollment-for-coverage-extended",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "nbc-911-1217",
+      "publisher": "NBC Chicago",
+      "title": "Chicago pushes back as 911 dispatchers criticize new system rollout",
+      "date": "2026-12-17",
+      "url": "https://www.nbcchicago.com/news/local/chicago-takes-action-at-beleaguered-9-1-1-center-orders-employees-to-behave/4030754/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "nbc-911-1216",
+      "publisher": "NBC Chicago",
+      "title": "The untold story of Chicago's 911 system, and the funds spent to maintain it",
+      "date": "2026-12-16",
+      "url": "https://www.nbcchicago.com/news/local/the-untold-story-of-chicagos-9-1-1-dispatch-system/4030234/",
+      "checked": "2026-12-24"
     },
     {
       "id": "closed-beckers",
@@ -906,6 +926,14 @@
       "date": "2026-06-07",
       "url": "https://dailynorthwestern.com/2026/06/07/city/eths-closed-through-tuesday-due-to-ransomware-attack/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "isp-911",
+      "publisher": "Illinois State Police",
+      "title": "Statewide 9-1-1 Advisory Board annual report to the General Assembly",
+      "date": "2026-04-01",
+      "url": "https://isp.illinois.gov/Statewide911Division/GetFile/869a6b70-f893-4d53-8347-31174eef43a8",
+      "checked": "2026-12-24"
     },
     {
       "id": "closed-west",
@@ -1114,6 +1142,14 @@
       "date": "2017-09-07",
       "url": "https://www.cbsnews.com/chicago/news/does-chicago-have-evacuation-plan",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "cbd-plan",
+      "publisher": "City of Chicago",
+      "title": "Central Business District Evacuation Plan",
+      "date": "2007-05",
+      "url": "https://webapps1.chicago.gov/ChicagoAlertWeb/resources/pdf/CBD_Evac_Plan_final_30-5-07.pdf",
+      "checked": "2026-12-24"
     },
     {
       "id": "comptroller",

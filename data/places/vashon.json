@@ -2,7 +2,7 @@
   "id": "vashon",
   "name": "Vashon Island",
   "region": "King County, Washington",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "summary": "No bridge, no hospital, and one ferry route that matters most. What a cyberattack would change here, what it would not, and how to last three weeks.",
   "lead": "In 2023 an attack took down the state ferries' website and app, and the boats kept sailing. A short crew did more: on October 5, 2026 the north end lost its boats for most of a day. So plan for screens going dark and for boats not coming, and treat the second as the bigger risk.",
   "first": [
@@ -79,7 +79,7 @@
         "date": "2026-11-13",
         "when": "November 13 to December 5, 2026",
         "lead": "The county's court records",
-        "text": "The company behind the online court portal cut off access after attempted attacks. People filed by email, by fax or in person until it came back on December 5. Old passwords no longer work, so everyone has to set a new one.",
+        "text": "The clerk took the online court portal offline after the company behind it warned its customers around the country of attacks on portals like it. People filed by email, by fax or in person until it came back on December 5. Old passwords no longer work, so everyone has to set a new one.",
         "cites": [
           "kcscript-kiro",
           "kcscript-publicola",
@@ -90,7 +90,7 @@
         "date": "2026-10-05",
         "when": "October 5, 2026",
         "lead": "No boats: a short crew, not an attack",
-        "text": "Twenty-three engine-room workers called in sick, 13 of 18 state ferries were out of service that morning, and the north-end route closed until evening. Medical trips, grocery deliveries and staffing at the pharmacy were disrupted, and the fire district had no warning. The south-end boat still ran.",
+        "text": "Twenty-three engine-room workers called in sick, 13 of 18 state ferries were out of service that day, and the north-end route closed until evening. Medical trips, grocery deliveries and staffing at the pharmacy were disrupted, and the fire district had no warning. The south-end boat still ran.",
         "cites": [
           "beach-oct5",
           "kuow-oct5"
@@ -109,11 +109,12 @@
       {
         "date": "2026-06-15",
         "when": "June 15, 2026",
-        "lead": "911: technical trouble, cause not given",
-        "text": "On a Monday afternoon 911 calls were delayed or arrived without a location in nearly a dozen Washington counties. Arizona, Iowa and Texas had trouble the same day. King County appeared to be fine, and texts still went through.",
+        "lead": "911: trouble at the company that runs the state's network",
+        "text": "On a Monday afternoon 911 calls in about a dozen Washington counties were delayed or arrived without the caller's number or location, and some may not have gone through. Snohomish County's 911 center told its board in July that the trouble began inside that company, but not what went wrong there. Arizona, Iowa and Texas had trouble the same day. KIRO 7 reported that King County appeared to be fine and that texts still went through.",
         "cites": [
           "911-june",
-          "911-june-whatcom"
+          "911-june-whatcom",
+          "911-june-sno"
         ]
       },
       {
@@ -122,7 +123,8 @@
         "lead": "Washington State Ferries",
         "text": "The website, the app and the vessel map went down for several days. The boats kept sailing.",
         "cites": [
-          "wsf-marinelog"
+          "wsf-marinelog",
+          "wsdot-ss"
         ]
       }
     ],
@@ -169,13 +171,14 @@
         "line": "Trees cut it far more often than anything else",
         "runs": "Puget Sound Energy (PSE). Power reaches the island from both the east and the west.",
         "attack": "We found no US power cut caused by a cyberattack. Trees and snow did it twice here in December 2026 alone. On November 15, 2021 the whole island went dark for hours.",
-        "backup": "PSE says it can bring crews over without the ferry.",
+        "backup": "PSE says it can bring crews over without the ferry. After a storm passes it can take at least a day to give a first estimate.",
         "you": "Plan for several days without it. Report an outage to PSE at 888-225-5773.",
         "cites": [
           "beach-pse",
           "komo-2021",
           "beach-maury",
-          "vov"
+          "vov",
+          "snow-kiro"
         ]
       },
       {
@@ -271,7 +274,7 @@
         "expect": "stops",
         "line": "The nearest case is Highline, across the water: three days shut in 2024",
         "attack": "Highline could not manage its bus routes, take attendance or send emergency messages, so it closed. We found no attack on the island's own schools.",
-        "backup": "Highline opened again with no internet, and told its staff not to use school computers.",
+        "backup": "Highline said it would open on the fourth day with no internet, and told its staff not to use school computers.",
         "you": "Put two adults who live on the island on the pick-up list, in case you are across the water when the boats or the phones stop. Give the school your child's medicines and allergies on paper.",
         "cites": [
           "highline-geekwire",
@@ -416,10 +419,11 @@
       "text": "The fire district says a major one could cut the island off for weeks. VashonBePrepared's plan allows for 3 to 10 days without outside help after a disaster.",
       "do": [
         {
-          "text": "Drop, cover and hold on. Then stay put: your neighborhood group is the first help you will get.",
+          "text": "Drop, cover and hold on. Near the water, go uphill next: see Tsunami below. Anywhere else, stay put. Your neighborhood group is the first help you will get.",
           "cites": [
             "usgs-quake",
-            "vbp-nero"
+            "vbp-nero",
+            "vbp-tsunami"
           ]
         }
       ],
@@ -434,9 +438,38 @@
       ]
     },
     {
+      "id": "tsunami",
+      "name": "Tsunami",
+      "text": "VashonBePrepared says a big quake on any of three faults could send one here. From the Seattle and Tacoma faults the waves would come almost at once. From the one off the coast they would take a few hours and could be 9 to 16 feet high.",
+      "do": [
+        {
+          "text": "Near the water, the shaking is your warning, so do not wait for an alert. If it is strong and lasts 20 seconds or more, hold on until it stops, then walk uphill and inland at once. Leave the car.",
+          "cites": [
+            "vbp-tsunami",
+            "dnr-tsunami"
+          ]
+        },
+        {
+          "text": "Stay up there until officials say it is clear. The first wave is usually not the largest.",
+          "cites": [
+            "vbp-tsunami"
+          ]
+        },
+        {
+          "text": "Find out now whether your home is at least 100 feet above sea level. If it is not, walk your way uphill once.",
+          "cites": [
+            "vbp-tsunami"
+          ]
+        }
+      ],
+      "cites": [
+        "vbp-tsunami"
+      ]
+    },
+    {
       "id": "storms",
       "name": "Winter storms and outages",
-      "text": "On December 20, 2026 snow cut power to more than 2,000 customers on Maury Island and the south end. Twelve days earlier one tree had put more than 1,500 in the dark.",
+      "text": "On December 20, 2026 snow cut power to more than 2,000 customers on Maury Island and the south end. Three days later about 45,000 PSE customers around the region were still out. Twelve days before the snow, one tree had put more than 1,500 in the dark here.",
       "do": [
         {
           "text": "Never heat a home with a gas oven, a grill or a camp stove. Run a generator outside only, at least 20 feet from the house, with the exhaust pointed away.",
@@ -453,7 +486,8 @@
       ],
       "cites": [
         "vov",
-        "beach-maury"
+        "beach-maury",
+        "snow-kiro"
       ]
     },
     {
@@ -708,6 +742,14 @@
   ],
   "sources": [
     {
+      "id": "snow-kiro",
+      "publisher": "KIRO 7, on Yahoo News",
+      "title": "WA power outages linger into day 4 as more than 50,000 remain in the dark",
+      "date": "2026-12-23",
+      "url": "https://www.yahoo.com/news/weather-news/articles/wa-power-outages-linger-day-152635887.html",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "vov",
       "publisher": "Voice of Vashon",
       "title": "Alerts and news",
@@ -826,6 +868,14 @@
       "date": "2026-07-30",
       "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/422e63c",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "911-june-sno",
+      "publisher": "Snohomish County 911",
+      "title": "Board meeting packet, July 16, 2026: June 15th 911 Service Impairment",
+      "date": "2026-07-16",
+      "url": "https://sno911.org/wp-content/uploads/2026/07/SNO911-Board-Meeting-Packet-7.16.2026.pdf",
+      "checked": "2026-12-24"
     },
     {
       "id": "beach-helipad",
@@ -964,6 +1014,22 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "wsdot-ss",
+      "publisher": "StateScoop",
+      "title": "Washington state transportation services partially restored after cyberattack",
+      "date": "2023-11-09",
+      "url": "https://statescoop.com/washington-state-cyberattack-transportation-department/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "dnr-tsunami",
+      "publisher": "Washington Department of Natural Resources",
+      "title": "Seattle Fault tsunami study",
+      "date": "2022-07-07",
+      "url": "https://dnr.wa.gov/node/39417",
+      "checked": "2026-12-23"
+    },
+    {
       "id": "beach-pse",
       "publisher": "Vashon-Maury Island Beachcomber",
       "title": "Powerless in winter: how PSE deals with outages on Vashon",
@@ -1097,6 +1163,14 @@
       "title": "Cyber attack suspected in Erie County 911 failure Sunday night",
       "date": "",
       "url": "https://www.erienewsnow.com/story/47547602/cyber-attack-suspected-in-erie-county-911-failure-sunday-night",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "vbp-tsunami",
+      "publisher": "VashonBePrepared",
+      "title": "Tsunamis",
+      "date": "",
+      "url": "https://vashonbeprepared.org/hazard/tsunamis/",
       "checked": "2026-12-24"
     }
   ]

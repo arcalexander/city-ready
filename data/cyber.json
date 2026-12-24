@@ -1,6 +1,6 @@
 {
   "note": "The page 'If a cyberattack takes services down' (#/cyber): what past attacks stopped, what kept working, and what a household does about it. A side page like sky.json: it is not a section, has no tick boxes and is counted nowhere. A line is {lead, text, cites, actions}: `cites` name entries in this file's own `sources` list or in sources.json, and `actions` link to actions that own the job. `services[].expect` is one of runs, slows or stops, and is this site's reading of past cases, which the page says. `cases` is the evidence, newest first. Everything dated here was opened on the `checked` date, or on the date a source gives for itself.",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "title": "If a cyberattack takes services down",
   "short": "Cyberattacks",
   "kicker": "Computers down, town still running",
@@ -63,9 +63,10 @@
       },
       {
         "lead": "What it did to people.",
-        "text": "Money came late. Kansas took its unemployment site down on December 8 and began paying again two weeks later. On December 23 it still could not take a new claim, some people had not been paid, and the state said bank details and Social Security numbers going back to 2018 had probably been taken.",
+        "text": "Money came late. In Michigan some home caregivers paid through the state missed their December 11 pay. Kansas took its unemployment site down on December 8 and began paying again two weeks later. On December 23 it still could not take a new claim, some people had not been paid, and the state said bank details and Social Security numbers going back to 2018 had probably been taken.",
         "cites": [
-          "kr-ui"
+          "kr-ui",
+          "sigma-care"
         ]
       },
       {
@@ -86,7 +87,7 @@
       },
       {
         "lead": "What comes next.",
-        "text": "Nobody knows. An analyst at the Center for Internet Security expects at least a rough three to six months in 2027, and other experts warn that water, power and 911 could be hit. What a household does about it is the same either way, and it is the list below.",
+        "text": "Nobody knows. An analyst at the Center for Internet Security expects a rough three to six months in 2027 at the least, and perhaps the whole year. Other experts warn that water, power and 911 could be hit. What a household does about it is the same either way, and it is the list below.",
         "cites": [
           "stateline-16"
         ]
@@ -120,7 +121,7 @@
       "name": "Water",
       "expect": "runs",
       "line": "Usually keeps flowing, run by hand. Listen for a boil notice",
-      "attack": "Attackers reach the small computers that open valves and start pumps. From late July 2026 they went after more than 100 water systems in 12 states. The FBI said the effects included lost pressure and flooding. When pressure drops, untreated ground water can get into the pipes.",
+      "attack": "Attackers reach the small computers that open valves and start pumps. In late July 2026 they went after more than 100 water systems in 12 states, by the federal count, and NPR has since put it in the hundreds. The FBI said the effects included lost pressure and flooding. When pressure drops, untreated ground water can get into the pipes. In December the security firm Dragos reported that the attackers had also started pumps, shut off alarms and moved limits outside the safe range. NPR said there was no evidence that any of it made the water dangerous.",
       "backup": "Crews unplug the computers and work the valves themselves. Minot, North Dakota ran its plant by hand for 16 hours in March 2026, and the water stayed safe. The public heard about it more than two weeks later.",
       "you": "Keep water stored before anything happens. If the pressure falls, do not drink from the tap until you hear it is safe. Boil, do not drink and do not use are three different notices, and boiling answers only the first.",
       "cites": [
@@ -129,7 +130,9 @@
         "cisa-water",
         "minot",
         "cdc-water-advisories",
-        "minot-mdn"
+        "minot-mdn",
+        "npr-water",
+        "bc-turntag"
       ]
     },
     {
@@ -137,7 +140,7 @@
       "name": "Power",
       "expect": "runs",
       "line": "We found no US power cut caused by a cyberattack",
-      "attack": "The clearest case is abroad. On December 23, 2015 attackers opened the breakers at more than 50 substations in Ukraine, and about 225,000 customers lost power for about six hours. Two newer attacks put nobody in the dark. One broke the remote controls of more than 30 wind and solar farms in Poland on December 29, 2025. The other shut a small British power plant for four days in July 2026, and the government said the wider grid was never at risk. In the United States we looked for a power cut caused by a cyberattack and found none, up to December 23, 2026.",
+      "attack": "The clearest case is abroad. On December 23, 2015 attackers opened the breakers at more than 50 substations in Ukraine, and about 225,000 customers lost power for about six hours. Two newer attacks put nobody in the dark. One broke the remote controls of more than 30 wind and solar farms in Poland on December 29, 2025. The other shut a small British power plant for four days in July 2026, and the government said the wider grid was never at risk. In the United States we looked for a power cut caused by a cyberattack and found none, up to December 24, 2026. When ransomware got into the power and water company in Lansing, Michigan in April 2016, it reached only the office computers, and neither service was interrupted.",
       "backup": "In Ukraine, engineers drove to the substations and worked the breakers by hand, and were still doing it two months later. Here, about 200 power and gas companies have agreed to help each other rebuild their computers after an attack.",
       "you": "Get ready for a storm outage and you are ready for this one. Nothing on the list changes.",
       "cites": [
@@ -147,7 +150,8 @@
         "uk-hns",
         "dragos",
         "appa",
-        "uk-dive"
+        "uk-dive",
+        "lansing-sw"
       ]
     },
     {
@@ -155,9 +159,9 @@
       "name": "Hospitals and pharmacies",
       "expect": "slows",
       "line": "Emergency rooms stay open, on paper. Clinics and portals close",
-      "attack": "Orlando Health, a group of 28 hospitals, lost phone lines and went back to paper charts on about December 20, 2026, and one station reported eight-hour waits in its emergency rooms. A small hospital in New Hampshire whose systems failed on November 8 sent ambulances elsewhere until December 18, while its emergency room stayed open. The University of Mississippi Medical Center closed its clinics on February 19, 2026, and they ran normally again on March 2. Its hospitals and emergency rooms never closed. When Ascension was hit in May 2024, records, some phones and test orders went down at its hospitals in 11 states and Washington, DC for about five weeks, and some ambulances were sent elsewhere. When the billing firm Change Healthcare was hit in February 2024, many pharmacies could not send claims to insurers, and some patients paid the whole price or went without for days.",
+      "attack": "Orlando Health, a group of 28 hospitals, lost phone lines and went back to paper charts on about December 20, 2026, and one station reported eight-hour waits in its emergency rooms. A small hospital in New Hampshire whose systems failed on November 8 sent ambulances elsewhere until December 18, while its emergency room stayed open. The University of Mississippi Medical Center closed its clinics on February 19, 2026, and they ran normally again on March 2. Its hospitals and emergency rooms never closed. When Ascension was hit in May 2024, records, some phones and test orders went down at its hospitals in 11 states and Washington, DC for about five weeks, and some ambulances were sent elsewhere. When the billing firm Change Healthcare was hit in February 2024, many pharmacies could not send claims to insurers, and some patients paid the whole price or went without for days. Doctors' offices rent their software too. AdvancedMD, which more than 65,000 practitioners use, shut down over a security concern on December 17, 2026, and charts and prescriptions began to come back on December 22.",
       "backup": "Paper charts, with orders and test results passed on without the computers. It works, and it is slow: a doctor at one Ascension hospital said tests that take 15 to 20 minutes took 90.",
-      "you": "Go to the emergency room if you need it. Bring a list of your medicines with doses and prescription numbers, or the bottles, and your doctors' names. Refill a week early, every time.",
+      "you": "Go to the emergency room if you need it. Bring a list of your medicines with doses and prescription numbers, or the bottles, and your doctors' names. Refill a week early, every time. If you have a scan coming up, get the order on paper. Orlando Health's imaging centers needed that or a call from the doctor. Print the test results you may need: one Maryland hospital group's patient portal was out for four weeks in September 2026.",
       "cites": [
         "orlando-md",
         "orlando-hipaa",
@@ -167,7 +171,10 @@
         "change-uhg",
         "change-axios",
         "keene-monadnock",
-        "becker-monadnock"
+        "becker-monadnock",
+        "gazette-advancedmd",
+        "advancedmd-log",
+        "orlando-hsc"
       ]
     },
     {
@@ -190,8 +197,8 @@
       "name": "Banks, cards and pay",
       "expect": "slows",
       "line": "One bank or card company can be dark for two weeks. Cash still works",
-      "attack": "Hilltop Bank in Wyoming unplugged itself on September 8, 2026 after what it called a cybersecurity incident. Its app and website were out for about two weeks and scheduled payments did not go out. Card companies fail the same way: BridgePay went down on February 5, 2026 and was still being rebuilt on February 24. When the billing company CSG was hit that December, the water utility in Washington, DC could not print or show bills. Its water was fine.",
-      "backup": "Hilltop's debit cards and cash machines kept working, up to $1,000 a day. Elsewhere it was cash and checks. Hilltop promised to repay late fees, and the DC utility stopped late fees and shutoffs.",
+      "attack": "Hilltop Bank in Wyoming had trouble on September 8, 2026 and unplugged itself that night over what it called a cybersecurity incident. Its app and website were out for about two weeks and scheduled payments did not go out. Card companies fail the same way: BridgePay went down on February 5, 2026 and was still being rebuilt on February 24. When the billing company CSG was hit that December, the water utility in Washington, DC could not print or show bills. Its water was fine.",
+      "backup": "Hilltop's debit cards and cash machines kept working, up to $1,000 a day, and a town that banked there paid its staff with paper checks. Elsewhere it was cash and checks. Hilltop promised to repay late fees, and the DC utility stopped late fees and shutoffs.",
       "you": "Keep small bills at home and a card from a second bank. While a bank is out, write down what you spend: Hilltop's balances came back before the missing charges did. If a website will not take a payment, mail a check, keep proof, and ask for any late fee to be dropped.",
       "cites": [
         "hilltop-csd",
@@ -200,7 +207,8 @@
         "bridgepay-record",
         "csg",
         "dcwater",
-        "ready-financial"
+        "ready-financial",
+        "hilltop-oil"
       ]
     },
     {
@@ -208,13 +216,14 @@
       "name": "Getting around",
       "expect": "slows",
       "line": "Planes, boats and trains move. Screens, bags and tickets may not",
-      "attack": "Seattle-Tacoma airport was hit on August 24, 2024. Flights kept going, but more than 7,000 bags were moved by hand, kiosks and Wi-Fi were out for 11 days and some screens for 18.",
+      "attack": "Seattle-Tacoma airport was hit on August 24, 2024. Flights kept going, but more than 7,000 bags were moved by hand, kiosks and Wi-Fi were out for 11 days and some screens for 18. Air traffic control can stop too, with no attack behind it. On November 13, 2026 a fault in the FAA's own network held planes on the ground across the country for more than four hours. The FAA said it had no sign of an attack.",
       "backup": "Handwritten bag tags and boarding passes. The airlines and air traffic control run on their own systems.",
-      "you": "Get your boarding pass in the airline's own app and print it too. Carry your bag on. Arrive early.",
+      "you": "Check your flight before you leave home. The FAA posts airport delays at nasstatus.faa.gov. Get your boarding pass in the airline's own app and print it too. Carry your bag on. Arrive early.",
       "cites": [
         "sea-archive",
         "sea-lyttle",
-        "sea-ai"
+        "sea-ai",
+        "faa-1113"
       ]
     },
     {
@@ -222,7 +231,7 @@
       "name": "Food and fuel",
       "expect": "slows",
       "line": "Thin shelves or dry pumps for a week or two, made worse by a rush",
-      "attack": "Colonial Pipeline shut down on May 7, 2021 and was back to normal on May 15. In between, drivers filled up all at once, and about 7 in 10 gas stations in North Carolina ran out. When the grocery supplier UNFI was hit on June 5, 2025, some stores ran short, and its main systems took three weeks to come back.",
+      "attack": "Colonial Pipeline shut down on May 7, 2021 and was back to normal on May 15. In between, drivers filled up all at once, and about 7 in 10 gas stations in North Carolina ran out. When the grocery supplier UNFI was hit on June 5, 2025, some stores ran short, and its main systems took three weeks to come back. In Europe attackers have gone for the freezers. On October 12, 2026 they heated the refrigerators in about 700 French supermarkets for about six hours, and the fresh and frozen food was thrown out. Stores in at least five more countries had trouble like it by early November, and US agencies warned grocers here. We found no report of it happening in an American store.",
       "backup": "Trucks, other suppliers and pen and paper.",
       "you": "Keep the tank half full and three days of food at home as a habit, and stay home on the night everyone else goes.",
       "cites": [
@@ -231,7 +240,9 @@
         "unfi-ij",
         "unfi-strib",
         "unfi-ir",
-        "unfi-gd"
+        "unfi-gd",
+        "ap-freezers",
+        "hns-freezers"
       ]
     },
     {
@@ -335,7 +346,8 @@
           "lead": "Write down what you spend.",
           "text": "When a bank comes back, its balance may not yet count what you bought while it was down.",
           "cites": [
-            "hilltop-csd"
+            "hilltop-csd",
+            "hilltop-oil"
           ],
           "actions": [
             "MD-13"
@@ -377,7 +389,7 @@
       "lines": [
         {
           "lead": "Go to court if you have a date.",
-          "text": "In Cook County hearings went ahead as planned. In Omaha a judge took the urgent ones first. Unless the court says yours is off, go.",
+          "text": "In Cook County the clerk said hearings would go ahead as scheduled. In Omaha a judge took the urgent ones first. Unless the court says yours is off, go.",
           "cites": [
             "omaha-wowt",
             "wttw-courts"
@@ -438,10 +450,11 @@
     },
     {
       "lead": "They call for help.",
-      "text": "The FBI, the state and sometimes the National Guard. In December 2026 Maryland and Missouri declared emergencies, and Maryland and Virginia called in Guard computer specialists.",
+      "text": "The FBI, the state and sometimes the National Guard. In December 2026 Maryland, Missouri and Kansas declared emergencies, and Maryland and Virginia called in Guard computer specialists.",
       "cites": [
         "omaha-record",
-        "ap-ui"
+        "ap-ui",
+        "kr-ui"
       ]
     },
     {
@@ -610,6 +623,13 @@
       ]
     },
     {
+      "lead": "On unemployment benefits? Look at your claim.",
+      "text": "Check that the email and the bank account on it are still yours, and tell the state about any change you did not make. In the December 2026 attacks an unusual number of both were changed.",
+      "cites": [
+        "msisac-ui"
+      ]
+    },
+    {
       "lead": "Updates on,",
       "text": "for phones, computers and the router.",
       "cites": [
@@ -631,10 +651,11 @@
       "where": "Orlando Health, 28 hospitals",
       "stopped": "Phones, the patient portal, some surgeries",
       "kept": "Emergency rooms, on paper, with long waits",
-      "lasted": "Still going on December 23. The cause had not been given",
+      "lasted": "Still going on December 24, with no cause or end date given",
       "cites": [
         "orlando-md",
-        "orlando-hipaa"
+        "orlando-hipaa",
+        "orlando-hsc"
       ]
     },
     {
@@ -643,10 +664,22 @@
       "where": "CSG, a national billing company",
       "stopped": "Online bill payments for towns, utilities and landlords",
       "kept": "The water, power and service being billed for",
-      "lasted": "Still coming back in stages on December 22",
+      "lasted": "Still coming back in stages on December 23",
       "cites": [
         "csg",
         "dcwater"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "when": "December 17, 2026",
+      "where": "AdvancedMD, software for doctors' offices",
+      "stopped": "Charts, schedules, billing and electronic prescriptions",
+      "kept": "Office visits, with paper prescriptions",
+      "lasted": "Charts and prescriptions began to come back on December 22",
+      "cites": [
+        "gazette-advancedmd",
+        "advancedmd-log"
       ]
     },
     {
@@ -666,13 +699,14 @@
       "date": "2026-12-08",
       "when": "December 8, 2026",
       "where": "CGI, which runs payment systems for several states",
-      "stopped": "State payments to workers and suppliers",
-      "kept": "Most paychecks; up to 7,500 in Illinois were expected a day late",
-      "lasted": "About three days in Illinois, a week or more in Colorado",
+      "stopped": "State payments to workers and suppliers, and in Michigan to some home caregivers",
+      "kept": "Most state workers' paychecks; up to 7,500 in Illinois were expected a day late",
+      "lasted": "About three days in Illinois, five in Michigan, a week or more in Colorado",
       "cites": [
         "cni-sams",
         "cbs-core",
-        "stateline-14"
+        "stateline-14",
+        "sigma-care"
       ]
     },
     {
@@ -693,7 +727,7 @@
       "when": "November 26, 2026",
       "where": "Cook County courts, Illinois",
       "stopped": "E-filing and the court records portal",
-      "kept": "Hearings, on paper",
+      "kept": "Hearings, by the clerk's account, with filing on paper",
       "lasted": "About three weeks",
       "cites": [
         "clerk-restored",
@@ -725,6 +759,17 @@
       ]
     },
     {
+      "date": "2026-10-12",
+      "when": "October 12, 2026",
+      "where": "About 700 supermarkets, France",
+      "stopped": "Refrigerators and freezers, which were turned to heat overnight",
+      "kept": "The rest of the country's 10,000 supermarkets",
+      "lasted": "About six hours. The food inside was thrown out",
+      "cites": [
+        "ap-freezers"
+      ]
+    },
+    {
       "date": "2026-09-08",
       "when": "September 8 to 11, 2026",
       "where": "Springfield schools, Massachusetts",
@@ -745,7 +790,8 @@
       "lasted": "Two weeks",
       "cites": [
         "hilltop-csd",
-        "hilltop-0909"
+        "hilltop-0909",
+        "hilltop-oil"
       ]
     },
     {
@@ -770,7 +816,8 @@
       "cites": [
         "nbc-water",
         "record-water",
-        "cisa-water"
+        "cisa-water",
+        "bc-turntag"
       ]
     },
     {
@@ -952,6 +999,14 @@
   ],
   "sources": [
     {
+      "id": "orlando-hsc",
+      "publisher": "healthsystemCIO",
+      "title": "Orlando Health cyber event disrupts systems and phones, leaving imaging centers to rely on paper or verbal orders",
+      "date": "2026-12-24",
+      "url": "https://healthsystemcio.com/2026/12/24/orlando-health-cyber-event/",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "kr-ui",
       "publisher": "Kansas Reflector",
       "title": "Some Kansans go without unemployment payments ahead of holidays as state recovers from data breach",
@@ -992,6 +1047,14 @@
       "checked": "2026-12-24"
     },
     {
+      "id": "csg",
+      "publisher": "CSG",
+      "title": "CSG service update",
+      "date": "2026-12-23",
+      "url": "https://www.csgi.com/csg-service-update",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "omaha-1011",
       "publisher": "10/11 NOW (WOWT)",
       "title": "Cyberattack on Omaha, Douglas County was ransomware, officials say",
@@ -1000,11 +1063,19 @@
       "checked": "2026-12-23"
     },
     {
-      "id": "csg",
-      "publisher": "CSG",
-      "title": "CSG service update",
+      "id": "gazette-advancedmd",
+      "publisher": "The Gazette",
+      "title": "US healthcare technology outage hits Pikes Peak providers",
       "date": "2026-12-22",
-      "url": "https://www.csgi.com/csg-service-update",
+      "url": "https://gazette.com/2026/12/22/u-s-healthcare-technology-outage-hits-pikes-peak-providers/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "advancedmd-log",
+      "publisher": "AdvancedMD",
+      "title": "Status page: updates of December 17 to 22, 2026",
+      "date": "2026-12-22",
+      "url": "https://status.advancedmd.com/",
       "checked": "2026-12-23"
     },
     {
@@ -1120,6 +1191,14 @@
       "checked": "2026-12-24"
     },
     {
+      "id": "sigma-care",
+      "publisher": "The Detroit News, on Yahoo News",
+      "title": "Michigan caregiver pay disrupted after accounting system goes offline",
+      "date": "2026-12-16",
+      "url": "https://www.yahoo.com/news/us/articles/michigan-caregiver-pay-disrupted-accounting-000359431.html",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "uk-bis",
       "publisher": "BankInfoSecurity",
       "title": "Britain accuses Russia of cyberattack on energy sector",
@@ -1168,6 +1247,30 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "bc-turntag",
+      "publisher": "BleepingComputer",
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "date": "2026-12-10",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "msisac-ui",
+      "publisher": "Center for Internet Security",
+      "title": "Cyber attacks targeting state unemployment insurance systems disrupt benefit services",
+      "date": "2026-12-10",
+      "url": "https://portal.cisecurity.org/-/jssmedia/project/cisecurity/community-portal/emerging-threats/executive-threat-brief/12102026---ms-isac---executive-threat-brief---cyber-attacks-targeting-state-unemployment-insurance-systems.pdf",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "npr-water",
+      "publisher": "NPR, on WMUK",
+      "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+      "date": "2026-12-09",
+      "url": "https://www.wmuk.org/npr-news/2026-12-09/hacks-on-water-facilities-more-widespread-than-previously-thought-new-research-finds",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "vtdigger",
       "publisher": "VTDigger",
       "title": "Emergency responders turn to pen and paper during cyberthreat-related outage of key software",
@@ -1182,6 +1285,30 @@
       "date": "2026-12-01",
       "url": "https://news.wttw.com/node/55523",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "faa-1113",
+      "publisher": "Federal Aviation Administration",
+      "title": "Nationwide ground stop: questions and answers",
+      "date": "2026-11-15",
+      "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "ap-freezers",
+      "publisher": "Associated Press, on OPB",
+      "title": "France blames Iran for a cyberattack that heated supermarket refrigerators",
+      "date": "2026-11-09",
+      "url": "https://www.opb.org/article/2026/11/09/france-blames-iran-for-a-cyberattack-that-heated-supermarket-refrigerators/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "hns-freezers",
+      "publisher": "Help Net Security",
+      "title": "US agencies warn attackers are targeting refrigeration systems that protect food and medicine",
+      "date": "2026-11-06",
+      "url": "https://www.helpnetsecurity.com/2026/11/06/cyberattacks-refrigeration-systems-cisa-fbi/",
+      "checked": "2026-12-24"
     },
     {
       "id": "jerome-kmvt",
@@ -1230,6 +1357,14 @@
       "date": "2026-09-09",
       "url": "https://cowboystatedaily.com/2026/09/09/hilltop-bank-suffers-cybersecurity-incident-unplugs-from-internet/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "hilltop-oil",
+      "publisher": "Oil City News, in County 10",
+      "title": "Hilltop Bank restores personal, business banking services",
+      "date": "2026-09",
+      "url": "https://county10.com/hilltop-bank-restores-personal-business-banking-services/",
+      "checked": "2026-12-24"
     },
     {
       "id": "nbc-water",
@@ -1526,6 +1661,14 @@
       "date": "2021-05-12",
       "url": "https://www.wfae.org/nation-world/2021-05-12/colonial-pipeline-restarts-theres-no-need-to-panic-buy-gas-and-never-was",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "lansing-sw",
+      "publisher": "SecurityWeek",
+      "title": "Michigan power and water utility hit by ransomware attack",
+      "date": "2016-05-03",
+      "url": "https://www.securityweek.com/michigan-power-and-water-utility-hit-ransomware-attack/",
+      "checked": "2026-12-24"
     },
     {
       "id": "sea-archive",

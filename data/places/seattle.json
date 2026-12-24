@@ -2,9 +2,9 @@
   "id": "seattle",
   "name": "Seattle",
   "region": "King County, Washington",
-  "checked": "2026-12-23",
-  "summary": "The airport, the public library, the county court records and the toll system have each been hit since 2024. What failed, what kept working, and what to do.",
-  "lead": "The city says it has yet to see a large-scale attack. Its airport and its library were hit in 2024, and the county's court records and the state's toll system in November 2026. Each time the planes, the branches, the hearings and the road kept going, and the screens did not.",
+  "checked": "2026-12-24",
+  "summary": "The airport, the public library, the county court website and the toll system have each gone down since 2024 over an attack or the threat of one. What failed, what kept working, and what to do.",
+  "lead": "The city says it has yet to see a large-scale attack. Its airport and its library were hit in 2024. In November 2026 the county's court website was shut down after a warning, and the state's toll accounts after an attempted break-in. Each time the planes, the branches, the hearings and the road kept going, and the screens did not.",
   "first": [
     {
       "lead": "Sign up for both alert systems.",
@@ -104,29 +104,31 @@
         "date": "2026-11-13",
         "when": "November 13 to December 5, 2026",
         "lead": "The county's court records",
-        "text": "The company behind the KC Script portal cut off access after attempted attacks. The clerk said the portal itself was not hacked. People filed by email, by fax or in person until it came back on December 5. Old passwords no longer work, so everyone has to set a new one. The city's portal for records requests, run by another company, also went down, on November 30.",
+        "text": "The clerk took the KC Script portal offline after the company behind it warned its customers around the country of attacks on portals like it. The clerk said the portal itself was not hacked. People filed by email, by fax or in person until it came back on December 5. Old passwords no longer work, so everyone has to set a new one. The city's portal for records requests, run by another company, also went down, on November 30. The same company's database of city laws and meeting agendas was out from the weekend of December 5 until the evening of December 8, after what the company called suspicious activity.",
         "cites": [
           "kcscript-kiro",
           "kcscript-govtech",
           "kcscript-publicola",
-          "kcscript-clerk"
+          "kcscript-clerk",
+          "publicola-1209"
         ]
       },
       {
         "date": "2026-06-15",
         "when": "June 15, 2026",
-        "lead": "911: technical trouble, cause not given",
-        "text": "On a Monday afternoon 911 calls were delayed or arrived without a location in nearly a dozen Washington counties. It began soon after 2:30, and the lines were back by about 6:30. Arizona, Iowa and Texas had trouble the same day. Whatcom County sent phones an alert with a direct number for its dispatchers. Seattle and King County appeared to be fine, and texts to 911 still went through.",
+        "lead": "911: trouble at the company that runs the state's network",
+        "text": "911 calls in about a dozen Washington counties were delayed or arrived without the caller's number or location, and some may not have gone through. It began before 2:30 on a Monday afternoon, and most lines were back by about 6:30. Snohomish County's 911 center moved its calls to its ten-digit lines until the next morning, and Whatcom County sent phones an alert with a direct number. The Snohomish center told its board in July that the trouble began inside that company, but not what went wrong there. Arizona, Iowa and Texas had trouble the same day. KIRO 7 reported that Seattle and King County appeared to be fine and that texts to 911 still went through.",
         "cites": [
           "911-june",
-          "911-june-whatcom"
+          "911-june-whatcom",
+          "911-june-sno"
         ]
       },
       {
         "date": "2024-09-09",
         "when": "September 9 to 11, 2024",
         "lead": "Highline schools",
-        "text": "The district just south of the city, with about 17,500 students, closed for three days and then opened with no internet. It was later called ransomware. Months afterward the district said Social Security numbers, bank details and student records had been exposed.",
+        "text": "The district just south of the city, with about 17,500 students, closed for three days and said it would open on the fourth with no internet. It was later called ransomware. Months afterward the district said Social Security numbers, bank details and student records had been exposed.",
         "cites": [
           "highline-geekwire",
           "highline-cascade",
@@ -169,7 +171,8 @@
         "lead": "Washington State Ferries",
         "text": "The website, the app and the vessel map went down for several days. The boats kept sailing.",
         "cites": [
-          "wsf-marinelog"
+          "wsf-marinelog",
+          "wsdot-ss"
         ]
       }
     ],
@@ -221,7 +224,8 @@
           "cl-restore",
           "cl-phone",
           "pse-gas",
-          "snow-nacionale"
+          "snow-nacionale",
+          "snow-kiro"
         ]
       },
       {
@@ -309,7 +313,7 @@
         "line": "Highline, just south of the city, shut for three days in 2024",
         "runs": "Seattle Public Schools in the city. Each suburb has a district of its own.",
         "attack": "Highline could not manage its bus routes, take attendance or send emergency messages, so it closed. We found no attack that shut Seattle's own schools.",
-        "backup": "Highline opened again with no internet, and told its staff not to use school computers.",
+        "backup": "Highline said it would open on the fourth day with no internet, and told its staff not to use school computers.",
         "you": "Work out who looks after the children if school is shut for days, and put two adults besides you on the pick-up list. Give the school their medicines and allergies on paper. Look for news of a closing on local radio too, because the school's own messages may be the thing that is down.",
         "cites": [
           "highline-geekwire",
@@ -416,10 +420,11 @@
     "plan": [
       {
         "lead": "The city.",
-        "text": "Its hazard page says manual backups still exist for transportation, water and power, and that service would be worse on them. Its longer analysis calls a more sophisticated attempt only a matter of time and says the city keeps spare data centers in Spokane and Tukwila. That analysis has no date, and its newest examples are from 2018.",
+        "text": "Its hazard page says manual backups still exist for transportation, water and power, and that service would be worse on them. Its longer analysis calls a more sophisticated attempt only a matter of time and says the city keeps spare data centers in Spokane and Tukwila. That analysis has no date, and its newest examples are from 2018. In November 2026 the city's technology chief told KUOW of confidence in its security center, and said the city can no longer rely on the federal information it used to get.",
         "cites": [
           "seattle-cyber",
-          "shiva-cyber"
+          "shiva-cyber",
+          "kuow-cto"
         ]
       },
       {
@@ -431,6 +436,12 @@
       }
     ],
     "unknown": [
+      {
+        "text": "Whether the city has a plan for the day a supplier's system goes down. A reporter who asked the mayor's office in December 2026 was sent a link to a stopgap page.",
+        "cites": [
+          "publicola-1209"
+        ]
+      },
       {
         "text": "When the city's portal for records requests came back. It was still down on December 1, 2026.",
         "cites": [
@@ -477,7 +488,7 @@
       "text": "State modelers looked at a magnitude 7.5 quake on the Seattle Fault. Waves would reach Alki and the Elliott Bay shore in under three minutes and flood some places more than 20 feet deep.",
       "do": [
         {
-          "text": "Near the water, the shaking is the only warning. Hold on until it stops, then walk to high ground at once.",
+          "text": "Near the water, the shaking is your warning, so do not wait for an alert. Hold on until it stops, then walk to high ground at once.",
           "cites": [
             "dnr-tsunami"
           ]
@@ -490,7 +501,7 @@
     {
       "id": "storms",
       "name": "Snow, wind and long outages",
-      "text": "The December 20, 2026 snow cut power to nearly 500,000 customers in the region at one point. PSE called the repair a multi-day effort.",
+      "text": "The December 20, 2026 snow cut power to nearly 500,000 customers in the region at one point. PSE called the repair a multi-day effort. On December 23, the fourth day, more than 50,000 customers in the state were still out, most of them in King County.",
       "do": [
         {
           "text": "Treat every downed wire as live: stay 35 feet away and call 911. Never heat a home with a gas oven, a grill or a camp stove. Run a generator outside only, at least 20 feet from the house, with the exhaust pointed away.",
@@ -508,7 +519,8 @@
       ],
       "cites": [
         "snow-komo",
-        "snow-nacionale"
+        "snow-nacionale",
+        "snow-kiro"
       ]
     },
     {
@@ -728,6 +740,14 @@
   ],
   "sources": [
     {
+      "id": "snow-kiro",
+      "publisher": "KIRO 7, on Yahoo News",
+      "title": "WA power outages linger into day 4 as more than 50,000 remain in the dark",
+      "date": "2026-12-23",
+      "url": "https://www.yahoo.com/news/weather-news/articles/wa-power-outages-linger-day-152635887.html",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "snow-komo",
       "publisher": "KOMO News",
       "title": "Power crews race to reconnect customers after snowstorm",
@@ -766,6 +786,14 @@
       "date": "2026-12-11",
       "url": "https://mynorthwest.com/local/tacoma-website-back-online/4311105",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "publicola-1209",
+      "publisher": "PubliCola",
+      "title": "New poll tests conservative ballot measures; another city system out for days due to \"security issue\"",
+      "date": "2026-12-09",
+      "url": "https://publicola.com/2026/12/09/new-poll-tests-conservative-ballot-measures-including-police-drones-another-city-system-out-for-days-due-to-security-issue/",
+      "checked": "2026-12-24"
     },
     {
       "id": "kcscript-clerk",
@@ -840,6 +868,14 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "kuow-cto",
+      "publisher": "KUOW",
+      "title": "Is Seattle prepared for a cyberattack?",
+      "date": "2026-11-20",
+      "url": "https://www.kuow.org/topics/soundside/2026-11-20/is-seattle-prepared-for-a-cyberattack",
+      "checked": "2026-12-24"
+    },
+    {
       "id": "hubs-resilience",
       "publisher": "Resilience.org",
       "title": "How Seattle's emergency hubs build a disaster-prepared community",
@@ -862,6 +898,14 @@
       "date": "2026-08-10",
       "url": "https://www.kqed.org/news/12094482/suisun-city-declares-state-of-emergency-after-cyberattack",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "911-june-sno",
+      "publisher": "Snohomish County 911",
+      "title": "Board meeting packet, July 16, 2026: June 15th 911 Service Impairment",
+      "date": "2026-07-16",
+      "url": "https://sno911.org/wp-content/uploads/2026/07/SNO911-Board-Meeting-Packet-7.16.2026.pdf",
+      "checked": "2026-12-24"
     },
     {
       "id": "alertseattle",
@@ -1030,6 +1074,14 @@
       "date": "2023-11-13",
       "url": "https://www.marinelog.com/passenger/ferries/cyberattack-hits-washington-state-ferries/",
       "checked": "2026-12-23"
+    },
+    {
+      "id": "wsdot-ss",
+      "publisher": "StateScoop",
+      "title": "Washington state transportation services partially restored after cyberattack",
+      "date": "2023-11-09",
+      "url": "https://statescoop.com/washington-state-cyberattack-transportation-department/",
+      "checked": "2026-12-24"
     },
     {
       "id": "pierce-record",
